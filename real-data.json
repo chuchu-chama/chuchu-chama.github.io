@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T21:05:20.386Z",
-  "lastTwitchSync": "2026-12-27T21:05:19.467Z",
-  "lastYouTubeSync": "2026-12-27T20:13:51.179Z",
+  "updatedAt": "2026-12-27T21:44:41.586Z",
+  "lastTwitchSync": "2026-12-27T21:44:37.964Z",
+  "lastYouTubeSync": "2026-12-27T21:44:41.586Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28262,
+    "suzu": 28263,
     "chuchuchama": 2382,
     "youtube": 19100
   },
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "viewers": 156,
+      "viewers": 171,
       "startedAt": "2026-12-27T20:06:01Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -538,7 +538,7 @@
       "createdAt": "2026-12-14T20:10:56Z",
       "hours": 4.2,
       "title": "EXTENSIBLE DIA 5!!",
-      "vodViews": 1930,
+      "vodViews": 1931,
       "url": "https://www.twitch.tv/videos/2958825995"
     },
     "2959043375": {
@@ -574,7 +574,7 @@
       "createdAt": "2026-12-16T20:12:46Z",
       "hours": 6.23,
       "title": "EXTENSIBLE DIA 7!!",
-      "vodViews": 2248,
+      "vodViews": 2249,
       "url": "https://www.twitch.tv/videos/2960622300"
     },
     "2961504101": {
@@ -670,7 +670,7 @@
       "createdAt": "2026-12-20T20:14:22Z",
       "hours": 4.55,
       "title": "EXTENSIBLE DIA 11!! DOMINGO DE REACCIONES OOO",
-      "vodViews": 2176,
+      "vodViews": 2177,
       "url": "https://www.twitch.tv/videos/2964315574"
     },
     "2964608358": {
@@ -718,7 +718,7 @@
       "createdAt": "2026-12-22T20:17:30Z",
       "hours": 3.02,
       "title": "EXTENSIBLE DIA 13!!",
-      "vodViews": 1421,
+      "vodViews": 1422,
       "url": "https://www.twitch.tv/videos/2966123150"
     },
     "2966283790": {
@@ -752,9 +752,9 @@
       "date": "2026-12-27",
       "startTime": "21:06",
       "createdAt": "2026-12-27T20:06:07Z",
-      "hours": 0.99,
+      "hours": 1.64,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 3,
+      "vodViews": 4,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -764,17 +764,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-27T20:06:01Z",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "sumViewers": 337,
-      "samples": 3,
-      "peak": 156,
+      "sumViewers": 508,
+      "samples": 4,
+      "peak": 171,
       "byGame": {
         "Just Chatting": {
-          "sum": 337,
-          "samples": 3,
-          "peak": 156
+          "sum": 508,
+          "samples": 4,
+          "peak": 171
         }
       },
-      "lastSampleAt": "2026-12-27T21:05:19.467Z"
+      "lastSampleAt": "2026-12-27T21:44:37.964Z"
     }
   },
   "streams": [
@@ -1571,7 +1571,7 @@
       "hours": 4.2,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1930,
+      "vodViews": 1931,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 5!!",
       "isReal": true
@@ -1628,7 +1628,7 @@
       "hours": 6.23,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 2248,
+      "vodViews": 2249,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 7!!",
       "isReal": true
@@ -1780,7 +1780,7 @@
       "hours": 4.55,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 2176,
+      "vodViews": 2177,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 11!! DOMINGO DE REACCIONES OOO",
       "isReal": true
@@ -1856,7 +1856,7 @@
       "hours": 3.02,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1421,
+      "vodViews": 1422,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 13!!",
       "isReal": true
@@ -1910,10 +1910,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 0.99,
-      "avgViewers": 112,
-      "peakViewers": 156,
-      "vodViews": 3,
+      "hours": 1.64,
+      "avgViewers": 127,
+      "peakViewers": 171,
+      "vodViews": 4,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -2032,9 +2032,9 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 413,
-      "likes": 47,
-      "viewsLabel": "413 vistas",
+      "views": 565,
+      "likes": 63,
+      "viewsLabel": "565 vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/hqdefault.jpg"
@@ -2045,8 +2045,8 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1663,
-      "likes": 175,
+      "views": 1686,
+      "likes": 177,
       "viewsLabel": "1,7 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
       "thumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/oar2.jpg",
@@ -2058,9 +2058,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 526,
+      "views": 529,
       "likes": 57,
-      "viewsLabel": "526 vistas",
+      "viewsLabel": "529 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2071,8 +2071,8 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1420,
-      "likes": 165,
+      "views": 1404,
+      "likes": 164,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
@@ -2084,9 +2084,9 @@
       "publishedAt": "2026-12-22T18:00:19Z",
       "seconds": 30,
       "duration": "0:30",
-      "views": 287,
+      "views": 288,
       "likes": 65,
-      "viewsLabel": "287 vistas",
+      "viewsLabel": "288 vistas",
       "url": "https://www.youtube.com/shorts/lSzUHiwJGKI",
       "thumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/hqdefault.jpg"
@@ -2110,7 +2110,7 @@
       "publishedAt": "2026-12-20T18:00:33Z",
       "seconds": 23,
       "duration": "0:23",
-      "views": 2762,
+      "views": 2764,
       "likes": 194,
       "viewsLabel": "2,8 mil vistas",
       "url": "https://www.youtube.com/shorts/4qVoyAkUrhg",
@@ -2413,7 +2413,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "3:11:11",
-      "views": 98,
+      "views": 99,
       "publishedAt": "2026-11-12",
       "publishedLabel": "2026-11-12",
       "url": "https://www.youtube.com/watch?v=o_V3N8pZ2Mc",
@@ -2946,7 +2946,7 @@
       "game": "The Legend of Zelda: Skyward Sword",
       "category": "nintendo",
       "duration": "2:45:24",
-      "views": 174,
+      "views": 177,
       "publishedAt": "2026-08-03",
       "publishedLabel": "2026-08-03",
       "url": "https://www.youtube.com/watch?v=q1WrgmnXY3E",
@@ -3037,7 +3037,7 @@
       "game": "Cronos: The New Dawn",
       "category": "action",
       "duration": "1:57:48",
-      "views": 154,
+      "views": 155,
       "publishedAt": "2026-06-29",
       "publishedLabel": "2026-06-29",
       "url": "https://www.youtube.com/watch?v=ByfllVUUBx4",
@@ -3128,7 +3128,7 @@
       "game": "Super Mario World",
       "category": "nintendo",
       "duration": "2:36:48",
-      "views": 156,
+      "views": 157,
       "publishedAt": "2026-05-07",
       "publishedLabel": "2026-05-07",
       "url": "https://www.youtube.com/watch?v=8GqlGxVUo5k",
@@ -3258,7 +3258,7 @@
       "game": "Mario & Luigi: Superstar Saga",
       "category": "nintendo",
       "duration": "2:42:58",
-      "views": 423,
+      "views": 424,
       "publishedAt": "2026-04-17",
       "publishedLabel": "2026-04-17",
       "url": "https://www.youtube.com/watch?v=DPwWXqf4hlc",
@@ -4204,7 +4204,7 @@
     {
       "id": "Gj_RHHd4A6A",
       "title": "Suzu juega Five Hearts Under One Roof season2 (Demo)",
-      "game": "Five Hearts Under One Roof season2 (Demo)",
+      "game": "Five Hearts Under One Roof season2",
       "category": "action",
       "duration": "36:29",
       "views": 859,
@@ -5972,7 +5972,7 @@
     {
       "id": "aM0bi_HVowQ",
       "title": "Suzu juega Atelier Yumia (Demo)",
-      "game": "Atelier Yumia (Demo)",
+      "game": "Atelier Yumia",
       "category": "action",
       "duration": "2:57:29",
       "views": 166,
@@ -6037,7 +6037,7 @@
     {
       "id": "ertPSh52aQE",
       "title": "Suzu juega The Legend of Zelda: Link's Awakening #6 - FINAL",
-      "game": "The Legend of Zelda: Link's Awakening #6",
+      "game": "The Legend of Zelda: Link's Awakening",
       "category": "nintendo",
       "duration": "3:20:20",
       "views": 46,
@@ -6050,7 +6050,7 @@
     {
       "id": "yVf1j3gxxlc",
       "title": "Suzu juega The Legend of Zelda: Link's Awakening #5",
-      "game": "The Legend of Zelda: Link's Awakening #5",
+      "game": "The Legend of Zelda: Link's Awakening",
       "category": "nintendo",
       "duration": "3:12:47",
       "views": 25,
@@ -6063,7 +6063,7 @@
     {
       "id": "jBWOP2Bc2cI",
       "title": "Suzu juega The Legend of Zelda: Link's Awakening #4",
-      "game": "The Legend of Zelda: Link's Awakening #4",
+      "game": "The Legend of Zelda: Link's Awakening",
       "category": "nintendo",
       "duration": "4:21:13",
       "views": 23,
@@ -6076,7 +6076,7 @@
     {
       "id": "K7ncVJ1cf98",
       "title": "Suzu juega The Legend of Zelda: Link's Awakening #3",
-      "game": "The Legend of Zelda: Link's Awakening #3",
+      "game": "The Legend of Zelda: Link's Awakening",
       "category": "nintendo",
       "duration": "3:20:32",
       "views": 18,
@@ -6089,7 +6089,7 @@
     {
       "id": "g0P8JHLi0KY",
       "title": "Suzu juega The Legend of Zelda: Link's Awakening #2",
-      "game": "The Legend of Zelda: Link's Awakening #2",
+      "game": "The Legend of Zelda: Link's Awakening",
       "category": "nintendo",
       "duration": "3:25:09",
       "views": 37,
@@ -6102,7 +6102,7 @@
     {
       "id": "r7dx1D85yHs",
       "title": "Suzu juega The Legend of Zelda: Link's Awakening #1",
-      "game": "The Legend of Zelda: Link's Awakening #1",
+      "game": "The Legend of Zelda: Link's Awakening",
       "category": "nintendo",
       "duration": "3:10:04",
       "views": 95,
@@ -6141,7 +6141,7 @@
     {
       "id": "hyYRnnAzX_c",
       "title": "Suzu juega The Wolf Among Us #3 - FINAL",
-      "game": "The Wolf Among Us #3",
+      "game": "The Wolf Among Us",
       "category": "party",
       "duration": "1:25:48",
       "views": 45,
@@ -6154,7 +6154,7 @@
     {
       "id": "AyukxSh8Uao",
       "title": "Suzu juega The Wolf Among Us #2",
-      "game": "The Wolf Among Us #2",
+      "game": "The Wolf Among Us",
       "category": "party",
       "duration": "2:37:53",
       "views": 53,
@@ -6180,7 +6180,7 @@
     {
       "id": "SsSt-aPHzZU",
       "title": "Suzu juega The Last of Us Part I #6 - FINAL",
-      "game": "The Last of Us Part I #6",
+      "game": "The Last of Us Part I",
       "category": "action",
       "duration": "1:34:03",
       "views": 92,
@@ -6193,7 +6193,7 @@
     {
       "id": "iCuVtDE641k",
       "title": "Suzu juega The Last of Us Part I #5",
-      "game": "The Last of Us Part I #5",
+      "game": "The Last of Us Part I",
       "category": "action",
       "duration": "2:34:12",
       "views": 64,
@@ -6206,7 +6206,7 @@
     {
       "id": "qrfXHGY1XOw",
       "title": "Suzu juega The Last of Us Part I #4",
-      "game": "The Last of Us Part I #4",
+      "game": "The Last of Us Part I",
       "category": "action",
       "duration": "2:43:18",
       "views": 62,
@@ -6219,7 +6219,7 @@
     {
       "id": "QFORinm7g-o",
       "title": "Suzu juega The Last of Us Part I #3",
-      "game": "The Last of Us Part I #3",
+      "game": "The Last of Us Part I",
       "category": "action",
       "duration": "2:54:49",
       "views": 102,
@@ -6232,7 +6232,7 @@
     {
       "id": "2h8lxfSjZHo",
       "title": "Suzu juega The Last of Us Part I #2",
-      "game": "The Last of Us Part I #2",
+      "game": "The Last of Us Part I",
       "category": "action",
       "duration": "2:15:48",
       "views": 91,
@@ -6245,7 +6245,7 @@
     {
       "id": "8q6nZjH5aB8",
       "title": "Suzu juega The Last of Us Part I #1",
-      "game": "The Last of Us Part I #1",
+      "game": "The Last of Us Part I",
       "category": "action",
       "duration": "3:55:42",
       "views": 394,
@@ -6258,7 +6258,7 @@
     {
       "id": "g6pgYCAtT0E",
       "title": "Suzu juega ASTRO BOT #5 (FINAL)",
-      "game": "ASTRO BOT #5 (FINAL)",
+      "game": "ASTRO BOT",
       "category": "action",
       "duration": "25:36",
       "views": 102,
@@ -6271,7 +6271,7 @@
     {
       "id": "pq1UeFSstlA",
       "title": "Suzu juega ASTRO BOT #4",
-      "game": "ASTRO BOT #4",
+      "game": "ASTRO BOT",
       "category": "action",
       "duration": "2:40:22",
       "views": 32,
@@ -6284,7 +6284,7 @@
     {
       "id": "HnleIRyUsAs",
       "title": "Suzu juega ASTRO BOT #3",
-      "game": "ASTRO BOT #3",
+      "game": "ASTRO BOT",
       "category": "action",
       "duration": "2:50:40",
       "views": 40,
@@ -6297,7 +6297,7 @@
     {
       "id": "UIF16LcCv_o",
       "title": "Suzu juega ASTRO BOT #2",
-      "game": "ASTRO BOT #2",
+      "game": "ASTRO BOT",
       "category": "action",
       "duration": "2:45:12",
       "views": 64,
@@ -6310,7 +6310,7 @@
     {
       "id": "LrhPFa-UQRY",
       "title": "Suzu juega ASTRO BOT #1",
-      "game": "ASTRO BOT #1",
+      "game": "ASTRO BOT",
       "category": "action",
       "duration": "2:58:43",
       "views": 184,
@@ -6323,7 +6323,7 @@
     {
       "id": "Yc_e-m59Nws",
       "title": "Suzu juega The Bathhouse #2 - FINAL",
-      "game": "The Bathhouse #2",
+      "game": "The Bathhouse",
       "category": "action",
       "duration": "1:34:22",
       "views": 53,
@@ -6336,7 +6336,7 @@
     {
       "id": "GuRuSXTBguk",
       "title": "Suzu juega The Bathhouse #1",
-      "game": "The Bathhouse #1",
+      "game": "The Bathhouse",
       "category": "action",
       "duration": "2:07:28",
       "views": 115,
@@ -6349,7 +6349,7 @@
     {
       "id": "TVlAhUorRi4",
       "title": "Suzu juega MiSide #2 - FINAL",
-      "game": "MiSide #2",
+      "game": "MiSide",
       "category": "action",
       "duration": "2:23:28",
       "views": 231,
@@ -6362,7 +6362,7 @@
     {
       "id": "ergw6JpBg4I",
       "title": "Suzu juega MiSide #1",
-      "game": "MiSide #1",
+      "game": "MiSide",
       "category": "action",
       "duration": "2:19:50",
       "views": 609,
@@ -6375,7 +6375,7 @@
     {
       "id": "0Vbm9Zq9fSA",
       "title": "Suzu juega Detroit Become Human #5 (FINAL)",
-      "game": "Detroit Become Human #5 (FINAL)",
+      "game": "Detroit Become Human",
       "category": "action",
       "duration": "1:14:30",
       "views": 59,
@@ -6388,7 +6388,7 @@
     {
       "id": "J4w10K5TeNs",
       "title": "Suzu juega Detroit Become Human #4",
-      "game": "Detroit Become Human #4",
+      "game": "Detroit Become Human",
       "category": "action",
       "duration": "2:47:55",
       "views": 80,
@@ -6401,7 +6401,7 @@
     {
       "id": "4qKUaMu3YFM",
       "title": "Suzu juega Detroit Become Human #3",
-      "game": "Detroit Become Human #3",
+      "game": "Detroit Become Human",
       "category": "action",
       "duration": "2:44:03",
       "views": 79,
@@ -6414,7 +6414,7 @@
     {
       "id": "3LWnHtzNalE",
       "title": "Suzu juega Detroit Become Human #2",
-      "game": "Detroit Become Human #2",
+      "game": "Detroit Become Human",
       "category": "action",
       "duration": "2:22:47",
       "views": 153,
@@ -6427,7 +6427,7 @@
     {
       "id": "eLYUBL0dbsA",
       "title": "Suzu juega Detroit Become Human #1",
-      "game": "Detroit Become Human #1",
+      "game": "Detroit Become Human",
       "category": "action",
       "duration": "1:28:44",
       "views": 280,
