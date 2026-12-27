@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:17:27.401Z",
-  "lastTwitchSync": "2026-12-27T22:17:27.201Z",
-  "lastYouTubeSync": "2026-12-27T21:44:41.586Z",
+  "updatedAt": "2026-12-27T23:00:25.168Z",
+  "lastTwitchSync": "2026-12-27T23:00:21.020Z",
+  "lastYouTubeSync": "2026-12-27T23:00:25.168Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "viewers": 168,
+      "viewers": 157,
       "startedAt": "2026-12-27T20:06:01Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -752,9 +752,9 @@
       "date": "2026-12-27",
       "startTime": "21:06",
       "createdAt": "2026-12-27T20:06:07Z",
-      "hours": 2.19,
+      "hours": 2.9,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 4,
+      "vodViews": 6,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -764,17 +764,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-27T20:06:01Z",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "sumViewers": 676,
-      "samples": 5,
+      "sumViewers": 833,
+      "samples": 6,
       "peak": 171,
       "byGame": {
         "Just Chatting": {
-          "sum": 676,
-          "samples": 5,
+          "sum": 833,
+          "samples": 6,
           "peak": 171
         }
       },
-      "lastSampleAt": "2026-12-27T22:17:27.201Z"
+      "lastSampleAt": "2026-12-27T23:00:21.020Z"
     }
   },
   "streams": [
@@ -1910,10 +1910,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 2.19,
-      "avgViewers": 135,
+      "hours": 2.9,
+      "avgViewers": 139,
       "peakViewers": 171,
-      "vodViews": 4,
+      "vodViews": 6,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -2032,9 +2032,9 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 565,
-      "likes": 63,
-      "viewsLabel": "565 vistas",
+      "views": 722,
+      "likes": 78,
+      "viewsLabel": "722 vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/hqdefault.jpg"
@@ -2045,8 +2045,8 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1686,
-      "likes": 177,
+      "views": 1718,
+      "likes": 178,
       "viewsLabel": "1,7 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
       "thumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/oar2.jpg",
@@ -2071,9 +2071,9 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1404,
-      "likes": 164,
-      "viewsLabel": "1,4 mil vistas",
+      "views": 1451,
+      "likes": 166,
+      "viewsLabel": "1,5 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/wHY9waYxVSo/hqdefault.jpg"
