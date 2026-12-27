@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T20:28:18.392Z",
-  "lastTwitchSync": "2026-12-27T20:28:17.883Z",
+  "updatedAt": "2026-12-27T21:05:20.386Z",
+  "lastTwitchSync": "2026-12-27T21:05:19.467Z",
   "lastYouTubeSync": "2026-12-27T20:13:51.179Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28261,
+    "suzu": 28262,
     "chuchuchama": 2382,
     "youtube": 19100
   },
@@ -17,12 +17,25 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "viewers": 115,
+      "viewers": 156,
       "startedAt": "2026-12-27T20:06:01Z",
       "url": "https://www.twitch.tv/suzu"
     }
   ],
   "schedule": [],
+  "gameBoxArt": {
+    "Phantom Blade Zero": "https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB-188x250.jpg",
+    "The Legend of Zelda: Breath of the Wild": "https://static-cdn.jtvnw.net/ttv-boxart/110758_IGDB-188x250.jpg",
+    "Sin categoría": "https://static-cdn.jtvnw.net/ttv-boxart/509658-188x250.jpg",
+    "Just Chatting": "https://static-cdn.jtvnw.net/ttv-boxart/509658-188x250.jpg",
+    "Extensible": "https://static-cdn.jtvnw.net/ttv-boxart/509658-188x250.jpg",
+    "Nekome: Nazi Hunter": "https://static-cdn.jtvnw.net/ttv-boxart/819526118_IGDB-188x250.jpg",
+    "Kirby's Adventure": "https://static-cdn.jtvnw.net/ttv-boxart/14573_IGDB-188x250.jpg",
+    "NieR Replicant": "https://static-cdn.jtvnw.net/ttv-boxart/26739_IGDB-188x250.jpg",
+    "Persona 5": "https://static-cdn.jtvnw.net/ttv-boxart/27473_IGDB-188x250.jpg",
+    "Pocket Mirror": "https://static-cdn.jtvnw.net/ttv-boxart/493499_IGDB-188x250.jpg",
+    "Ao Oni 2": "https://static-cdn.jtvnw.net/ttv-boxart/498250_IGDB-188x250.jpg"
+  },
   "twitchVideos": {
     "2913370759": {
       "id": "2913370759",
@@ -141,7 +154,7 @@
       "createdAt": "2026-11-08T20:07:55Z",
       "hours": 3.95,
       "title": "DOMINGO DE REACCIONES OOO",
-      "vodViews": 1715,
+      "vodViews": 1716,
       "url": "https://www.twitch.tv/videos/2923447705"
     },
     "2925178312": {
@@ -681,7 +694,7 @@
       "createdAt": "2026-12-21T20:13:07Z",
       "hours": 2.07,
       "title": "EXTENSIBLE DIA 12!!",
-      "vodViews": 999,
+      "vodViews": 1000,
       "url": "https://www.twitch.tv/videos/2965203331"
     },
     "2965328998": {
@@ -739,9 +752,9 @@
       "date": "2026-12-27",
       "startTime": "21:06",
       "createdAt": "2026-12-27T20:06:07Z",
-      "hours": 0.37,
+      "hours": 0.99,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 0,
+      "vodViews": 3,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -751,17 +764,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-27T20:06:01Z",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "sumViewers": 181,
-      "samples": 2,
-      "peak": 115,
+      "sumViewers": 337,
+      "samples": 3,
+      "peak": 156,
       "byGame": {
         "Just Chatting": {
-          "sum": 181,
-          "samples": 2,
-          "peak": 115
+          "sum": 337,
+          "samples": 3,
+          "peak": 156
         }
       },
-      "lastSampleAt": "2026-12-27T20:28:17.883Z"
+      "lastSampleAt": "2026-12-27T21:05:19.467Z"
     }
   },
   "streams": [
@@ -950,7 +963,7 @@
       "hours": 3.95,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1715,
+      "vodViews": 1716,
       "chatPerMin": null,
       "title": "DOMINGO DE REACCIONES OOO",
       "isReal": true
@@ -1805,7 +1818,7 @@
       "hours": 2.07,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 999,
+      "vodViews": 1000,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 12!!",
       "isReal": true
@@ -1897,10 +1910,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 0.37,
-      "avgViewers": 91,
-      "peakViewers": 115,
-      "vodViews": 0,
+      "hours": 0.99,
+      "avgViewers": 112,
+      "peakViewers": 156,
+      "vodViews": 3,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
