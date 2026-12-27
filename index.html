@@ -596,47 +596,56 @@
 
   <!-- 3D Interactive Chibi Suzu Mascot -->
   <aside class="suzu-peek" id="suzu-peek" aria-label="Mascota 3D interactiva de Suzu">
-    <button type="button" class="peek-dismiss" id="peek-dismiss" aria-label="Ocultar mascota">
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
-    </button>
-    <div class="peek-pat-layer" aria-hidden="true">
-      <svg class="peek-pat-hand" id="peek-pat-hand" viewBox="0 0 176 116" fill="none">
-        <defs>
-          <linearGradient id="pat-sleeve-fade" x1="4" y1="78" x2="52" y2="56" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
-            <stop offset="50%" stop-color="#fff" stop-opacity="0.88"/>
-            <stop offset="100%" stop-color="#fff" stop-opacity="1"/>
-          </linearGradient>
-          <mask id="pat-sleeve-mask">
-            <rect x="0" y="0" width="176" height="116" fill="url(#pat-sleeve-fade)"/>
-          </mask>
-        </defs>
-        <!-- Middle & ring fingertips peeking delicately behind index finger -->
-        <path d="M108 22 C124 19 140 21 151 27 C154 29 152 33 145 33 L118 32 Z" fill="#f7dfd8" stroke="#6a4859" stroke-width="1.65" stroke-linejoin="round"/>
-        <!-- Slender warm anime hand gently cupping Suzu's head -->
-        <path d="M54 45 C66 31 82 22 102 21 C118 20 134 22 145 27 C149 29 148 33 141 33 C130 33 117 34 106 39 C99 42 95 47 94 50 C99 46 107 43 114 43 C119 43 121 46 118 50 C113 56 104 63 92 69 C81 74 71 77 63 77 Z" fill="#ffefe8" stroke="#6a4859" stroke-width="1.85" stroke-linejoin="round"/>
-        <!-- Soft warm rose-peach shading on palm underside & wrist -->
-        <path d="M64 75 C73 75 82 72 92 67 C103 61 112 55 116 49 C117 47 117 46 115 46 C109 52 100 58 89 63 C79 68 70 70 62 71 Z" fill="rgba(222, 162, 174, 0.40)"/>
-        <path d="M55 46 C60 44 65 44 69 47 L73 73 L63 76 Z" fill="rgba(216, 156, 170, 0.24)"/>
-        <!-- Delicate anime tendon, finger & thumb crease details -->
-        <path d="M80 32 C94 27 109 25 125 27" stroke="#7d5669" stroke-width="1.25" stroke-linecap="round" opacity="0.38"/>
-        <path d="M114 29 C125 28 135 29 143 31" stroke="#7d5669" stroke-width="1.15" stroke-linecap="round" opacity="0.32"/>
-        <path d="M94 50 C90 53 87 57 86 60" stroke="#6a4859" stroke-width="1.45" stroke-linecap="round" opacity="0.52"/>
-        <!-- Softly fading dark sleeve with Suzu-pink cuff stripe -->
-        <g mask="url(#pat-sleeve-mask)">
-          <path d="M4 66 L54 41 L66 79 L16 104 Z" fill="#3a3046"/>
-          <path d="M41 47.5 L46.5 44.8 L58.5 82.8 L53 85.5 Z" fill="#f596c2"/>
-          <path d="M4 66 L54 41 L66 79 L16 104" fill="none" stroke="#281e32" stroke-width="2.0" stroke-linejoin="round"/>
-        </g>
-      </svg>
-      <div class="peek-hearts" id="peek-hearts">
-        <svg class="peek-heart peek-heart-1" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.2-9.2C1.6 8.1 3.7 5 6.8 5c2 0 3.7 1.1 5.2 2.8C13.5 6.1 15.2 5 17.2 5c3.1 0 5.2 3.1 4 6.3-1.7 4.4-9.2 9.2-9.2 9.2z"/></svg>
-        <svg class="peek-heart peek-heart-2" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.2-9.2C1.6 8.1 3.7 5 6.8 5c2 0 3.7 1.1 5.2 2.8C13.5 6.1 15.2 5 17.2 5c3.1 0 5.2 3.1 4 6.3-1.7 4.4-9.2 9.2-9.2 9.2z"/></svg>
-        <svg class="peek-heart peek-heart-3" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.2-9.2C1.6 8.1 3.7 5 6.8 5c2 0 3.7 1.1 5.2 2.8C13.5 6.1 15.2 5 17.2 5c3.1 0 5.2 3.1 4 6.3-1.7 4.4-9.2 9.2-9.2 9.2z"/></svg>
+    <div class="peek-body" id="peek-body">
+      <button type="button" class="peek-minimize" id="peek-minimize" aria-label="Minimizar a Suzu" title="Minimizar">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+      </button>
+      <div class="peek-pat-layer" aria-hidden="true">
+        <svg class="peek-pat-hand" id="peek-pat-hand" viewBox="0 0 176 116" fill="none">
+          <defs>
+            <linearGradient id="pat-sleeve-fade" x1="4" y1="78" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+              <stop offset="50%" stop-color="#fff" stop-opacity="0.88"/>
+              <stop offset="100%" stop-color="#fff" stop-opacity="1"/>
+            </linearGradient>
+            <mask id="pat-sleeve-mask">
+              <rect x="0" y="0" width="176" height="116" fill="url(#pat-sleeve-fade)"/>
+            </mask>
+          </defs>
+          <!-- Middle & ring fingertips peeking delicately behind index finger -->
+          <path d="M108 22 C124 19 140 21 151 27 C154 29 152 33 145 33 L118 32 Z" fill="#f7dfd8" stroke="#6a4859" stroke-width="1.65" stroke-linejoin="round"/>
+          <!-- Slender warm anime hand gently cupping Suzu's head -->
+          <path d="M54 45 C66 31 82 22 102 21 C118 20 134 22 145 27 C149 29 148 33 141 33 C130 33 117 34 106 39 C99 42 95 47 94 50 C99 46 107 43 114 43 C119 43 121 46 118 50 C113 56 104 63 92 69 C81 74 71 77 63 77 Z" fill="#ffefe8" stroke="#6a4859" stroke-width="1.85" stroke-linejoin="round"/>
+          <!-- Soft warm rose-peach shading on palm underside & wrist -->
+          <path d="M64 75 C73 75 82 72 92 67 C103 61 112 55 116 49 C117 47 117 46 115 46 C109 52 100 58 89 63 C79 68 70 70 62 71 Z" fill="rgba(222, 162, 174, 0.40)"/>
+          <path d="M55 46 C60 44 65 44 69 47 L73 73 L63 76 Z" fill="rgba(216, 156, 170, 0.24)"/>
+          <!-- Delicate anime tendon, finger & thumb crease details -->
+          <path d="M80 32 C94 27 109 25 125 27" stroke="#7d5669" stroke-width="1.25" stroke-linecap="round" opacity="0.38"/>
+          <path d="M114 29 C125 28 135 29 143 31" stroke="#7d5669" stroke-width="1.15" stroke-linecap="round" opacity="0.32"/>
+          <path d="M94 50 C90 53 87 57 86 60" stroke="#6a4859" stroke-width="1.45" stroke-linecap="round" opacity="0.52"/>
+          <!-- Softly fading dark sleeve with Suzu-pink cuff stripe -->
+          <g mask="url(#pat-sleeve-mask)">
+            <path d="M4 66 L54 41 L66 79 L16 104 Z" fill="#3a3046"/>
+            <path d="M41 47.5 L46.5 44.8 L58.5 82.8 L53 85.5 Z" fill="#f596c2"/>
+            <path d="M4 66 L54 41 L66 79 L16 104" fill="none" stroke="#281e32" stroke-width="2.0" stroke-linejoin="round"/>
+          </g>
+        </svg>
+        <div class="peek-hearts" id="peek-hearts">
+          <svg class="peek-heart peek-heart-1" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.2-9.2C1.6 8.1 3.7 5 6.8 5c2 0 3.7 1.1 5.2 2.8C13.5 6.1 15.2 5 17.2 5c3.1 0 5.2 3.1 4 6.3-1.7 4.4-9.2 9.2-9.2 9.2z"/></svg>
+          <svg class="peek-heart peek-heart-2" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.2-9.2C1.6 8.1 3.7 5 6.8 5c2 0 3.7 1.1 5.2 2.8C13.5 6.1 15.2 5 17.2 5c3.1 0 5.2 3.1 4 6.3-1.7 4.4-9.2 9.2-9.2 9.2z"/></svg>
+          <svg class="peek-heart peek-heart-3" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.2-9.2C1.6 8.1 3.7 5 6.8 5c2 0 3.7 1.1 5.2 2.8C13.5 6.1 15.2 5 17.2 5c3.1 0 5.2 3.1 4 6.3-1.7 4.4-9.2 9.2-9.2 9.2z"/></svg>
+        </div>
       </div>
+      <div class="peek-chibi-wrap" id="peek-chibi" role="button" tabindex="0" aria-label="Hacer pat pat a Suzu Chibi 3D"></div>
+      <span class="peek-ledge" aria-hidden="true"></span>
     </div>
-    <div class="peek-chibi-wrap" id="peek-chibi" role="button" tabindex="0" aria-label="Hacer pat pat a Suzu Chibi 3D"></div>
-    <span class="peek-ledge" aria-hidden="true"></span>
+    <button type="button" class="peek-restore" id="peek-restore" hidden aria-label="Mostrar a Suzu">
+      <span class="peek-restore-bar" aria-hidden="true"></span>
+      <span class="peek-restore-row">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 10l4-4 4 4"/></svg>
+        <span>Suzu</span>
+      </span>
+    </button>
   </aside>
 
   <script src="data.js" defer></script>

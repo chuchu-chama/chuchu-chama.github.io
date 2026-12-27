@@ -1,23 +1,35 @@
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
 
-const PEEK_HIDDEN_KEY = "suzu-peek-hidden";
+const PEEK_MIN_KEY = "suzu-peek-minimized";
 const DESKTOP_MQ = window.matchMedia("(min-width: 721px)");
 const REDUCE_MOTION_MQ = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 function initChibiMascot() {
   const dock = document.getElementById("suzu-peek");
+  const body = document.getElementById("peek-body");
   const wrap = document.getElementById("peek-chibi");
-  const dismissBtn = document.getElementById("peek-dismiss");
+  const minimizeBtn = document.getElementById("peek-minimize");
+  const restoreBtn = document.getElementById("peek-restore");
   const patHand = document.getElementById("peek-pat-hand");
   const patHearts = [...document.querySelectorAll("#peek-hearts .peek-heart")];
-  if (!dock || !wrap) return;
+  if (!dock || !body || !wrap) return;
 
+  let minimized = false;
   try {
-    if (sessionStorage.getItem(PEEK_HIDDEN_KEY) === "1") {
-      dock.hidden = true;
-      return;
-    }
+    minimized = sessionStorage.getItem(PEEK_MIN_KEY) === "1";
   } catch {}
+
+  const applyMinimizedUI = (isMin) => {
+    minimized = isMin;
+    body.hidden = isMin;
+    if (restoreBtn) restoreBtn.hidden = !isMin;
+    try {
+      if (isMin) sessionStorage.setItem(PEEK_MIN_KEY, "1");
+      else sessionStorage.removeItem(PEEK_MIN_KEY);
+    } catch {}
+  };
+
+  applyMinimizedUI(minimized);
 
   if (!DESKTOP_MQ.matches) {
     const onResize = (e) => {
@@ -760,7 +772,7 @@ function initChibiMascot() {
   });
 
   const onPointerMove = (e) => {
-    if (disposed || dock.hidden || REDUCE_MOTION_MQ.matches) return;
+    if (disposed || minimized || dock.hidden || REDUCE_MOTION_MQ.matches) return;
     if (e.pointerType && e.pointerType !== "mouse" && e.pointerType !== "pen") return;
     const rect = wrap.getBoundingClientRect();
     if (!rect.width) return;
@@ -780,34 +792,40 @@ function initChibiMascot() {
   window.addEventListener("pointermove", onPointerMove, { passive: true });
   window.addEventListener("pointerleave", onPointerLeave);
 
-  const cleanup = () => {
-    disposed = true;
-    if (rafId) cancelAnimationFrame(rafId);
-    window.removeEventListener("pointermove", onPointerMove);
-    window.removeEventListener("pointerleave", onPointerLeave);
-    document.removeEventListener("visibilitychange", onVisibility);
-    renderer.dispose();
-  };
-
-  dismissBtn?.addEventListener("click", () => {
-    dock.hidden = true;
-    cleanup();
-    try {
-      sessionStorage.setItem(PEEK_HIDDEN_KEY, "1");
-    } catch {}
-  });
-
-  // Render static frame if reduced motion is enabled
-  if (REDUCE_MOTION_MQ.matches) {
-    renderer.render(scene, camera);
-    return;
-  }
-
   const clock = new THREE.Clock();
   let lastDrawKey = "";
 
+  const startLoop = () => {
+    if (disposed || minimized || document.hidden || !DESKTOP_MQ.matches) return;
+    if (REDUCE_MOTION_MQ.matches) {
+      renderer.render(scene, camera);
+      return;
+    }
+    if (!rafId) {
+      clock.getDelta();
+      animate();
+    }
+  };
+
+  minimizeBtn?.addEventListener("click", (e) => {
+    patElapsed = -1;
+    resetPatVisuals();
+    applyMinimizedUI(true);
+    if (rafId) {
+      cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+    if (e.detail === 0) restoreBtn?.focus();
+  });
+
+  restoreBtn?.addEventListener("click", (e) => {
+    applyMinimizedUI(false);
+    startLoop();
+    if (e.detail === 0) wrap.focus();
+  });
+
   function animate() {
-    if (disposed || document.hidden || !DESKTOP_MQ.matches) {
+    if (disposed || minimized || document.hidden || !DESKTOP_MQ.matches) {
       rafId = 0;
       return;
     }
@@ -927,21 +945,15 @@ function initChibiMascot() {
   }
 
   function onVisibility() {
-    if (!document.hidden && !disposed && !rafId && DESKTOP_MQ.matches) {
-      clock.getDelta();
-      animate();
-    }
+    if (!document.hidden) startLoop();
   }
 
   document.addEventListener("visibilitychange", onVisibility);
   DESKTOP_MQ.addEventListener("change", (e) => {
-    if (e.matches && !disposed && !rafId && !document.hidden) {
-      clock.getDelta();
-      animate();
-    }
+    if (e.matches) startLoop();
   });
 
-  animate();
+  startLoop();
 }
 
 if (document.readyState === "loading") {
