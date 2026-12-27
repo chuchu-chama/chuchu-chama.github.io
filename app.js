@@ -254,6 +254,38 @@
     }).format(realUtc);
   }
 
+  const DEFAULT_TWITCH_BOXART = {
+    "Just Chatting": "https://static-cdn.jtvnw.net/ttv-boxart/Just%20Chatting-188x250.jpg",
+    "Extensible": "https://static-cdn.jtvnw.net/ttv-boxart/Special%20Events-188x250.jpg",
+    "Especial": "https://static-cdn.jtvnw.net/ttv-boxart/Special%20Events-188x250.jpg",
+    "Persona 5": "https://static-cdn.jtvnw.net/ttv-boxart/Persona%205-188x250.jpg",
+    "Persona 5 Royal": "https://static-cdn.jtvnw.net/ttv-boxart/Persona%205%20Royal-188x250.jpg",
+    "The Legend of Zelda: Breath of the Wild": "https://static-cdn.jtvnw.net/ttv-boxart/The%20Legend%20of%20Zelda%3A%20Breath%20of%20the%20Wild-188x250.jpg",
+    "Kirby's Adventure": "https://static-cdn.jtvnw.net/ttv-boxart/Kirby's%20Adventure-188x250.jpg",
+    "Pocket Mirror": "https://static-cdn.jtvnw.net/ttv-boxart/Pocket%20Mirror-188x250.jpg",
+    "NieR: Automata": "https://static-cdn.jtvnw.net/ttv-boxart/NieR%3A%20Automata-188x250.jpg",
+  };
+
+  function getCategoryBoxArt(gameName) {
+    if (!gameName || gameName === "Sin categoría") return "";
+    const fromSync = data.gameBoxArt && data.gameBoxArt[gameName];
+    return safeUrl(fromSync) || safeUrl(DEFAULT_TWITCH_BOXART[gameName]) || "";
+  }
+
+  function shouldRankByViewers(gameStats) {
+    const withViewers = gameStats.filter((g) => g.avgPerHour !== null);
+    return withViewers.length >= 2 && withViewers.length >= Math.ceil(gameStats.length * 0.5);
+  }
+
+  function sortGameStats(gameStats) {
+    const byViewers = shouldRankByViewers(gameStats);
+    return [...gameStats].sort((a, b) =>
+      byViewers
+        ? (b.avgPerHour ?? -1) - (a.avgPerHour ?? -1) || b.hours - a.hours
+        : b.hours - a.hours || (b.avgPerHour ?? -1) - (a.avgPerHour ?? -1)
+    );
+  }
+
   // ----- Load real-data.json when available on HTTP/HTTPS (GitHub Pages) -----
   async function loadRealDataIfAvailable() {
     if (location.protocol !== "http:" && location.protocol !== "https:") return;
@@ -273,6 +305,7 @@
         followers: real.followers || {},
         liveNow: Array.isArray(real.liveNow) ? real.liveNow : [],
         schedule: Array.isArray(real.schedule) ? real.schedule : [],
+        gameBoxArt: real.gameBoxArt && typeof real.gameBoxArt === "object" ? real.gameBoxArt : {},
       };
 
       if (merged.hasRealTwitch) merged.streams = real.streams.map(normalizeStreamGame);
@@ -405,9 +438,7 @@
     const prevMeta = currIdx >= 0 && currIdx + 1 < availableMonths.length ? availableMonths[currIdx + 1] : null;
     const prevStreams = prevMeta ? getStreamsForMonth(prevMeta.year, prevMeta.month) : [];
 
-    const gameStats = aggregateByGame(currentStreams).sort(
-      (a, b) => (b.avgPerHour ?? -1) - (a.avgPerHour ?? -1) || b.hours - a.hours
-    );
+    const gameStats = sortGameStats(aggregateByGame(currentStreams));
 
     renderKPIs(currentStreams, prevStreams, gameStats);
     renderGameFilterOptions(currentStreams);
@@ -482,17 +513,17 @@
     }
 
     if (state.chartMode === "games") {
-      const hasAnyViewers = gameStats.some((g) => g.avgPerHour !== null);
-      const metricKey = hasAnyViewers ? "avgPerHour" : "hours";
-      tag.textContent = hasAnyViewers ? "Espectadores / hora" : "Horas jugadas";
+      const useViewers = shouldRankByViewers(gameStats);
+      const metricKey = useViewers ? "avgPerHour" : "hours";
+      tag.textContent = useViewers ? "Espectadores / hora" : "Horas jugadas";
 
-      const rows = (hasAnyViewers ? gameStats.filter((g) => g.avgPerHour !== null) : gameStats).slice(0, 7);
+      const rows = (useViewers ? gameStats.filter((g) => g.avgPerHour !== null) : gameStats).slice(0, 7);
       const maxVal = Math.max(...rows.map((r) => r[metricKey]), 1);
       const svgW = 680;
       const barH = 26;
       const gap = 14;
       const padLeft = 196;
-      const padRight = 64;
+      const padRight = 92;
       const padTop = 18;
       const svgH = padTop + rows.length * (barH + gap) + 18;
       const plotW = svgW - padLeft - padRight;
@@ -500,13 +531,13 @@
       const svg = svgEl("svg", {
         viewBox: `0 0 ${svgW} ${svgH}`,
         role: "img",
-        "aria-label": hasAnyViewers
+        "aria-label": useViewers
           ? "Gráfica de media de espectadores por hora según juego"
           : "Gráfica de horas transmitidas según juego",
       });
 
       for (let step = 0; step <= 4; step++) {
-        const val = hasAnyViewers ? Math.round((maxVal * step) / 4) : (maxVal * step) / 4;
+        const val = useViewers ? Math.round((maxVal * step) / 4) : (maxVal * step) / 4;
         const x = padLeft + (plotW * step) / 4;
         svg.append(
           svgEl("line", {
@@ -524,7 +555,7 @@
             fill: "var(--ink-muted)",
             "font-size": 11,
             "font-family": "var(--font-mono)",
-          }, [document.createTextNode(hasAnyViewers ? numFmt.format(val) : `${decFmt.format(val)}h`)])
+          }, [document.createTextNode(useViewers ? numFmt.format(val) : `${decFmt.format(val)}h`)])
         );
       }
 
@@ -534,7 +565,11 @@
         const w = Math.max(6, (val / maxVal) * plotW);
         const shortName = r.game.length > 26 ? r.game.slice(0, 25) + "…" : r.game;
         const fill = i === 0 ? "var(--accent)" : "var(--bar-neutral)";
-        const label = hasAnyViewers ? numFmt.format(val) : `${decFmt.format(val)} h`;
+        const label = useViewers
+          ? numFmt.format(val)
+          : r.avgPerHour !== null
+            ? `${decFmt.format(val)} h · ${numFmt.format(r.avgPerHour)}/h`
+            : `${decFmt.format(val)} h`;
 
         svg.append(
           svgEl("text", {
@@ -561,9 +596,12 @@
 
       stage.append(svg);
       const leader = rows[0];
-      caption.textContent = hasAnyViewers
+      const liveSamples = gameStats.filter((g) => g.avgPerHour !== null);
+      caption.textContent = useViewers
         ? `${leader.game} lidera el mes con ${numFmt.format(leader.avgPerHour)} espectadores/hora de media en ${decFmt.format(leader.hours)} h.`
-        : `${leader.game} acumula más tiempo este mes (${decFmt.format(leader.hours)} h). La media por hora aparecerá tras las primeras capturas en vivo.`;
+        : liveSamples.length
+          ? `${leader.game} acumula más tiempo este mes (${decFmt.format(leader.hours)} h). Con media en vivo: ${liveSamples.map((g) => `${g.game} (${numFmt.format(g.avgPerHour)}/h)`).join(", ")}.`
+          : `${leader.game} acumula más tiempo este mes (${decFmt.format(leader.hours)} h). La media por hora se irá completando con cada directo en vivo.`;
       return;
     }
 
@@ -694,7 +732,7 @@
       return;
     }
 
-    const useViewers = gameStats.some((g) => g.avgPerHour !== null);
+    const useViewers = shouldRankByViewers(gameStats);
     const maxVal = Math.max(...gameStats.map((g) => (useViewers ? g.avgPerHour ?? 0 : g.hours)), 1);
 
     gameStats.slice(0, 6).forEach((g, idx) => {
@@ -712,7 +750,7 @@
             ]),
             el("span", {
               class: "ranking-metrics",
-              text: useViewers && g.avgPerHour !== null
+              text: g.avgPerHour !== null
                 ? `${numFmt.format(g.avgPerHour)}/h · ${decFmt.format(g.hours)}h`
                 : `${decFmt.format(g.hours)}h`,
             }),
@@ -911,8 +949,7 @@
 
     const headers = $("games-table").tHead.rows[0].cells;
     for (let i = 0; i < headers.length; i++) headers[i].removeAttribute("aria-sort");
-    const hasAnyViewers = gameStats.some((g) => g.avgPerHour !== null);
-    headers[hasAnyViewers ? 3 : 2].setAttribute("aria-sort", "descending");
+    headers[shouldRankByViewers(gameStats) ? 3 : 2].setAttribute("aria-sort", "descending");
   }
 
   function makeThumbImg(src, fallback, alt, className) {
@@ -1087,22 +1124,57 @@
           ? el("div", { class: "session-metric" }, [el("dt", { text: "Pico" }), el("dd", { text: numFmt.format(s.peakViewers) })])
           : el("div", { class: "session-metric" }, [el("dt", { text: "Canal" }), el("dd", { text: channelLabel })]);
 
+        const boxArtUrl = getCategoryBoxArt(s.game);
+        const makeFallbackTile = () => {
+          const catMeta = data.categories[s.category] || { label: "Twitch" };
+          return el("div", { class: "session-boxart-fallback", "aria-hidden": "true" }, [
+            el("span", { class: "cat-dot" }),
+            el("span", { class: "session-boxart-label", text: catMeta.label.split("/")[0].trim() }),
+          ]);
+        };
+
+        const boxArtWrap = el("div", { class: "session-boxart" });
+        if (boxArtUrl) {
+          const coverImg = el("img", {
+            src: boxArtUrl,
+            alt: `Portada de ${s.game} en Twitch`,
+            loading: "lazy",
+            decoding: "async",
+            referrerpolicy: "no-referrer",
+            width: 76,
+            height: 101,
+          });
+          coverImg.addEventListener("error", () => {
+            boxArtWrap.replaceChildren(makeFallbackTile());
+          });
+          boxArtWrap.append(coverImg);
+        } else {
+          boxArtWrap.append(makeFallbackTile());
+        }
+
         body.append(
           el("article", { class: `session-detail-card ${catClass(s.category)}` }, [
-            el("div", { class: "session-detail-head" }, [
-              el("div", {}, [
-                el("p", { class: "session-detail-game", text: s.game }),
-                el("p", { class: "session-detail-title", text: s.title || "Directo en Twitch" }),
+            el("div", { class: "session-detail-layout" }, [
+              el("div", { class: "session-detail-main" }, [
+                el("div", { class: "session-detail-head" }, [
+                  el("div", {}, [
+                    el("p", { class: "session-detail-game", text: s.game }),
+                    el("p", { class: "session-detail-title", text: s.title || "Directo en Twitch" }),
+                  ]),
+                ]),
+                el("dl", { class: "session-metrics-row" }, [
+                  el("div", { class: "session-metric" }, [el("dt", { text: "Inicio local" }), el("dd", { text: localStart })]),
+                  el("div", { class: "session-metric" }, [el("dt", { text: "Duración" }), el("dd", { text: `${decFmt.format(s.hours)} h` })]),
+                  thirdMetric,
+                  fourthMetric,
+                ]),
+                el("div", { class: "session-detail-actions" }, [goBtn, pastBtn]),
               ]),
-              el("span", { class: "channel-tag", text: channelLabel }),
+              el("div", { class: "session-detail-aside" }, [
+                el("span", { class: "channel-tag", text: channelLabel }),
+                boxArtWrap,
+              ]),
             ]),
-            el("dl", { class: "session-metrics-row" }, [
-              el("div", { class: "session-metric" }, [el("dt", { text: "Inicio local" }), el("dd", { text: localStart })]),
-              el("div", { class: "session-metric" }, [el("dt", { text: "Duración" }), el("dd", { text: `${decFmt.format(s.hours)} h` })]),
-              thirdMetric,
-              fourthMetric,
-            ]),
-            el("div", { class: "session-detail-actions" }, [goBtn, pastBtn]),
             !s.isReal
               ? el("p", { class: "muted-meta", text: "Nota: sin API de Twitch conectada, el enlace abre el canal oficial y la fecha es de muestra." })
               : null,
@@ -1181,7 +1253,7 @@
       }
       state.chartMode = selected.dataset.chartMode;
       const streams = getStreamsForMonth(state.year, state.month);
-      const stats = aggregateByGame(streams).sort((a, b) => (b.avgPerHour ?? -1) - (a.avgPerHour ?? -1) || b.hours - a.hours);
+      const stats = sortGameStats(aggregateByGame(streams));
       renderChart(streams, stats);
     };
     tabs.forEach((tab) => tab.addEventListener("click", () => activate(tab)));

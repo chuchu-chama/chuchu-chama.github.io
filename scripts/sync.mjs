@@ -44,6 +44,7 @@ function loadExisting() {
       followers: {},
       liveNow: [],
       schedule: [],
+      gameBoxArt: {},     // gameName -> official Twitch 188x250 box_art_url
       twitchVideos: {},   // videoId -> archived video metadata
       streamStats: {},    // streamId -> { channel, startedAt, title, gamePrimary, sumViewers, samples, peak, byGame }
       streams: [],
@@ -64,6 +65,7 @@ function loadExisting() {
     followers: {},
     liveNow: [],
     schedule: [],
+    gameBoxArt: {},
     twitchVideos: {},
     streamStats: {},
     streams: [],
@@ -393,9 +395,36 @@ async function syncTwitch(state) {
 
   rebuilt.sort((a, b) => (a.date === b.date ? a.startTime.localeCompare(b.startTime) : a.date.localeCompare(b.date)));
   state.streams = rebuilt;
+
+  // Fetch official Twitch category box-art thumbnails for all games in history
+  state.gameBoxArt = state.gameBoxArt || {};
+  const lookupMap = new Map(); // twitchName -> [localGameName, ...]
+  for (const s of rebuilt) {
+    if (!s.game || s.game === "Sin categoría" || state.gameBoxArt[s.game]) continue;
+    const twitchName = (s.game === "Extensible" || s.game === "Especial") ? "Special Events" : s.game;
+    if (!lookupMap.has(twitchName)) lookupMap.set(twitchName, []);
+    const arr = lookupMap.get(twitchName);
+    if (!arr.includes(s.game)) arr.push(s.game);
+  }
+  const namesToFetch = [...lookupMap.keys()];
+  for (let i = 0; i < namesToFetch.length; i += 100) {
+    const chunk = namesToFetch.slice(i, i + 100);
+    const q = chunk.map((n) => `name=${encodeURIComponent(n)}`).join("&");
+    const gamesRes = await twitchGet(`/games?${q}`, clientId, token);
+    for (const g of gamesRes?.data ?? []) {
+      const boxUrl = safeUrl(String(g.box_art_url || "").replace("{width}", "188").replace("{height}", "250"));
+      if (!boxUrl || boxUrl.includes("404_boxart")) continue;
+      for (const [tName, localNames] of lookupMap.entries()) {
+        if (tName.toLowerCase() === String(g.name || "").toLowerCase()) {
+          for (const localName of localNames) state.gameBoxArt[localName] = boxUrl;
+        }
+      }
+    }
+  }
+
   state.hasRealTwitch = true;
   state.lastTwitchSync = nowIso;
-  console.log(`[twitch] Sync OK: ${rebuilt.length} directos, ${state.liveNow.length} en vivo.`);
+  console.log(`[twitch] Sync OK: ${rebuilt.length} directos, ${state.liveNow.length} en vivo, ${Object.keys(state.gameBoxArt).length} portadas.`);
   return true;
 }
 
@@ -518,8 +547,12 @@ async function syncYouTube(state) {
           fallbackThumb: safeUrl(v.snippet?.thumbnails?.high?.url) || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
         };
       });
-    state.vodsArchive = mappedVods;
-    state.vods = mappedVods.slice(0, 9);
+    // Merge with existing archive by video ID so historical YouTube VODs are never lost
+    const archiveMap = new Map((state.vodsArchive || []).map((v) => [v.id, v]));
+    for (const v of mappedVods) archiveMap.set(v.id, v);
+    const fullArchive = [...archiveMap.values()].sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
+    state.vodsArchive = fullArchive;
+    state.vods = fullArchive.slice(0, 9);
   }
 
   state.hasRealYouTube = true;

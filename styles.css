@@ -2318,6 +2318,62 @@ tbody tr {
   background: var(--surface-raised);
 }
 
+.session-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 84px;
+  gap: var(--s-4);
+  align-items: start;
+}
+
+.session-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  min-inline-size: 0;
+}
+
+.session-detail-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--s-2);
+}
+
+.session-boxart {
+  inline-size: 76px;
+  aspect-ratio: 3 / 4;
+  border-radius: 10px;
+  overflow: clip;
+  border: 1.5px solid var(--line);
+  background: var(--cat-bg, var(--surface));
+  box-shadow: 0 3px 10px rgba(58, 30, 44, 0.14);
+}
+
+.session-boxart img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.session-boxart-fallback {
+  inline-size: 100%;
+  block-size: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px;
+  text-align: center;
+}
+
+.session-boxart-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  line-height: 1.2;
+}
+
 .session-detail-head {
   display: flex;
   justify-content: space-between;
