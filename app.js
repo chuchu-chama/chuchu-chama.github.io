@@ -254,10 +254,12 @@
     }).format(realUtc);
   }
 
+  const JUST_CHATTING_BOXART = "https://static-cdn.jtvnw.net/ttv-boxart/Just%20Chatting-188x250.jpg";
   const DEFAULT_TWITCH_BOXART = {
-    "Just Chatting": "https://static-cdn.jtvnw.net/ttv-boxart/Just%20Chatting-188x250.jpg",
-    "Extensible": "https://static-cdn.jtvnw.net/ttv-boxart/Special%20Events-188x250.jpg",
-    "Especial": "https://static-cdn.jtvnw.net/ttv-boxart/Special%20Events-188x250.jpg",
+    "Just Chatting": JUST_CHATTING_BOXART,
+    "Extensible": JUST_CHATTING_BOXART,
+    "Especial": JUST_CHATTING_BOXART,
+    "Sin categoría": JUST_CHATTING_BOXART,
     "Persona 5": "https://static-cdn.jtvnw.net/ttv-boxart/Persona%205-188x250.jpg",
     "Persona 5 Royal": "https://static-cdn.jtvnw.net/ttv-boxart/Persona%205%20Royal-188x250.jpg",
     "The Legend of Zelda: Breath of the Wild": "https://static-cdn.jtvnw.net/ttv-boxart/The%20Legend%20of%20Zelda%3A%20Breath%20of%20the%20Wild-188x250.jpg",
@@ -267,9 +269,11 @@
   };
 
   function getCategoryBoxArt(gameName) {
-    if (!gameName || gameName === "Sin categoría") return "";
+    if (!gameName || gameName === "Sin categoría" || gameName === "Extensible" || gameName === "Especial") {
+      return JUST_CHATTING_BOXART;
+    }
     const fromSync = data.gameBoxArt && data.gameBoxArt[gameName];
-    return safeUrl(fromSync) || safeUrl(DEFAULT_TWITCH_BOXART[gameName]) || "";
+    return safeUrl(fromSync) || safeUrl(DEFAULT_TWITCH_BOXART[gameName]) || JUST_CHATTING_BOXART;
   }
 
   function shouldRankByViewers(gameStats) {

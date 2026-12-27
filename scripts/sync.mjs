@@ -400,8 +400,10 @@ async function syncTwitch(state) {
   state.gameBoxArt = state.gameBoxArt || {};
   const lookupMap = new Map(); // twitchName -> [localGameName, ...]
   for (const s of rebuilt) {
-    if (!s.game || s.game === "Sin categoría" || state.gameBoxArt[s.game]) continue;
-    const twitchName = (s.game === "Extensible" || s.game === "Especial") ? "Special Events" : s.game;
+    if (!s.game) continue;
+    const isChatFallback = s.game === "Extensible" || s.game === "Especial" || s.game === "Sin categoría";
+    if (!isChatFallback && state.gameBoxArt[s.game]) continue;
+    const twitchName = isChatFallback ? "Just Chatting" : s.game;
     if (!lookupMap.has(twitchName)) lookupMap.set(twitchName, []);
     const arr = lookupMap.get(twitchName);
     if (!arr.includes(s.game)) arr.push(s.game);
