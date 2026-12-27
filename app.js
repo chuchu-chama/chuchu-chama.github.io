@@ -304,7 +304,7 @@
     const notice = $("twitch-sample-notice");
 
     if (data.hasRealTwitch) {
-      statusText.textContent = "Datos reales sincronizados";
+      statusText.textContent = "Datos sincronizados";
       const when = data.lastTwitchSync || data.updatedAt;
       if (when) {
         const fmt = new Intl.DateTimeFormat("es-ES", {
