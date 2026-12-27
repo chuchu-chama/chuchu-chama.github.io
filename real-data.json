@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T15:45:03.214Z",
-  "lastTwitchSync": "2026-12-27T15:45:01.555Z",
+  "updatedAt": "2026-12-27T16:19:19.570Z",
+  "lastTwitchSync": "2026-12-27T16:19:19.277Z",
   "lastYouTubeSync": "2026-12-27T15:45:03.214Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -550,7 +550,7 @@
       "createdAt": "2026-12-16T20:12:46Z",
       "hours": 6.23,
       "title": "EXTENSIBLE DIA 7!!",
-      "vodViews": 2247,
+      "vodViews": 2248,
       "url": "https://www.twitch.tv/videos/2960622300"
     },
     "2961504101": {
@@ -718,7 +718,7 @@
       "createdAt": "2026-12-23T20:11:47Z",
       "hours": 1.46,
       "title": "EXTENSIBLE DIA 14!!",
-      "vodViews": 1106,
+      "vodViews": 1107,
       "url": "https://www.twitch.tv/videos/2967040301"
     }
   },
@@ -1574,7 +1574,7 @@
       "hours": 6.23,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 2247,
+      "vodViews": 2248,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 7!!",
       "isReal": true
@@ -1840,7 +1840,7 @@
       "hours": 1.46,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1106,
+      "vodViews": 1107,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 14!!",
       "isReal": true
@@ -2176,5 +2176,6 @@
       "thumb": "https://i.ytimg.com/vi/9V9O_btjWMw/hq720.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/9V9O_btjWMw/hqdefault.jpg"
     }
-  ]
+  ],
+  "vodsArchive": []
 }
