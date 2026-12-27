@@ -1552,6 +1552,13 @@ h1 {
 .cat-special  { --cat-color: var(--sage-ink); --cat-bg: var(--sage-soft); }
 .cat-other    { --cat-color: var(--ink-muted); --cat-bg: var(--surface-raised); }
 
+.calendar-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+}
+
 .calendar-scroll {
   overflow-x: auto;
   scrollbar-gutter: stable;

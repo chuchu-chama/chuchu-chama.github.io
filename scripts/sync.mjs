@@ -153,9 +153,25 @@ function inferCategory(gameOrTitle) {
   return "action";
 }
 
+export function cleanGameName(raw) {
+  let s = (raw || "").trim();
+  if (!s) return "";
+  let prev;
+  do {
+    prev = s;
+    s = s
+      .replace(/\s*[\(\[]\s*(?:final|demo|parte\s*\d+|ep\.?\s*\d+|cap(?:ítulo|itulo)?\.?\s*\d+|#\d+|completo)\s*[\)\]]\s*$/i, "")
+      .replace(/\s*(?:[-–—|:]\s*)?(?:episodio|ep\.?|cap(?:ítulo|itulo)?\.?|parte|día|dia)\s*#?\s*\d+\s*$/i, "")
+      .replace(/\s*#\s*\d+\s*$/i, "")
+      .replace(/\s+final\s*$/i, "")
+      .trim();
+  } while (s !== prev);
+  return s || (raw || "").trim();
+}
+
 function inferGameFromVodTitle(title) {
   const m = /suzu juega\s+([^|–-]+)/i.exec(title || "");
-  return m ? m[1].trim() : "Directo";
+  return m ? cleanGameName(m[1]) : "Directo";
 }
 
 // Convert UTC ISO timestamp to Europe/Madrid date (YYYY-MM-DD) & HH:MM

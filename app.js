@@ -283,10 +283,10 @@
         merged.shortsRecent = real.shortsRecent;
       }
       if (real.hasRealYouTube && Array.isArray(real.vods) && real.vods.length > 0) {
-        merged.vods = real.vods;
+        merged.vods = real.vods.map(normalizeVodGame);
       }
       if (real.hasRealYouTube && Array.isArray(real.vodsArchive) && real.vodsArchive.length > 0) {
-        merged.vodsArchive = real.vodsArchive;
+        merged.vodsArchive = real.vodsArchive.map(normalizeVodGame);
       }
 
       data = merged;
@@ -371,11 +371,12 @@
         return { year: y, month: m - 1, key: k };
       });
 
-    const select = $("month-select");
-    select.replaceChildren();
-    for (const item of availableMonths) {
-      const label = capitalize(monthFmt.format(new Date(Date.UTC(item.year, item.month, 15))));
-      select.append(el("option", { value: item.key, text: label }));
+    for (const select of document.querySelectorAll("[data-month-select]")) {
+      select.replaceChildren();
+      for (const item of availableMonths) {
+        const label = capitalize(monthFmt.format(new Date(Date.UTC(item.year, item.month, 15))));
+        select.append(el("option", { value: item.key, text: label }));
+      }
     }
 
     // Default to newest month that has data
@@ -389,9 +390,11 @@
   function syncMonthControls() {
     const key = monthKey(state.year, state.month);
     const idx = availableMonths.findIndex((m) => m.key === key);
-    $("month-select").value = key;
-    $("prev-month").disabled = idx < 0 || idx === availableMonths.length - 1;
-    $("next-month").disabled = idx <= 0;
+    const prevDisabled = idx < 0 || idx === availableMonths.length - 1;
+    const nextDisabled = idx <= 0;
+    for (const select of document.querySelectorAll("[data-month-select]")) select.value = key;
+    for (const btn of document.querySelectorAll('[data-month-action="prev"]')) btn.disabled = prevDisabled;
+    for (const btn of document.querySelectorAll('[data-month-action="next"]')) btn.disabled = nextDisabled;
   }
 
   // ----- Renderers -----
@@ -1258,6 +1261,27 @@
   }
 
   // ----- Game Search Modal (YouTube VODs + Twitch past streams) -----
+  function cleanGameName(raw) {
+    let s = (raw || "").trim();
+    if (!s) return "";
+    let prev;
+    do {
+      prev = s;
+      s = s
+        .replace(/\s*[\(\[]\s*(?:final|demo|parte\s*\d+|ep\.?\s*\d+|cap(?:ítulo|itulo)?\.?\s*\d+|#\d+|completo)\s*[\)\]]\s*$/i, "")
+        .replace(/\s*(?:[-–—|:]\s*)?(?:episodio|ep\.?|cap(?:ítulo|itulo)?\.?|parte|día|dia)\s*#?\s*\d+\s*$/i, "")
+        .replace(/\s*#\s*\d+\s*$/i, "")
+        .replace(/\s+final\s*$/i, "")
+        .trim();
+    } while (s !== prev);
+    return s || (raw || "").trim();
+  }
+
+  function normalizeVodGame(v) {
+    if (!v || typeof v !== "object") return v;
+    return { ...v, game: cleanGameName(v.game) };
+  }
+
   function normalizeText(str) {
     return (str || "")
       .toLowerCase()
@@ -1273,11 +1297,13 @@
 
   function buildGameSuggestions() {
     const counts = new Map();
-    const bump = (game, category) => {
-      if (!game || game === "Sin categoría") return;
-      const cur = counts.get(game) || { game, category: category || "action", total: 0 };
+    const bump = (rawGame, category) => {
+      const game = cleanGameName(rawGame);
+      if (!game || game === "Sin categoría" || game === "Directo") return;
+      const key = normalizeText(game);
+      const cur = counts.get(key) || { game, category: category || "action", total: 0 };
       cur.total += 1;
-      counts.set(game, cur);
+      counts.set(key, cur);
     };
     for (const s of data.streams) bump(s.game, s.category);
     for (const v of getSearchableVods()) bump(v.game, v.category);
@@ -1501,28 +1527,34 @@
     $("theme-toggle").addEventListener("click", toggleTheme);
     $("theme-toggle-mobile").addEventListener("click", toggleTheme);
 
-    $("prev-month").addEventListener("click", () => {
-      const idx = availableMonths.findIndex((m) => m.key === monthKey(state.year, state.month));
-      if (idx >= 0 && idx + 1 < availableMonths.length) {
-        state.year = availableMonths[idx + 1].year;
-        state.month = availableMonths[idx + 1].month;
+    for (const btn of document.querySelectorAll('[data-month-action="prev"]')) {
+      btn.addEventListener("click", () => {
+        const idx = availableMonths.findIndex((m) => m.key === monthKey(state.year, state.month));
+        if (idx >= 0 && idx + 1 < availableMonths.length) {
+          state.year = availableMonths[idx + 1].year;
+          state.month = availableMonths[idx + 1].month;
+          renderAll();
+        }
+      });
+    }
+    for (const btn of document.querySelectorAll('[data-month-action="next"]')) {
+      btn.addEventListener("click", () => {
+        const idx = availableMonths.findIndex((m) => m.key === monthKey(state.year, state.month));
+        if (idx > 0) {
+          state.year = availableMonths[idx - 1].year;
+          state.month = availableMonths[idx - 1].month;
+          renderAll();
+        }
+      });
+    }
+    for (const select of document.querySelectorAll("[data-month-select]")) {
+      select.addEventListener("change", (e) => {
+        const [y, m] = e.target.value.split("-").map(Number);
+        state.year = y;
+        state.month = m - 1;
         renderAll();
-      }
-    });
-    $("next-month").addEventListener("click", () => {
-      const idx = availableMonths.findIndex((m) => m.key === monthKey(state.year, state.month));
-      if (idx > 0) {
-        state.year = availableMonths[idx - 1].year;
-        state.month = availableMonths[idx - 1].month;
-        renderAll();
-      }
-    });
-    $("month-select").addEventListener("change", (e) => {
-      const [y, m] = e.target.value.split("-").map(Number);
-      state.year = y;
-      state.month = m - 1;
-      renderAll();
-    });
+      });
+    }
 
     for (const btn of document.querySelectorAll("[data-channel-filter]")) {
       btn.addEventListener("click", () => {

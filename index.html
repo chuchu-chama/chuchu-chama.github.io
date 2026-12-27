@@ -182,12 +182,12 @@
 
         <div class="header-controls">
           <div class="month-switcher" role="group" aria-label="Selector de mes">
-            <button type="button" class="icon-btn-sm" id="prev-month" aria-label="Mes anterior">
+            <button type="button" class="icon-btn-sm" id="prev-month" data-month-action="prev" aria-label="Mes anterior">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
             </button>
             <label for="month-select" class="visually-hidden">Elegir mes</label>
-            <select id="month-select" class="month-select" aria-label="Mes seleccionado"></select>
-            <button type="button" class="icon-btn-sm" id="next-month" aria-label="Mes siguiente">
+            <select id="month-select" class="month-select" data-month-select aria-label="Mes seleccionado"></select>
+            <button type="button" class="icon-btn-sm" id="next-month" data-month-action="next" aria-label="Mes siguiente">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
             </button>
           </div>
@@ -288,6 +288,16 @@
             <p class="section-sub">Pulsa un día con directo para ver el enlace al canal.</p>
           </div>
           <div class="calendar-controls">
+            <div class="month-switcher" role="group" aria-label="Selector de mes del calendario">
+              <button type="button" class="icon-btn-sm" id="cal-prev-month" data-month-action="prev" aria-label="Mes anterior">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <label for="cal-month-select" class="visually-hidden">Elegir mes del calendario</label>
+              <select id="cal-month-select" class="month-select" data-month-select aria-label="Mes seleccionado en el calendario"></select>
+              <button type="button" class="icon-btn-sm" id="cal-next-month" data-month-action="next" aria-label="Mes siguiente">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
             <label class="select-wrap" for="game-filter-select">
               <span class="visually-hidden">Filtrar calendario por juego</span>
               <select id="game-filter-select" class="select-control">
