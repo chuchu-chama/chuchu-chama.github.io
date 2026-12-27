@@ -39,6 +39,9 @@
         <span class="brand-wordmark">Suzu</span>
       </a>
       <div class="mobile-actions">
+        <button type="button" class="icon-btn" id="search-open-mobile" command="show-modal" commandfor="search-dialog" aria-label="Buscar juego">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
         <button type="button" class="icon-btn" id="theme-toggle-mobile" aria-label="Cambiar entre modo claro y oscuro">
           <svg class="icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
           <svg class="icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -66,6 +69,12 @@
             <span class="brand-handle">@chuchuchama</span>
           </span>
         </a>
+
+        <button type="button" class="sidebar-search-btn" id="search-open-sidebar" command="show-modal" commandfor="search-dialog">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span>Buscar juego</span>
+          <kbd class="kbd-hint" aria-hidden="true">Ctrl K</kbd>
+        </button>
 
         <nav class="side-nav" aria-label="Secciones principales">
           <p class="nav-label">Estudio</p>
@@ -201,7 +210,7 @@
         <div class="identity-details">
           <div class="identity-top">
             <div>
-              <h2>Suzu-sama</h2>
+              <h2>Suzu</h2>
               <p class="identity-sub">VTuber hispanohablante · <span class="mono">twitch.tv/suzu</span></p>
             </div>
             <div class="channel-actions">
@@ -247,7 +256,7 @@
         <div class="section-head">
           <div>
             <h2 id="schedule-heading">Horario habitual en tu zona</h2>
-            <p class="section-sub">Hora base de Suzu: 21:00 en España (<span class="mono">Europe/Madrid</span>), calculada automáticamente con cambios de horario.</p>
+            <p class="section-sub">Hora base de Suzu: 21:00 en España (<span class="mono">Europe/Madrid</span>).</p>
           </div>
           <label class="select-wrap" for="timezone-select">
             <span class="tz-label">Tu zona:</span>
@@ -281,7 +290,7 @@
         <div class="section-head">
           <div>
             <h2 id="calendar-heading">Calendario de directos en Twitch</h2>
-            <p class="section-sub">Solo transmisiones de Twitch. Pulsa un día con directo para ver el enlace al canal.</p>
+            <p class="section-sub">Pulsa un día con directo para ver el enlace al canal.</p>
           </div>
           <div class="calendar-controls">
             <label class="select-wrap" for="game-filter-select">
@@ -320,7 +329,7 @@
         <div class="section-head">
           <div>
             <h2 id="media-heading">Suzu Shorts y Suzu Vods</h2>
-            <p class="section-sub">Miniaturas y enlaces directos a cada video real de <span class="mono">@chuchuchama/shorts</span> y <span class="mono">@ChuchuVODS</span>.</p>
+            <p class="section-sub">Miniaturas y enlaces a los videos de <span class="mono">@chuchuchama/shorts</span> y <span class="mono">@ChuchuVODS</span>.</p>
           </div>
           <a href="https://www.youtube.com/@chuchuchama/shorts" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
             <span>Abrir Suzu Shorts</span>
@@ -351,7 +360,7 @@
           <div class="card-head-row vods-head">
             <div>
               <h3>Suzu Vods · Repeticiones recientes</h3>
-              <p class="muted-meta">Pulsa cualquier miniatura para abrir el video exacto en YouTube.</p>
+              <p class="muted-meta">Haz clic a cualquier miniatura para ir al video en Youtube.</p>
             </div>
             <a href="https://www.youtube.com/@ChuchuVODS/videos" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
               <span>Ver todos los VODs</span>
@@ -367,7 +376,7 @@
         <div class="section-head">
           <div>
             <h2 id="metrics-heading">Métricas y rendimiento por juego</h2>
-            <p class="section-sub">Resumen mensual de horas transmitidas, media ponderada por hora y comparativa entre juegos (datos de muestra).</p>
+            <p class="section-sub">Resumen mensual de horas transmitidas, media ponderada por hora y comparativa entre juegos.</p>
           </div>
           <div class="channel-filter" role="group" aria-label="Filtrar por canal de Twitch">
             <button type="button" class="pill-btn is-active" data-channel-filter="all" aria-pressed="true">Todos</button>
@@ -530,6 +539,34 @@
           <button type="submit" class="btn btn-secondary">Cerrar</button>
         </form>
       </footer>
+    </div>
+  </dialog>
+
+  <!-- Native Modal: Game Search (YouTube VODs + Twitch past streams) -->
+  <dialog id="search-dialog" class="modal-dialog modal-search" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-surface">
+      <header class="dialog-head">
+        <div>
+          <p class="kpi-label">Archivo de juegos</p>
+          <h1 id="search-dialog-title" class="dialog-title">Buscar juego</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="icon-btn" aria-label="Cerrar buscador">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </form>
+      </header>
+      <div class="dialog-body search-dialog-body">
+        <search>
+          <form id="game-search-form" class="search-bar-form">
+            <label for="game-search-input" class="visually-hidden">Nombre del juego</label>
+            <svg class="icon search-input-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="game-search-input" class="search-input" placeholder="Ej. Persona 5, Zelda, Kirby, Ao Oni..." autocomplete="off" autofocus>
+          </form>
+        </search>
+        <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
+        <div id="search-results" class="search-results"></div>
+      </div>
     </div>
   </dialog>
 

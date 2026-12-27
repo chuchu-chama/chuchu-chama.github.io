@@ -286,6 +286,9 @@
       if (real.hasRealYouTube && Array.isArray(real.vods) && real.vods.length > 0) {
         merged.vods = real.vods;
       }
+      if (real.hasRealYouTube && Array.isArray(real.vodsArchive) && real.vodsArchive.length > 0) {
+        merged.vodsArchive = real.vodsArchive;
+      }
 
       data = merged;
       buildMonthOptions();
@@ -1041,7 +1044,7 @@
 
     const isBday = dt.getUTCMonth() + 1 === data.profile.birthday.month && dt.getUTCDate() === data.profile.birthday.day;
     if (isBday) {
-      body.append(el("p", { class: "insight-card", text: "Cumpleaños de Suzu-sama (10 de diciembre)." }));
+      body.append(el("p", { class: "insight-card", text: "Cumpleaños de Suzu (10 de diciembre)." }));
     }
 
     if (!sessions.length) {
@@ -1353,6 +1356,216 @@
     }
   }
 
+  // ----- Game Search Modal (YouTube VODs + Twitch past streams) -----
+  function normalizeText(str) {
+    return (str || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  }
+
+  function getSearchableVods() {
+    if (Array.isArray(data.vodsArchive) && data.vodsArchive.length > 0) return data.vodsArchive;
+    return Array.isArray(data.vods) ? data.vods : [];
+  }
+
+  function buildGameSuggestions() {
+    const counts = new Map();
+    const bump = (game, category) => {
+      if (!game || game === "Sin categoría") return;
+      const cur = counts.get(game) || { game, category: category || "action", total: 0 };
+      cur.total += 1;
+      counts.set(game, cur);
+    };
+    for (const s of data.streams) bump(s.game, s.category);
+    for (const v of getSearchableVods()) bump(v.game, v.category);
+    return [...counts.values()].sort((a, b) => b.total - a.total || collator.compare(a.game, b.game));
+  }
+
+  function renderSearchResults(rawQuery) {
+    const container = $("search-results");
+    const status = $("search-status");
+    const input = $("game-search-input");
+    const q = normalizeText(rawQuery);
+    container.replaceChildren();
+
+    const allVods = getSearchableVods();
+    if (!q) {
+      const suggestions = buildGameSuggestions();
+      status.textContent = `${suggestions.length} juegos disponibles · ${data.streams.length} streams en Twitch y ${allVods.length} VODs en YouTube`;
+      const chipsWrap = el("div", { class: "search-chips-wrap" });
+      for (const item of suggestions) {
+        const chip = el("button", { type: "button", class: `search-chip ${catClass(item.category)}` }, [
+          el("span", { class: "cat-dot", "aria-hidden": "true" }),
+          el("span", { text: item.game }),
+          el("span", { class: "search-chip-count", text: String(item.total) }),
+        ]);
+        chip.addEventListener("click", () => {
+          input.value = item.game;
+          renderSearchResults(item.game);
+        });
+        chipsWrap.append(chip);
+      }
+      container.append(
+        el("div", { class: "search-group" }, [
+          el("div", { class: "search-group-head" }, [
+            el("span", { class: "search-group-title", text: "Juegos jugados por Suzu" }),
+            el("span", { class: "muted-meta", text: "Pulsa uno o escribe arriba" }),
+          ]),
+          chipsWrap,
+        ])
+      );
+      return;
+    }
+
+    const matchesItem = (item) => {
+      const hay = normalizeText(`${item.game || ""} ${item.title || ""} ${data.categories[item.category]?.label || ""}`);
+      return hay.includes(q);
+    };
+
+    const matchedVods = allVods
+      .filter(matchesItem)
+      .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
+    const matchedStreams = data.streams
+      .filter(matchesItem)
+      .sort((a, b) => (a.date === b.date ? (b.startTime || "").localeCompare(a.startTime || "") : b.date.localeCompare(a.date)));
+
+    const total = matchedVods.length + matchedStreams.length;
+    status.textContent = total === 0
+      ? `Sin resultados para "${rawQuery.trim()}"`
+      : `${total} resultado${total === 1 ? "" : "s"} (${matchedVods.length} VOD${matchedVods.length === 1 ? "" : "s"} en YouTube · ${matchedStreams.length} stream${matchedStreams.length === 1 ? "" : "s"} en Twitch)`;
+
+    if (total === 0) {
+      container.append(
+        el("p", {
+          class: "search-empty",
+          text: `No se encontraron VODs de YouTube ni streams de Twitch para "${rawQuery.trim()}".`,
+        })
+      );
+      return;
+    }
+
+    if (matchedVods.length > 0) {
+      const list = el("ul", { class: "search-list" });
+      for (const v of matchedVods) {
+        const url = safeUrl(v.url) || data.profile.links.vods;
+        const dateLabel = v.publishedLabel || (v.publishedAt ? shortDateFmt.format(parseISODate(v.publishedAt)) : "");
+        list.append(
+          el("li", {}, [
+            el("a", {
+              class: "search-vod-item",
+              href: url,
+              target: "_blank",
+              rel: "noopener noreferrer",
+            }, [
+              el("div", { class: "search-vod-thumb" }, [
+                makeThumbImg(v.thumb, v.fallbackThumb, `Miniatura de ${v.title}`, ""),
+                v.duration ? el("span", { class: "vod-duration", text: v.duration }) : null,
+              ]),
+              el("div", { class: "search-item-main" }, [
+                el("p", { class: "search-item-title", text: v.title }),
+                el("div", { class: "search-item-meta" }, [
+                  el("span", { text: v.game }),
+                  el("span", { text: `${numFmt.format(v.views || 0)} vistas` }),
+                  dateLabel ? el("span", { text: dateLabel }) : null,
+                ]),
+              ]),
+            ]),
+          ])
+        );
+      }
+      container.append(
+        el("section", { class: "search-group" }, [
+          el("div", { class: "search-group-head" }, [
+            el("span", { class: "search-group-title", text: "VODs en YouTube (Suzu Vods)" }),
+            el("span", { class: "search-group-count", text: String(matchedVods.length) }),
+          ]),
+          list,
+        ])
+      );
+    }
+
+    if (matchedStreams.length > 0) {
+      const list = el("ul", { class: "search-list" });
+      for (const s of matchedStreams) {
+        const chLabel = s.channel === "chuchuchama" ? "Chuchuchama" : "Suzu";
+        const fallback = s.channel === "chuchuchama" ? data.profile.links.chuchuchama : data.profile.links.suzu;
+        const url = safeUrl(s.twitchUrl) || fallback;
+        const dateLabel = shortDateFmt.format(parseISODate(s.date)) + " " + s.date.slice(0, 4);
+        const metricText = hasViewerData(s)
+          ? `${numFmt.format(s.avgViewers)} media/h`
+          : typeof s.vodViews === "number"
+            ? `${numFmt.format(s.vodViews)} vistas`
+            : "";
+
+        list.append(
+          el("li", {}, [
+            el("a", {
+              class: `search-stream-item ${catClass(s.category)}`,
+              href: url,
+              target: "_blank",
+              rel: "noopener noreferrer",
+            }, [
+              el("div", { class: "search-item-main" }, [
+                el("p", { class: "search-item-title", text: s.title || s.game }),
+                el("div", { class: "search-item-meta" }, [
+                  el("span", { text: dateLabel }),
+                  el("span", { text: chLabel }),
+                  el("span", { text: `${decFmt.format(s.hours)} h` }),
+                  metricText ? el("span", { text: metricText }) : null,
+                ]),
+              ]),
+              el("span", { class: "channel-tag", text: "Ir al stream ↗" }),
+            ]),
+          ])
+        );
+      }
+      container.append(
+        el("section", { class: "search-group" }, [
+          el("div", { class: "search-group-head" }, [
+            el("span", { class: "search-group-title", text: "Streams pasados en Twitch" }),
+            el("span", { class: "search-group-count", text: String(matchedStreams.length) }),
+          ]),
+          list,
+        ])
+      );
+    }
+  }
+
+  function initGameSearch() {
+    const dialog = $("search-dialog");
+    const input = $("game-search-input");
+    const form = $("game-search-form");
+    if (!dialog || !input) return;
+
+    const openSearch = () => {
+      if (!dialog.open) dialog.showModal();
+      renderSearchResults(input.value);
+      requestAnimationFrame(() => input.focus());
+    };
+
+    $("search-open-sidebar")?.addEventListener("click", () => {
+      renderSearchResults(input.value);
+    });
+    $("search-open-mobile")?.addEventListener("click", () => {
+      renderSearchResults(input.value);
+    });
+
+    form?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      renderSearchResults(input.value);
+    });
+    input.addEventListener("input", () => renderSearchResults(input.value));
+
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        openSearch();
+      }
+    });
+  }
+
   // ----- Scroll Spy -----
   function initScrollSpy() {
     const links = [...document.querySelectorAll(".side-nav .nav-link:not(.nav-ext)")];
@@ -1379,6 +1592,7 @@
     buildMonthOptions();
     syncThemeUI();
     initPeekMascot();
+    initGameSearch();
     wireFallbacks();
     wireChartTabs();
     wireShortsTabs();

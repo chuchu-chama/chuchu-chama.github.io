@@ -72,7 +72,7 @@ window.SUZU_DATA = (() => {
             avgViewers: 642,
             peakViewers: 938,
             chatPerMin: 94,
-            title: "Especial de cumpleaños de Suzu-sama en Twitch",
+            title: "Especial de cumpleaños de Suzu en Twitch",
           });
           continue;
         }

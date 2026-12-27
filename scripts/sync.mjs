@@ -50,6 +50,7 @@ function loadExisting() {
       shortsTop: [],
       shortsRecent: [],
       vods: [],
+      vodsArchive: [],
     };
   }
   const parsed = JSON.parse(readFileSync(OUT_FILE, "utf8"));
@@ -69,6 +70,7 @@ function loadExisting() {
     shortsTop: [],
     shortsRecent: [],
     vods: [],
+    vodsArchive: [],
     ...parsed,
   };
 }
@@ -473,24 +475,24 @@ async function syncYouTube(state) {
     state.shortsRecent = [...pool].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 8);
   }
 
-  // VODs channel uploads
+  // VODs channel uploads (archive up to 500 VODs for game search, keep newest 9 for homepage grid)
   const vodsPlaylist = vodsCh?.contentDetails?.relatedPlaylists?.uploads;
   if (vodsPlaylist) {
-    const ids = await fetchPlaylistVideoIds(vodsPlaylist, apiKey, 12);
+    const ids = await fetchPlaylistVideoIds(vodsPlaylist, apiKey, 500);
     const videos = await fetchVideoDetails(ids, apiKey);
-    state.vods = videos
+    const mappedVods = videos
       .sort((a, b) => (b.snippet?.publishedAt || "").localeCompare(a.snippet?.publishedAt || ""))
-      .slice(0, 9)
       .map((v) => {
         const title = v.snippet?.title || "";
-        const game = inferGameFromVodTitle(title);
+        const inf = inferGameFromTitle(title);
+        const game = inf.game !== "Sin categoría" ? inf.game : inferGameFromVodTitle(title);
         const dur = parseIsoDuration(v.contentDetails?.duration);
         const pub = v.snippet?.publishedAt ? v.snippet.publishedAt.slice(0, 10) : "";
         return {
           id: v.id,
           title,
           game,
-          category: inferCategory(title),
+          category: inf.game !== "Sin categoría" ? inf.category : inferCategory(title),
           duration: dur.label,
           views: Number(v.statistics?.viewCount) || 0,
           publishedAt: pub,
@@ -500,11 +502,13 @@ async function syncYouTube(state) {
           fallbackThumb: safeUrl(v.snippet?.thumbnails?.high?.url) || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
         };
       });
+    state.vodsArchive = mappedVods;
+    state.vods = mappedVods.slice(0, 9);
   }
 
   state.hasRealYouTube = true;
   state.lastYouTubeSync = new Date().toISOString();
-  console.log(`[youtube] Sync OK: ${state.shortsTop.length} top shorts, ${state.shortsRecent.length} recientes, ${state.vods.length} VODs.`);
+  console.log(`[youtube] Sync OK: ${state.shortsTop.length} top shorts, ${state.shortsRecent.length} recientes, ${state.vodsArchive.length} VODs archivados.`);
   return true;
 }
 
