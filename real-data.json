@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T08:25:26.490Z",
-  "lastTwitchSync": "2026-12-27T08:25:24.798Z",
+  "updatedAt": "2026-12-27T09:11:06.358Z",
+  "lastTwitchSync": "2026-12-27T09:11:05.891Z",
   "lastYouTubeSync": "2026-12-27T08:25:26.490Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -718,7 +718,7 @@
       "createdAt": "2026-12-23T20:11:47Z",
       "hours": 1.46,
       "title": "EXTENSIBLE DIA 14!!",
-      "vodViews": 1102,
+      "vodViews": 1103,
       "url": "https://www.twitch.tv/videos/2967040301"
     }
   },
@@ -733,6 +733,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2913370759",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 3.11,
       "avgViewers": null,
@@ -740,8 +741,7 @@
       "vodViews": 1430,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2914212645",
@@ -752,6 +752,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2914212645",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 4.93,
       "avgViewers": null,
@@ -759,8 +760,7 @@
       "vodViews": 2038,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2916992695",
@@ -771,6 +771,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2916992695",
       "game": "Just Chatting",
+      "gameSource": "title",
       "category": "chat",
       "hours": 3.18,
       "avgViewers": null,
@@ -778,8 +779,7 @@
       "vodViews": 1502,
       "chatPerMin": null,
       "title": "DOMINGO DE REACCIONES OOO",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2917834793",
@@ -790,6 +790,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2917834793",
       "game": "Nekome: Nazi Hunter",
+      "gameSource": "title",
       "category": "action",
       "hours": 3.96,
       "avgViewers": null,
@@ -797,8 +798,7 @@
       "vodViews": 1719,
       "chatPerMin": null,
       "title": "LETS HUNT !Nekome #ad",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2918702437",
@@ -809,6 +809,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2918702437",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 4.45,
       "avgViewers": null,
@@ -816,8 +817,7 @@
       "vodViews": 1833,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2919585803",
@@ -828,6 +828,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2919585803",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 4.66,
       "avgViewers": null,
@@ -835,8 +836,7 @@
       "vodViews": 1920,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2920498279",
@@ -847,6 +847,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2920498279",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 4.41,
       "avgViewers": null,
@@ -854,8 +855,7 @@
       "vodViews": 1504,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2921418019",
@@ -866,6 +866,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2921418019",
       "game": "Ao Oni 2",
+      "gameSource": "title",
       "category": "horror",
       "hours": 4.34,
       "avgViewers": null,
@@ -873,8 +874,7 @@
       "vodViews": 1492,
       "chatPerMin": null,
       "title": "AO ONI 2",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2922442794",
@@ -885,6 +885,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2922442794",
       "game": "Ao Oni 2",
+      "gameSource": "title",
       "category": "horror",
       "hours": 3.11,
       "avgViewers": null,
@@ -892,8 +893,7 @@
       "vodViews": 1294,
       "chatPerMin": null,
       "title": "AO ONI 2",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2923447705",
@@ -904,6 +904,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2923447705",
       "game": "Just Chatting",
+      "gameSource": "title",
       "category": "chat",
       "hours": 3.95,
       "avgViewers": null,
@@ -911,8 +912,7 @@
       "vodViews": 1715,
       "chatPerMin": null,
       "title": "DOMINGO DE REACCIONES OOO",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2925178312",
@@ -923,6 +923,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2925178312",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 4.52,
       "avgViewers": null,
@@ -930,8 +931,7 @@
       "vodViews": 1569,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2926108424",
@@ -942,6 +942,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2926108424",
       "game": "NieR Replicant",
+      "gameSource": "title",
       "category": "action",
       "hours": 3.88,
       "avgViewers": null,
@@ -949,8 +950,7 @@
       "vodViews": 1477,
       "chatPerMin": null,
       "title": "NIER REPLICANT #2",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2926986965",
@@ -961,6 +961,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2926986965",
       "game": "NieR Replicant",
+      "gameSource": "title",
       "category": "action",
       "hours": 4.55,
       "avgViewers": null,
@@ -968,8 +969,7 @@
       "vodViews": 1643,
       "chatPerMin": null,
       "title": "NIER REPLICANT #3",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2927893372",
@@ -980,6 +980,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2927893372",
       "game": "NieR Replicant",
+      "gameSource": "title",
       "category": "action",
       "hours": 3.89,
       "avgViewers": null,
@@ -987,8 +988,7 @@
       "vodViews": 1375,
       "chatPerMin": null,
       "title": "NIER REPLICANT #4",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2928913379",
@@ -999,6 +999,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2928913379",
       "game": "Pocket Mirror",
+      "gameSource": "title",
       "category": "horror",
       "hours": 4.29,
       "avgViewers": null,
@@ -1006,8 +1007,7 @@
       "vodViews": 1762,
       "chatPerMin": null,
       "title": "POCKET MIRROR!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2929920557",
@@ -1018,6 +1018,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2929920557",
       "game": "Just Chatting",
+      "gameSource": "title",
       "category": "chat",
       "hours": 5.09,
       "avgViewers": null,
@@ -1025,8 +1026,7 @@
       "vodViews": 2227,
       "chatPerMin": null,
       "title": "DOMINGO DE REACCIONES OOO",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2930776170",
@@ -1037,6 +1037,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2930776170",
       "game": "Pocket Mirror",
+      "gameSource": "title",
       "category": "horror",
       "hours": 5.03,
       "avgViewers": null,
@@ -1044,8 +1045,7 @@
       "vodViews": 1993,
       "chatPerMin": null,
       "title": "POCKET MIRROR!! #2",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2931669022",
@@ -1056,6 +1056,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2931669022",
       "game": "Pocket Mirror",
+      "gameSource": "title",
       "category": "horror",
       "hours": 4.49,
       "avgViewers": null,
@@ -1063,8 +1064,7 @@
       "vodViews": 1766,
       "chatPerMin": null,
       "title": "POCKET MIRROR!! #3",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2932653052",
@@ -1075,6 +1075,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2932653052",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 4.12,
       "avgViewers": null,
@@ -1082,8 +1083,7 @@
       "vodViews": 2254,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2934093728",
@@ -1094,6 +1094,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2934093728",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 3.76,
       "avgViewers": null,
@@ -1101,8 +1102,7 @@
       "vodViews": 1462,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2936507816",
@@ -1113,6 +1113,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2936507816",
       "game": "Kirby's Adventure",
+      "gameSource": "title",
       "category": "nintendo",
       "hours": 4.23,
       "avgViewers": null,
@@ -1120,8 +1121,7 @@
       "vodViews": 1476,
       "chatPerMin": null,
       "title": "KIRBY ADVENTURE!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2937672345",
@@ -1132,6 +1132,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2937672345",
       "game": "Just Chatting",
+      "gameSource": "title",
       "category": "chat",
       "hours": 4.09,
       "avgViewers": null,
@@ -1139,8 +1140,7 @@
       "vodViews": 1891,
       "chatPerMin": null,
       "title": "DOMINGO DE REACCIONES OOO",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2938662068",
@@ -1151,6 +1151,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2938662068",
       "game": "Kirby's Adventure",
+      "gameSource": "title",
       "category": "nintendo",
       "hours": 3.82,
       "avgViewers": null,
@@ -1158,8 +1159,7 @@
       "vodViews": 1643,
       "chatPerMin": null,
       "title": "KIRBY ADVENTURE!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2939648114",
@@ -1170,6 +1170,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2939648114",
       "game": "The Legend of Zelda: Breath of the Wild",
+      "gameSource": "title",
       "category": "nintendo",
       "hours": 4.87,
       "avgViewers": null,
@@ -1177,8 +1178,7 @@
       "vodViews": 1764,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2939909370",
@@ -1189,6 +1189,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2939909370",
       "game": "The Legend of Zelda: Breath of the Wild",
+      "gameSource": "title",
       "category": "nintendo",
       "hours": 1.65,
       "avgViewers": null,
@@ -1196,8 +1197,7 @@
       "vodViews": 914,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2940641357",
@@ -1208,6 +1208,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2940641357",
       "game": "The Legend of Zelda: Breath of the Wild",
+      "gameSource": "title",
       "category": "nintendo",
       "hours": 7.41,
       "avgViewers": null,
@@ -1215,8 +1216,7 @@
       "vodViews": 2288,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!! #2",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2941621158",
@@ -1227,6 +1227,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2941621158",
       "game": "The Legend of Zelda: Breath of the Wild",
+      "gameSource": "title",
       "category": "nintendo",
       "hours": 6.45,
       "avgViewers": null,
@@ -1234,8 +1235,7 @@
       "vodViews": 2041,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!! #3",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2942541679",
@@ -1246,6 +1246,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2942541679",
       "game": "Just Chatting",
+      "gameSource": "title",
       "category": "chat",
       "hours": 1.52,
       "avgViewers": null,
@@ -1253,8 +1254,7 @@
       "vodViews": 1010,
       "chatPerMin": null,
       "title": "strim corto",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2945523736",
@@ -1265,6 +1265,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2945523736",
       "game": "Just Chatting",
+      "gameSource": "title",
       "category": "chat",
       "hours": 4.44,
       "avgViewers": null,
@@ -1272,8 +1273,7 @@
       "vodViews": 1928,
       "chatPerMin": null,
       "title": "LUNES DE REACCIONES OOO",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2946433316",
@@ -1284,6 +1284,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2946433316",
       "game": "The Legend of Zelda: Breath of the Wild",
+      "gameSource": "title",
       "category": "nintendo",
       "hours": 6.29,
       "avgViewers": null,
@@ -1291,8 +1292,7 @@
       "vodViews": 1912,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!! #4",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2947371613",
@@ -1303,6 +1303,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2947371613",
       "game": "Phantom Blade Zero",
+      "gameSource": "title",
       "category": "action",
       "hours": 4.05,
       "avgViewers": null,
@@ -1310,8 +1311,7 @@
       "vodViews": 1730,
       "chatPerMin": null,
       "title": "PHANTOM BLADE 0!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2948266635",
@@ -1322,6 +1322,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2948266635",
       "game": "The Legend of Zelda: Breath of the Wild",
+      "gameSource": "title",
       "category": "nintendo",
       "hours": 5.87,
       "avgViewers": null,
@@ -1329,8 +1330,7 @@
       "vodViews": 1941,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!! #5",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2950313421",
@@ -1341,6 +1341,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2950313421",
       "game": "Sin categoría",
+      "gameSource": "title",
       "category": "other",
       "hours": 3.9,
       "avgViewers": null,
@@ -1348,8 +1349,7 @@
       "vodViews": 1842,
       "chatPerMin": null,
       "title": "uh oh",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2951359736",
@@ -1360,6 +1360,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2951359736",
       "game": "Just Chatting",
+      "gameSource": "title",
       "category": "chat",
       "hours": 4.09,
       "avgViewers": null,
@@ -1367,8 +1368,7 @@
       "vodViews": 1977,
       "chatPerMin": null,
       "title": "DOMINGO DE REACCIONES OOO",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2954983766",
@@ -1379,6 +1379,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2954983766",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 8.71,
       "avgViewers": null,
@@ -1386,8 +1387,7 @@
       "vodViews": 3747,
       "chatPerMin": null,
       "title": "EXTENSIBLE DE CUMPLEAÑOS!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2955916104",
@@ -1398,6 +1398,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2955916104",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 10.75,
       "avgViewers": null,
@@ -1405,8 +1406,7 @@
       "vodViews": 3570,
       "chatPerMin": null,
       "title": "EXTENSIBLE DE CUMPLEAÑOS!! DIA 2",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2956938675",
@@ -1417,6 +1417,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2956938675",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 0.92,
       "avgViewers": null,
@@ -1424,8 +1425,7 @@
       "vodViews": 707,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 3!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2956992218",
@@ -1436,6 +1436,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2956992218",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 3.29,
       "avgViewers": null,
@@ -1443,8 +1444,7 @@
       "vodViews": 1573,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 3!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2957166014",
@@ -1455,6 +1455,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2957166014",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 6.26,
       "avgViewers": null,
@@ -1462,8 +1463,7 @@
       "vodViews": 1034,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2957948412",
@@ -1474,6 +1474,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2957948412",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 4.12,
       "avgViewers": null,
@@ -1481,8 +1482,7 @@
       "vodViews": 2080,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 4!! DOMINGO DE REACCIONES OOO",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2958152051",
@@ -1493,6 +1493,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2958152051",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 6.12,
       "avgViewers": null,
@@ -1500,8 +1501,7 @@
       "vodViews": 803,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2958825995",
@@ -1512,6 +1512,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2958825995",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 4.2,
       "avgViewers": null,
@@ -1519,8 +1520,7 @@
       "vodViews": 1930,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2959043375",
@@ -1531,6 +1531,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2959043375",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 5.68,
       "avgViewers": null,
@@ -1538,8 +1539,7 @@
       "vodViews": 1020,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2959721347",
@@ -1550,6 +1550,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2959721347",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 5.29,
       "avgViewers": null,
@@ -1557,8 +1558,7 @@
       "vodViews": 1939,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 6!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2960622300",
@@ -1569,6 +1569,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2960622300",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 6.23,
       "avgViewers": null,
@@ -1576,8 +1577,7 @@
       "vodViews": 2247,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 7!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2961504101",
@@ -1588,6 +1588,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2961504101",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 2.68,
       "avgViewers": null,
@@ -1595,8 +1596,7 @@
       "vodViews": 1435,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 8!! el final se acerca",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2961631995",
@@ -1607,6 +1607,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2961631995",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 3.01,
       "avgViewers": null,
@@ -1614,8 +1615,7 @@
       "vodViews": 735,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2961775654",
@@ -1626,6 +1626,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2961775654",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 2.95,
       "avgViewers": null,
@@ -1633,8 +1634,7 @@
       "vodViews": 436,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2962387663",
@@ -1645,6 +1645,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2962387663",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 3.32,
       "avgViewers": null,
@@ -1652,8 +1653,7 @@
       "vodViews": 1864,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 9!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2962554828",
@@ -1664,6 +1664,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2962554828",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 6.85,
       "avgViewers": null,
@@ -1671,8 +1672,7 @@
       "vodViews": 991,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2963356928",
@@ -1683,6 +1683,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2963356928",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 1.76,
       "avgViewers": null,
@@ -1690,8 +1691,7 @@
       "vodViews": 1018,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 10!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2963450931",
@@ -1702,6 +1702,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2963450931",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 6.97,
       "avgViewers": null,
@@ -1709,8 +1710,7 @@
       "vodViews": 1203,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2964315574",
@@ -1721,6 +1721,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2964315574",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 4.55,
       "avgViewers": null,
@@ -1728,8 +1729,7 @@
       "vodViews": 2175,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 11!! DOMINGO DE REACCIONES OOO",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2964608358",
@@ -1740,6 +1740,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2964608358",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 2.79,
       "avgViewers": null,
@@ -1747,8 +1748,7 @@
       "vodViews": 554,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2965203331",
@@ -1759,6 +1759,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2965203331",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 2.07,
       "avgViewers": null,
@@ -1766,8 +1767,7 @@
       "vodViews": 999,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 12!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2965328998",
@@ -1778,6 +1778,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2965328998",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 7.78,
       "avgViewers": null,
@@ -1785,8 +1786,7 @@
       "vodViews": 1177,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2966123150",
@@ -1797,6 +1797,7 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2966123150",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 3.02,
       "avgViewers": null,
@@ -1804,8 +1805,7 @@
       "vodViews": 1418,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 13!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2966283790",
@@ -1816,6 +1816,7 @@
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2966283790",
       "game": "Persona 5",
+      "gameSource": "title",
       "category": "action",
       "hours": 6.65,
       "avgViewers": null,
@@ -1823,8 +1824,7 @@
       "vodViews": 1020,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     },
     {
       "id": "tv-2967040301",
@@ -1835,15 +1835,15 @@
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2967040301",
       "game": "Extensible",
+      "gameSource": "title",
       "category": "special",
       "hours": 1.46,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1102,
+      "vodViews": 1103,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 14!!",
-      "isReal": true,
-      "gameSource": "title"
+      "isReal": true
     }
   ],
   "shortsTop": [
