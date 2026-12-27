@@ -101,13 +101,53 @@ function formatShortViews(count) {
   return `${n} vistas`;
 }
 
+const GAME_RULES = [
+  { pattern: /breath of the wild/i, game: "The Legend of Zelda: Breath of the Wild", category: "nintendo" },
+  { pattern: /tears of the kingdom/i, game: "The Legend of Zelda: Tears of the Kingdom", category: "nintendo" },
+  { pattern: /echoes of wisdom/i, game: "The Legend of Zelda: Echoes of Wisdom", category: "nintendo" },
+  { pattern: /kirby/i, game: "Kirby's Adventure", category: "nintendo" },
+  { pattern: /mario party|jamboree/i, game: "Super Mario Party Jamboree", category: "party" },
+  { pattern: /mario sunshine/i, game: "Super Mario Sunshine", category: "nintendo" },
+  { pattern: /mario world/i, game: "Super Mario World", category: "nintendo" },
+  { pattern: /luigi'?s? mansion/i, game: "Luigi's Mansion 2 HD", category: "nintendo" },
+  { pattern: /persona\s*5/i, game: "Persona 5", category: "action" },
+  { pattern: /persona\s*3/i, game: "Persona 3 Reload", category: "action" },
+  { pattern: /phantom blade/i, game: "Phantom Blade Zero", category: "action" },
+  { pattern: /nier\s*replicant/i, game: "NieR Replicant", category: "action" },
+  { pattern: /nier\s*:?\s*automata/i, game: "NieR: Automata", category: "action" },
+  { pattern: /onimusha/i, game: "Onimusha: Way of the Sword", category: "action" },
+  { pattern: /stellar blade/i, game: "Stellar Blade", category: "action" },
+  { pattern: /wukong/i, game: "Black Myth: Wukong", category: "action" },
+  { pattern: /nekome/i, game: "Nekome: Nazi Hunter", category: "action" },
+  { pattern: /ao\s*oni\s*2/i, game: "Ao Oni 2", category: "horror" },
+  { pattern: /ao\s*oni/i, game: "Ao Oni", category: "horror" },
+  { pattern: /pocket mirror/i, game: "Pocket Mirror", category: "horror" },
+  { pattern: /sally face/i, game: "Sally Face", category: "horror" },
+  { pattern: /shinkansen/i, game: "SHINKANSEN 0", category: "horror" },
+  { pattern: /plant shop/i, game: "The Plant Shop", category: "horror" },
+  { pattern: /extensible|subathon/i, game: "Extensible", category: "special" },
+  { pattern: /cumple|aniversario|especial/i, game: "Especial", category: "special" },
+  { pattern: /reaccion|just chatting|charla|chisme|strim corto/i, game: "Just Chatting", category: "chat" },
+];
+
+export function inferGameFromTitle(title) {
+  const t = title || "";
+  for (const rule of GAME_RULES) {
+    if (rule.pattern.test(t)) {
+      return { game: rule.game, category: rule.category };
+    }
+  }
+  return { game: "Sin categoría", category: "other" };
+}
+
 function inferCategory(gameOrTitle) {
   const t = (gameOrTitle || "").toLowerCase();
-  if (/just chatting|charla|chisme|reaccion|react/.test(t)) return "chat";
-  if (/cumple|especial|aniversario|evento|subathon/.test(t)) return "special";
+  if (/sin categor/.test(t)) return "other";
+  if (/just chatting|charla|chisme|reaccion|react|strim corto/.test(t)) return "chat";
+  if (/extensible|cumple|especial|aniversario|evento|subathon/.test(t)) return "special";
   if (/mario party|collab|jamboree|kart|party|among us|lethal/.test(t)) return "party";
-  if (/terror|horror|sally face|shinkansen|plant shop|fnaf|resident|silent|indie/.test(t)) return "horror";
-  if (/zelda|mario|kirby|luigi|nintendo|pokemon|pokémon|animal crossing|splatoon|metroid|dk|donkey/.test(t)) return "nintendo";
+  if (/ao oni|pocket mirror|terror|horror|sally face|shinkansen|plant shop|fnaf|resident|silent|indie/.test(t)) return "horror";
+  if (/zelda|breath of the wild|tears of the kingdom|echoes of wisdom|mario|kirby|luigi|nintendo|pokemon|pokémon|animal crossing|splatoon|metroid|dk|donkey/.test(t)) return "nintendo";
   return "action";
 }
 
@@ -278,7 +318,10 @@ async function syncTwitch(state) {
     if (v.streamId) seenStreamIds.add(v.streamId);
     const polled = v.streamId ? state.streamStats[v.streamId] : null;
     const gameEntries = polled ? Object.entries(polled.byGame).sort((a, b) => b[1].samples - a[1].samples) : [];
-    const primaryGame = gameEntries[0]?.[0] || v.title || "Directo en Twitch";
+    const polledGame = gameEntries[0]?.[0] || "";
+    const inferred = inferGameFromTitle(v.title);
+    const primaryGame = polledGame || inferred.game;
+    const category = polledGame ? inferCategory(polledGame) : inferred.category;
     const avgViewers = polled && polled.samples > 0 ? Math.round(polled.sumViewers / polled.samples) : null;
     const peakViewers = polled && polled.samples > 0 ? polled.peak : null;
 
@@ -291,7 +334,8 @@ async function syncTwitch(state) {
       channel: v.channel,
       twitchUrl: v.url,
       game: primaryGame,
-      category: inferCategory(`${primaryGame} ${v.title}`),
+      gameSource: polledGame ? "twitch" : "title",
+      category,
       hours: v.hours,
       avgViewers,
       peakViewers,

@@ -90,8 +90,51 @@
     return str ? str.charAt(0).toUpperCase() + str.slice(1) : "";
   }
 
+  const GAME_RULES = [
+    { pattern: /breath of the wild/i, game: "The Legend of Zelda: Breath of the Wild", category: "nintendo" },
+    { pattern: /tears of the kingdom/i, game: "The Legend of Zelda: Tears of the Kingdom", category: "nintendo" },
+    { pattern: /echoes of wisdom/i, game: "The Legend of Zelda: Echoes of Wisdom", category: "nintendo" },
+    { pattern: /kirby/i, game: "Kirby's Adventure", category: "nintendo" },
+    { pattern: /mario party|jamboree/i, game: "Super Mario Party Jamboree", category: "party" },
+    { pattern: /mario sunshine/i, game: "Super Mario Sunshine", category: "nintendo" },
+    { pattern: /mario world/i, game: "Super Mario World", category: "nintendo" },
+    { pattern: /luigi'?s? mansion/i, game: "Luigi's Mansion 2 HD", category: "nintendo" },
+    { pattern: /persona\s*5/i, game: "Persona 5", category: "action" },
+    { pattern: /persona\s*3/i, game: "Persona 3 Reload", category: "action" },
+    { pattern: /phantom blade/i, game: "Phantom Blade Zero", category: "action" },
+    { pattern: /nier\s*replicant/i, game: "NieR Replicant", category: "action" },
+    { pattern: /nier\s*:?\s*automata/i, game: "NieR: Automata", category: "action" },
+    { pattern: /onimusha/i, game: "Onimusha: Way of the Sword", category: "action" },
+    { pattern: /stellar blade/i, game: "Stellar Blade", category: "action" },
+    { pattern: /wukong/i, game: "Black Myth: Wukong", category: "action" },
+    { pattern: /nekome/i, game: "Nekome: Nazi Hunter", category: "action" },
+    { pattern: /ao\s*oni\s*2/i, game: "Ao Oni 2", category: "horror" },
+    { pattern: /ao\s*oni/i, game: "Ao Oni", category: "horror" },
+    { pattern: /pocket mirror/i, game: "Pocket Mirror", category: "horror" },
+    { pattern: /sally face/i, game: "Sally Face", category: "horror" },
+    { pattern: /shinkansen/i, game: "SHINKANSEN 0", category: "horror" },
+    { pattern: /plant shop/i, game: "The Plant Shop", category: "horror" },
+    { pattern: /extensible|subathon/i, game: "Extensible", category: "special" },
+    { pattern: /cumple|aniversario|especial/i, game: "Especial", category: "special" },
+    { pattern: /reaccion|just chatting|charla|chisme|strim corto/i, game: "Just Chatting", category: "chat" },
+  ];
+
+  function normalizeStreamGame(s) {
+    if (!s || s.gameSource === "twitch") return s;
+    // Normalize older real-data.json rows where game fell back to the raw stream title
+    if (s.isReal && (!s.game || s.game === s.title || s.game === "Directo en Twitch")) {
+      for (const rule of GAME_RULES) {
+        if (rule.pattern.test(s.title || "")) {
+          return { ...s, game: rule.game, category: rule.category };
+        }
+      }
+      return { ...s, game: "Sin categoría", category: "other" };
+    }
+    return s;
+  }
+
   function catClass(cat) {
-    return Object.hasOwn(data.categories, cat) ? `cat-${cat}` : "cat-action";
+    return Object.hasOwn(data.categories, cat) ? `cat-${cat}` : "cat-other";
   }
 
   function parseISODate(iso) {
@@ -233,7 +276,7 @@
         schedule: Array.isArray(real.schedule) ? real.schedule : [],
       };
 
-      if (merged.hasRealTwitch) merged.streams = real.streams;
+      if (merged.hasRealTwitch) merged.streams = real.streams.map(normalizeStreamGame);
       if (real.hasRealYouTube && Array.isArray(real.shortsTop) && real.shortsTop.length > 0) {
         merged.shortsTop = real.shortsTop;
       }
@@ -863,7 +906,8 @@
 
     const headers = $("games-table").tHead.rows[0].cells;
     for (let i = 0; i < headers.length; i++) headers[i].removeAttribute("aria-sort");
-    headers[3].setAttribute("aria-sort", "descending");
+    const hasAnyViewers = gameStats.some((g) => g.avgPerHour !== null);
+    headers[hasAnyViewers ? 3 : 2].setAttribute("aria-sort", "descending");
   }
 
   function makeThumbImg(src, fallback, alt, className) {

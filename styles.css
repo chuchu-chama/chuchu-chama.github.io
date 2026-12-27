@@ -1255,6 +1255,7 @@ h1 {
 .cat-chat     { --cat-color: var(--gold-ink); --cat-bg: var(--gold-soft); }
 .cat-horror   { --cat-color: var(--cocoa-ink); --cat-bg: var(--cocoa-soft); }
 .cat-special  { --cat-color: var(--sage-ink); --cat-bg: var(--sage-soft); }
+.cat-other    { --cat-color: var(--ink-muted); --cat-bg: var(--surface-raised); }
 
 .calendar-scroll {
   overflow-x: auto;

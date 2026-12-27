@@ -16,7 +16,8 @@ window.SUZU_DATA = (() => {
     party: { label: "Party / Collab" },
     chat: { label: "Just Chatting" },
     horror: { label: "Terror / Indie" },
-    special: { label: "Especial" },
+    special: { label: "Especial / Extensible" },
+    other: { label: "Sin categoría" },
   };
 
   // Monthly schedule themes aligned with real series from @ChuchuVODS
