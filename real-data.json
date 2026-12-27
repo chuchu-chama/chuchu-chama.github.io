@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T21:44:41.586Z",
-  "lastTwitchSync": "2026-12-27T21:44:37.964Z",
+  "updatedAt": "2026-12-27T22:17:27.401Z",
+  "lastTwitchSync": "2026-12-27T22:17:27.201Z",
   "lastYouTubeSync": "2026-12-27T21:44:41.586Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "viewers": 171,
+      "viewers": 168,
       "startedAt": "2026-12-27T20:06:01Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -752,7 +752,7 @@
       "date": "2026-12-27",
       "startTime": "21:06",
       "createdAt": "2026-12-27T20:06:07Z",
-      "hours": 1.64,
+      "hours": 2.19,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "vodViews": 4,
       "url": "https://www.twitch.tv/videos/2970535880"
@@ -764,17 +764,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-27T20:06:01Z",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "sumViewers": 508,
-      "samples": 4,
+      "sumViewers": 676,
+      "samples": 5,
       "peak": 171,
       "byGame": {
         "Just Chatting": {
-          "sum": 508,
-          "samples": 4,
+          "sum": 676,
+          "samples": 5,
           "peak": 171
         }
       },
-      "lastSampleAt": "2026-12-27T21:44:37.964Z"
+      "lastSampleAt": "2026-12-27T22:17:27.201Z"
     }
   },
   "streams": [
@@ -1910,8 +1910,8 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 1.64,
-      "avgViewers": 127,
+      "hours": 2.19,
+      "avgViewers": 135,
       "peakViewers": 171,
       "vodViews": 4,
       "chatPerMin": null,
