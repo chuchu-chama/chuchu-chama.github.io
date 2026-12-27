@@ -850,7 +850,7 @@ h1 {
   position: absolute;
   inset-block-start: 22px;
   inset-inline-end: 10px;
-  z-index: 2;
+  z-index: 4;
   display: grid;
   place-items: center;
   inline-size: 24px;
@@ -863,6 +863,63 @@ h1 {
   pointer-events: auto;
   opacity: 0;
   transition: opacity var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
+}
+
+.peek-pat-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.peek-pat-hand {
+  position: absolute;
+  inset-block-start: 28px;
+  inset-inline-start: -18px;
+  inline-size: 148px;
+  block-size: 98px;
+  opacity: 0;
+  transform-origin: 20% 66%;
+  transform: translate3d(-34px, -22px, 0) rotate(-14deg);
+  filter: drop-shadow(0 3px 6px rgba(58, 30, 44, 0.20));
+  will-change: transform, opacity;
+}
+
+.peek-hearts {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.peek-heart {
+  position: absolute;
+  fill: #f48bb6;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.peek-heart-1 {
+  inline-size: 15px;
+  block-size: 15px;
+  inset-block-start: 108px;
+  inset-inline-start: 8px;
+}
+
+.peek-heart-2 {
+  inline-size: 13px;
+  block-size: 13px;
+  inset-block-start: 62px;
+  inset-inline-end: 18px;
+  fill: #f7a4c6;
+}
+
+.peek-heart-3 {
+  inline-size: 14px;
+  block-size: 14px;
+  inset-block-start: 96px;
+  inset-inline-end: 12px;
+  fill: #e877a8;
 }
 
 .suzu-peek:hover .peek-dismiss,

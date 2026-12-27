@@ -8,6 +8,8 @@ function initChibiMascot() {
   const dock = document.getElementById("suzu-peek");
   const wrap = document.getElementById("peek-chibi");
   const dismissBtn = document.getElementById("peek-dismiss");
+  const patHand = document.getElementById("peek-pat-hand");
+  const patHearts = [...document.querySelectorAll("#peek-hearts .peek-heart")];
   if (!dock || !wrap) return;
 
   try {
@@ -691,31 +693,69 @@ function initChibiMascot() {
   let blinkTimer = 2.6;
   let blinkPhase = -1;
   let happyUntil = 0;
-  let hopVel = 0;
-  let hopY = 0;
+  let patElapsed = -1;
+  let patEnd = 0;
   let rafId = 0;
   let disposed = false;
 
-  const triggerHappy = () => {
-    happyUntil = performance.now() + 1400;
-    if (!REDUCE_MOTION_MQ.matches) hopVel = 0.16;
-    else {
+  const PAT_IN = 0.24;
+  const PAT_OUT = 0.34;
+  const PAT_CYCLE = 0.52;
+  const HEART_STARTS = [0.22, 0.72, 1.22];
+  const HEART_LIFETIME = 1.05;
+
+  const resetPatVisuals = () => {
+    if (patHand) {
+      patHand.style.opacity = "0";
+      patHand.style.transform = "translate3d(-34px, -22px, 0) rotate(-14deg)";
+    }
+    for (const h of patHearts) {
+      h.style.opacity = "0";
+      h.style.transform = "translate3d(0, 0, 0) scale(0.5)";
+    }
+    headPivot.scale.set(1, 1, 1);
+    ahogePivot.scale.set(1, 1, 1);
+  };
+
+  const triggerHeadpat = () => {
+    const now = performance.now();
+    happyUntil = now + 2400;
+
+    if (REDUCE_MOTION_MQ.matches) {
       drawFace({ happy: true });
       renderer.render(scene, camera);
+      if (patHand) {
+        patHand.style.opacity = "1";
+        patHand.style.transform = "translate3d(0px, 2px, 0) rotate(2deg)";
+      }
+      if (patHearts[0]) {
+        patHearts[0].style.opacity = "0.95";
+        patHearts[0].style.transform = "translate3d(-4px, -10px, 0) scale(1)";
+      }
       window.setTimeout(() => {
         if (!disposed) {
+          resetPatVisuals();
           drawFace({ happy: false });
           renderer.render(scene, camera);
         }
-      }, 1200);
+      }, 1400);
+      return;
+    }
+
+    if (patElapsed < 0) {
+      patElapsed = 0;
+      patEnd = 2.12;
+    } else {
+      // Seamlessly extend patting if clicked again
+      patEnd = Math.max(patEnd, patElapsed + 1.42);
     }
   };
 
-  wrap.addEventListener("click", triggerHappy);
+  wrap.addEventListener("click", triggerHeadpat);
   wrap.addEventListener("keydown", (e) => {
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
-      triggerHappy();
+      triggerHeadpat();
     }
   });
 
@@ -776,38 +816,87 @@ function initChibiMascot() {
     const t = clock.elapsedTime;
     const now = performance.now();
 
-    const damp = 1 - Math.exp(-8.5 * dt);
-    curYaw += (targetYaw - curYaw) * damp;
-    curPitch += (targetPitch - curPitch) * damp;
-    curEyeX += (targetYaw / 0.56 - curEyeX) * (1 - Math.exp(-12 * dt));
-    curEyeY += (targetPitch / 0.36 - curEyeY) * (1 - Math.exp(-12 * dt));
+    // Headpat animation state
+    let handPresence = 0;
+    let press = 0;
+    if (patElapsed >= 0) {
+      patElapsed += dt;
+      if (patElapsed >= patEnd) {
+        patElapsed = -1;
+        resetPatVisuals();
+      } else {
+        const inRaw = Math.min(1, patElapsed / PAT_IN);
+        const inEase = 1 - Math.pow(1 - inRaw, 3);
+        const outStart = patEnd - PAT_OUT;
+        const outRaw = patElapsed > outStart ? Math.min(1, (patElapsed - outStart) / PAT_OUT) : 0;
+        const outEase = Math.pow(outRaw, 2.2);
+        handPresence = inEase * (1 - outEase);
 
-    hopY += hopVel;
-    hopVel -= 0.014;
-    if (hopY < 0) {
-      hopY = 0;
-      hopVel = 0;
+        if (patElapsed > PAT_IN * 0.65) {
+          const cyclePos = ((patElapsed - PAT_IN * 0.65) / PAT_CYCLE) % 1;
+          press = Math.pow(Math.sin(cyclePos * Math.PI), 1.5) * handPresence;
+        }
+
+        if (patHand) {
+          const sx = (1 - handPresence) * -34;
+          const sy = (1 - handPresence) * -22;
+          const px = press * 4.0;
+          const py = press * 9.5;
+          const rot = (1 - handPresence) * -14 + press * 5.2;
+          patHand.style.opacity = handPresence.toFixed(3);
+          patHand.style.transform = `translate3d(${(sx + px).toFixed(1)}px, ${(sy + py).toFixed(1)}px, 0) rotate(${rot.toFixed(1)}deg)`;
+        }
+
+        patHearts.forEach((heart, idx) => {
+          const localT = (patElapsed - HEART_STARTS[idx]) % 1.56;
+          if (patElapsed < HEART_STARTS[idx] || localT > HEART_LIFETIME || outRaw > 0.6) {
+            heart.style.opacity = "0";
+            return;
+          }
+          const u = localT / HEART_LIFETIME;
+          const alpha = Math.sin(u * Math.PI) * (1 - outRaw);
+          const sway = Math.sin(u * Math.PI * 2 + idx) * 6;
+          const rise = -u * 30;
+          const sc = 0.65 + Math.sin(u * Math.PI) * 0.42;
+          heart.style.opacity = Math.max(0, alpha * 0.92).toFixed(3);
+          heart.style.transform = `translate3d(${sway.toFixed(1)}px, ${rise.toFixed(1)}px, 0) scale(${sc.toFixed(2)})`;
+        });
+      }
     }
+
+    const goalYaw = handPresence > 0.01 ? targetYaw * (1 - handPresence) + -0.10 * handPresence : targetYaw;
+    const goalPitch = handPresence > 0.01 ? targetPitch * (1 - handPresence) + (0.06 + press * 0.09) * handPresence : targetPitch;
+
+    const damp = 1 - Math.exp(-8.5 * dt);
+    curYaw += (goalYaw - curYaw) * damp;
+    curPitch += (goalPitch - curPitch) * damp;
+    curEyeX += (goalYaw / 0.56 - curEyeX) * (1 - Math.exp(-12 * dt));
+    curEyeY += (goalPitch / 0.36 - curEyeY) * (1 - Math.exp(-12 * dt));
 
     const breath = Math.sin(t * 2.1) * 0.028;
-    root.position.y = -0.62 + breath + hopY;
+    root.position.y = -0.62 + breath - press * 0.09;
     headPivot.rotation.y = curYaw;
     headPivot.rotation.x = curPitch;
-    headPivot.rotation.z = -curYaw * 0.16;
+    headPivot.rotation.z = -curYaw * 0.16 + handPresence * (0.06 + press * 0.04);
 
-    ahogePivot.rotation.z = Math.sin(t * 2.6) * 0.07 - curYaw * 0.25;
+    // Adorable anime head squish on each pat
+    headPivot.scale.set(1 + press * 0.06, 1 - press * 0.10, 1 + press * 0.045);
+
+    ahogePivot.rotation.z = Math.sin(t * 2.6) * 0.07 - curYaw * 0.25 + press * 0.28;
     ahogePivot.rotation.x = -curPitch * 0.2;
+    ahogePivot.scale.set(1, 1 - press * 0.48, 1);
 
     for (const e of earPivots) {
-      const twitch = Math.sin(t * 1.4 + e.side) > 0.97 ? Math.sin(t * 22) * 0.08 : 0;
-      e.pivot.rotation.z = e.baseZ + twitch - curYaw * 0.08 * e.side;
+      const twitch = handPresence < 0.1 && Math.sin(t * 1.4 + e.side) > 0.97 ? Math.sin(t * 22) * 0.08 : 0;
+      const earSquish = -e.side * press * 0.26;
+      e.pivot.rotation.z = e.baseZ + twitch + earSquish - curYaw * 0.08 * e.side;
     }
     for (const tail of tailPivots) {
-      tail.pivot.rotation.z = Math.sin(t * 2.0 + tail.side) * 0.05 - curYaw * 0.22;
+      tail.pivot.rotation.z = Math.sin(t * 2.0 + tail.side) * 0.05 - curYaw * 0.22 - tail.side * press * 0.10;
       tail.pivot.rotation.x = curPitch * 0.25;
     }
 
-    const isHappy = now < happyUntil;
+    const isHappy = patElapsed >= 0 || now < happyUntil;
     if (!isHappy) {
       if (blinkPhase < 0) {
         blinkTimer -= dt;
