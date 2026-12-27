@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T20:13:51.179Z",
-  "lastTwitchSync": "2026-12-27T20:13:46.864Z",
+  "updatedAt": "2026-12-27T20:28:18.392Z",
+  "lastTwitchSync": "2026-12-27T20:28:17.883Z",
   "lastYouTubeSync": "2026-12-27T20:13:51.179Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28260,
+    "suzu": 28261,
     "chuchuchama": 2382,
     "youtube": 19100
   },
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "viewers": 66,
+      "viewers": 115,
       "startedAt": "2026-12-27T20:06:01Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -739,7 +739,7 @@
       "date": "2026-12-27",
       "startTime": "21:06",
       "createdAt": "2026-12-27T20:06:07Z",
-      "hours": 0.13,
+      "hours": 0.37,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "vodViews": 0,
       "url": "https://www.twitch.tv/videos/2970535880"
@@ -751,17 +751,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-27T20:06:01Z",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "sumViewers": 66,
-      "samples": 1,
-      "peak": 66,
+      "sumViewers": 181,
+      "samples": 2,
+      "peak": 115,
       "byGame": {
         "Just Chatting": {
-          "sum": 66,
-          "samples": 1,
-          "peak": 66
+          "sum": 181,
+          "samples": 2,
+          "peak": 115
         }
       },
-      "lastSampleAt": "2026-12-27T20:13:46.864Z"
+      "lastSampleAt": "2026-12-27T20:28:17.883Z"
     }
   },
   "streams": [
@@ -1897,9 +1897,9 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 0.13,
-      "avgViewers": 66,
-      "peakViewers": 66,
+      "hours": 0.37,
+      "avgViewers": 91,
+      "peakViewers": 115,
       "vodViews": 0,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
