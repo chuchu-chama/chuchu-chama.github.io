@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T17:43:06.970Z",
-  "lastTwitchSync": "2026-12-27T17:43:06.592Z",
-  "lastYouTubeSync": "2026-12-27T17:02:13.767Z",
+  "updatedAt": "2026-12-27T18:15:47.939Z",
+  "lastTwitchSync": "2026-12-27T18:15:45.168Z",
+  "lastYouTubeSync": "2026-12-27T18:15:47.939Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -46,7 +46,7 @@
       "createdAt": "2026-11-01T20:13:07Z",
       "hours": 3.18,
       "title": "DOMINGO DE REACCIONES OOO",
-      "vodViews": 1502,
+      "vodViews": 1503,
       "url": "https://www.twitch.tv/videos/2916992695"
     },
     "2917834793": {
@@ -718,7 +718,7 @@
       "createdAt": "2026-12-23T20:11:47Z",
       "hours": 1.46,
       "title": "EXTENSIBLE DIA 14!!",
-      "vodViews": 1109,
+      "vodViews": 1110,
       "url": "https://www.twitch.tv/videos/2967040301"
     }
   },
@@ -776,7 +776,7 @@
       "hours": 3.18,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1502,
+      "vodViews": 1503,
       "chatPerMin": null,
       "title": "DOMINGO DE REACCIONES OOO",
       "isReal": true
@@ -1840,7 +1840,7 @@
       "hours": 1.46,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1109,
+      "vodViews": 1110,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 14!!",
       "isReal": true
@@ -1954,13 +1954,26 @@
   ],
   "shortsRecent": [
     {
+      "id": "TvCT7ugKWb4",
+      "title": "no puedo utilizarlo todavía, está blando",
+      "publishedAt": "2026-12-27T18:00:11Z",
+      "seconds": 27,
+      "duration": "0:27",
+      "views": 139,
+      "likes": 13,
+      "viewsLabel": "139 vistas",
+      "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
+      "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
+      "fallbackThumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/hqdefault.jpg"
+    },
+    {
       "id": "PbXAWzNxdvg",
       "title": "que estas leyendo? 🫪",
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1587,
-      "likes": 169,
+      "views": 1625,
+      "likes": 171,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
       "thumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/oar2.jpg",
@@ -1972,9 +1985,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 521,
+      "views": 526,
       "likes": 57,
-      "viewsLabel": "521 vistas",
+      "viewsLabel": "526 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -1985,8 +1998,8 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1383,
-      "likes": 162,
+      "views": 1404,
+      "likes": 164,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
@@ -1998,9 +2011,9 @@
       "publishedAt": "2026-12-22T18:00:19Z",
       "seconds": 30,
       "duration": "0:30",
-      "views": 284,
+      "views": 287,
       "likes": 65,
-      "viewsLabel": "284 vistas",
+      "viewsLabel": "287 vistas",
       "url": "https://www.youtube.com/shorts/lSzUHiwJGKI",
       "thumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/hqdefault.jpg"
@@ -2037,25 +2050,12 @@
       "publishedAt": "2026-12-19T18:00:23Z",
       "seconds": 30,
       "duration": "0:30",
-      "views": 848,
+      "views": 847,
       "likes": 91,
-      "viewsLabel": "848 vistas",
+      "viewsLabel": "847 vistas",
       "url": "https://www.youtube.com/shorts/XUMT9MLsMEQ",
       "thumb": "https://i.ytimg.com/vi/XUMT9MLsMEQ/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/XUMT9MLsMEQ/hqdefault.jpg"
-    },
-    {
-      "id": "pLc-1HkHvgc",
-      "title": "te quiero luigui ❤️",
-      "publishedAt": "2026-12-18T18:00:05Z",
-      "seconds": 54,
-      "duration": "0:54",
-      "views": 890,
-      "likes": 137,
-      "viewsLabel": "890 vistas",
-      "url": "https://www.youtube.com/shorts/pLc-1HkHvgc",
-      "thumb": "https://i.ytimg.com/vi/pLc-1HkHvgc/oar2.jpg",
-      "fallbackThumb": "https://i.ytimg.com/vi/pLc-1HkHvgc/hqdefault.jpg"
     }
   ],
   "vods": [
