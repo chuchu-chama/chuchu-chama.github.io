@@ -8,7 +8,6 @@
   "use strict";
 
   const THEME_KEY = "suzu-theme";
-  const PEEK_HIDDEN_KEY = "suzu-peek-hidden";
   const SVG_NS = "http://www.w3.org/2000/svg";
   const TODAY_ISO = new Date().toISOString().slice(0, 10);
 
@@ -1168,104 +1167,6 @@
     syncThemeUI();
   }
 
-  // ----- 3D Mouse-Tracking Peeking Avatar -----
-  function initPeekMascot() {
-    const wrap = $("suzu-peek");
-    const card = $("peek-card");
-    const dismiss = $("peek-dismiss");
-    if (!wrap || !card) return;
-
-    try {
-      if (sessionStorage.getItem(PEEK_HIDDEN_KEY) === "1") {
-        wrap.hidden = true;
-        return;
-      }
-    } catch {}
-
-    dismiss?.addEventListener("click", () => {
-      wrap.hidden = true;
-      try {
-        sessionStorage.setItem(PEEK_HIDDEN_KEY, "1");
-      } catch {}
-    });
-
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (reduceMotion.matches) return;
-
-    let targetRx = 0, targetRy = 0, targetRz = 0;
-    let targetTx = 0, targetTy = 4;
-    let targetIx = 0, targetIy = 0;
-    let targetSx = 50, targetSy = 35;
-
-    let rx = 0, ry = 0, rz = 0, tx = 0, ty = 4, ix = 0, iy = 0, sx = 50, sy = 35;
-    let rafId = 0;
-
-    const tick = () => {
-      const k = 0.14;
-      rx += (targetRx - rx) * k;
-      ry += (targetRy - ry) * k;
-      rz += (targetRz - rz) * k;
-      tx += (targetTx - tx) * k;
-      ty += (targetTy - ty) * k;
-      ix += (targetIx - ix) * k;
-      iy += (targetIy - iy) * k;
-      sx += (targetSx - sx) * k;
-      sy += (targetSy - sy) * k;
-
-      card.style.setProperty("--peek-rx", `${rx.toFixed(2)}deg`);
-      card.style.setProperty("--peek-ry", `${ry.toFixed(2)}deg`);
-      card.style.setProperty("--peek-rz", `${rz.toFixed(2)}deg`);
-      card.style.setProperty("--peek-tx", `${tx.toFixed(2)}px`);
-      card.style.setProperty("--peek-ty", `${ty.toFixed(2)}px`);
-      card.style.setProperty("--img-tx", `${ix.toFixed(2)}px`);
-      card.style.setProperty("--img-ty", `${iy.toFixed(2)}px`);
-      card.style.setProperty("--sheen-x", `${sx.toFixed(1)}%`);
-      card.style.setProperty("--sheen-y", `${sy.toFixed(1)}%`);
-
-      const delta = Math.abs(targetRx - rx) + Math.abs(targetRy - ry) + Math.abs(targetTy - ty) + Math.abs(targetTx - tx);
-      if (delta > 0.04) rafId = requestAnimationFrame(tick);
-      else rafId = 0;
-    };
-
-    const schedule = () => {
-      if (!rafId) rafId = requestAnimationFrame(tick);
-    };
-
-    document.addEventListener("pointermove", (e) => {
-      if (wrap.hidden || (e.pointerType && e.pointerType !== "mouse" && e.pointerType !== "pen")) return;
-      const rect = card.getBoundingClientRect();
-      const cx = rect.left + rect.width / 2;
-      const cy = rect.top + rect.height / 2;
-      const dx = Math.max(-1, Math.min(1, (e.clientX - cx) / Math.max(window.innerWidth * 0.55, 220)));
-      const dy = Math.max(-1, Math.min(1, (e.clientY - cy) / Math.max(window.innerHeight * 0.55, 220)));
-
-      // Subtle 3D head turn looking directly toward the cursor
-      targetRy = dx * 24;
-      targetRx = -dy * 18;
-      targetRz = dx * 4.5;
-      targetTx = dx * 7;
-      targetTy = 1 + dy * 4;
-      targetIx = dx * 6;
-      targetIy = dy * 5;
-      targetSx = 50 + dx * 32;
-      targetSy = 38 + dy * 28;
-      schedule();
-    }, { passive: true });
-
-    document.addEventListener("pointerleave", () => {
-      targetRx = 0; targetRy = 0; targetRz = 0;
-      targetTx = 0; targetTy = 4;
-      targetIx = 0; targetIy = 0;
-      targetSx = 50; targetSy = 35;
-      schedule();
-    });
-
-    wrap.addEventListener("pointerenter", () => {
-      targetTy = -2;
-      schedule();
-    });
-  }
-
   // ----- Tabs -----
   function wireChartTabs() {
     const tabs = [...document.querySelectorAll("[data-chart-mode]")];
@@ -1591,7 +1492,6 @@
   function init() {
     buildMonthOptions();
     syncThemeUI();
-    initPeekMascot();
     initGameSearch();
     wireFallbacks();
     wireChartTabs();

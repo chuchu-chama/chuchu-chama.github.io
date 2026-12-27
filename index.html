@@ -594,21 +594,17 @@
     </div>
   </dialog>
 
-  <!-- 3D Mouse-Tracking Peeking Avatar -->
-  <aside class="suzu-peek" id="suzu-peek" aria-label="Avatar interactivo de Suzu">
-    <button type="button" class="peek-dismiss" id="peek-dismiss" aria-label="Ocultar avatar">
+  <!-- 3D Interactive Chibi Suzu Mascot -->
+  <aside class="suzu-peek" id="suzu-peek" aria-label="Mascota 3D interactiva de Suzu">
+    <button type="button" class="peek-dismiss" id="peek-dismiss" aria-label="Ocultar mascota">
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
     </button>
-    <a href="https://www.twitch.tv/suzu" target="_blank" rel="noopener noreferrer" class="peek-stage" aria-label="Ir al canal de Suzu en Twitch">
-      <div class="peek-card" id="peek-card">
-        <img src="assets/suzu-avatar.png" alt="Suzu asomándose" class="peek-img" width="120" height="120">
-        <span class="peek-sheen" aria-hidden="true"></span>
-      </div>
-      <span class="peek-ledge" aria-hidden="true"></span>
-    </a>
+    <div class="peek-chibi-wrap" id="peek-chibi" role="button" tabindex="0" aria-label="Saludar a Suzu Chibi 3D"></div>
+    <span class="peek-ledge" aria-hidden="true"></span>
   </aside>
 
   <script src="data.js" defer></script>
   <script src="app.js" defer></script>
+  <script type="module" src="chibi.js"></script>
 </body>
 </html>
