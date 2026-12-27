@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T19:13:37.939Z",
-  "lastTwitchSync": "2026-12-27T19:13:33.542Z",
+  "updatedAt": "2026-12-27T19:52:20.521Z",
+  "lastTwitchSync": "2026-12-27T19:52:20.241Z",
   "lastYouTubeSync": "2026-12-27T19:13:37.939Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -694,7 +694,7 @@
       "createdAt": "2026-12-22T20:17:30Z",
       "hours": 3.02,
       "title": "EXTENSIBLE DIA 13!!",
-      "vodViews": 1420,
+      "vodViews": 1421,
       "url": "https://www.twitch.tv/videos/2966123150"
     },
     "2966283790": {
@@ -718,7 +718,7 @@
       "createdAt": "2026-12-23T20:11:47Z",
       "hours": 1.46,
       "title": "EXTENSIBLE DIA 14!!",
-      "vodViews": 1114,
+      "vodViews": 1117,
       "url": "https://www.twitch.tv/videos/2967040301"
     }
   },
@@ -1802,7 +1802,7 @@
       "hours": 3.02,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1420,
+      "vodViews": 1421,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 13!!",
       "isReal": true
@@ -1840,7 +1840,7 @@
       "hours": 1.46,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1114,
+      "vodViews": 1117,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 14!!",
       "isReal": true
