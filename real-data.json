@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T23:00:25.168Z",
-  "lastTwitchSync": "2026-12-27T23:00:21.020Z",
+  "updatedAt": "2026-12-27T23:43:40.795Z",
+  "lastTwitchSync": "2026-12-27T23:43:40.300Z",
   "lastYouTubeSync": "2026-12-27T23:00:25.168Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28263,
+    "suzu": 28264,
     "chuchuchama": 2382,
     "youtube": 19100
   },
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "viewers": 157,
+      "viewers": 154,
       "startedAt": "2026-12-27T20:06:01Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -742,7 +742,7 @@
       "createdAt": "2026-12-23T20:11:47Z",
       "hours": 1.46,
       "title": "EXTENSIBLE DIA 14!!",
-      "vodViews": 1121,
+      "vodViews": 1122,
       "url": "https://www.twitch.tv/videos/2967040301"
     },
     "2970535880": {
@@ -752,9 +752,9 @@
       "date": "2026-12-27",
       "startTime": "21:06",
       "createdAt": "2026-12-27T20:06:07Z",
-      "hours": 2.9,
+      "hours": 3.63,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 6,
+      "vodViews": 8,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -764,17 +764,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-27T20:06:01Z",
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "sumViewers": 833,
-      "samples": 6,
+      "sumViewers": 987,
+      "samples": 7,
       "peak": 171,
       "byGame": {
         "Just Chatting": {
-          "sum": 833,
-          "samples": 6,
+          "sum": 987,
+          "samples": 7,
           "peak": 171
         }
       },
-      "lastSampleAt": "2026-12-27T23:00:21.020Z"
+      "lastSampleAt": "2026-12-27T23:43:40.300Z"
     }
   },
   "streams": [
@@ -1894,7 +1894,7 @@
       "hours": 1.46,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1121,
+      "vodViews": 1122,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 14!!",
       "isReal": true
@@ -1910,10 +1910,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 2.9,
-      "avgViewers": 139,
+      "hours": 3.63,
+      "avgViewers": 141,
       "peakViewers": 171,
-      "vodViews": 6,
+      "vodViews": 8,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
