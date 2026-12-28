@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:09:23.716Z",
-  "lastTwitchSync": "2026-12-28T18:09:23.400Z",
-  "lastYouTubeSync": "2026-12-28T17:19:02.049Z",
+  "updatedAt": "2026-12-28T19:03:50.854Z",
+  "lastTwitchSync": "2026-12-28T19:03:43.754Z",
+  "lastYouTubeSync": "2026-12-28T19:03:50.854Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -731,7 +731,7 @@
       "createdAt": "2026-12-23T20:11:47Z",
       "hours": 1.46,
       "title": "EXTENSIBLE DIA 14!!",
-      "vodViews": 1126,
+      "vodViews": 1127,
       "url": "https://www.twitch.tv/videos/2967040301"
     },
     "2970535880": {
@@ -743,7 +743,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2265,
+      "vodViews": 2266,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -1883,7 +1883,7 @@
       "hours": 1.46,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1126,
+      "vodViews": 1127,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 14!!",
       "isReal": true
@@ -1902,7 +1902,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2265,
+      "vodViews": 2266,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -2016,6 +2016,19 @@
   ],
   "shortsRecent": [
     {
+      "id": "xc1aXNMH_3s",
+      "title": "que idioma es ese? 🫪",
+      "publishedAt": "2026-12-28T18:00:21Z",
+      "seconds": 40,
+      "duration": "0:40",
+      "views": 24,
+      "likes": 9,
+      "viewsLabel": "24 vistas",
+      "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
+      "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
+      "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
+    },
+    {
       "id": "TvCT7ugKWb4",
       "title": "no puedo utilizarlo todavía, está blando",
       "publishedAt": "2026-12-27T18:00:11Z",
@@ -2034,7 +2047,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1831,
+      "views": 1827,
       "likes": 185,
       "viewsLabel": "1,8 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2060,7 +2073,7 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1531,
+      "views": 1541,
       "likes": 173,
       "viewsLabel": "1,5 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
@@ -2086,9 +2099,9 @@
       "publishedAt": "2026-12-21T18:00:29Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 319,
+      "views": 321,
       "likes": 73,
-      "viewsLabel": "319 vistas",
+      "viewsLabel": "321 vistas",
       "url": "https://www.youtube.com/shorts/oz5PS2t9zfY",
       "thumb": "https://i.ytimg.com/vi/oz5PS2t9zfY/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/oz5PS2t9zfY/hqdefault.jpg"
@@ -2099,25 +2112,12 @@
       "publishedAt": "2026-12-20T18:00:33Z",
       "seconds": 23,
       "duration": "0:23",
-      "views": 2778,
+      "views": 2780,
       "likes": 194,
       "viewsLabel": "2,8 mil vistas",
       "url": "https://www.youtube.com/shorts/4qVoyAkUrhg",
       "thumb": "https://i.ytimg.com/vi/4qVoyAkUrhg/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/4qVoyAkUrhg/hqdefault.jpg"
-    },
-    {
-      "id": "XUMT9MLsMEQ",
-      "title": "pervertido",
-      "publishedAt": "2026-12-19T18:00:23Z",
-      "seconds": 30,
-      "duration": "0:30",
-      "views": 860,
-      "likes": 91,
-      "viewsLabel": "860 vistas",
-      "url": "https://www.youtube.com/shorts/XUMT9MLsMEQ",
-      "thumb": "https://i.ytimg.com/vi/XUMT9MLsMEQ/oar2.jpg",
-      "fallbackThumb": "https://i.ytimg.com/vi/XUMT9MLsMEQ/hqdefault.jpg"
     }
   ],
   "vods": [
@@ -2140,7 +2140,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "4:00:04",
-      "views": 56,
+      "views": 57,
       "publishedAt": "2026-12-07",
       "publishedLabel": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QA5Z5IjGrEY",
@@ -2259,7 +2259,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "4:00:04",
-      "views": 56,
+      "views": 57,
       "publishedAt": "2026-12-07",
       "publishedLabel": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QA5Z5IjGrEY",
@@ -3949,7 +3949,7 @@
       "game": "Five Hearts Under One Roof season2",
       "category": "action",
       "duration": "3:03:37",
-      "views": 203,
+      "views": 204,
       "publishedAt": "2025-11-30",
       "publishedLabel": "2025-11-30",
       "url": "https://www.youtube.com/watch?v=jk10S1BsCRA",
@@ -6016,7 +6016,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:38:50",
-      "views": 22926,
+      "views": 22927,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=MrbrLGhuLNs",
