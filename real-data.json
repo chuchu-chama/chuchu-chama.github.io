@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T03:52:25.136Z",
-  "lastTwitchSync": "2026-12-28T03:52:20.827Z",
-  "lastYouTubeSync": "2026-12-28T03:52:25.136Z",
+  "updatedAt": "2026-12-28T04:59:57.380Z",
+  "lastTwitchSync": "2026-12-28T04:59:54.043Z",
+  "lastYouTubeSync": "2026-12-28T04:59:57.380Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
     "suzu": 28264,
-    "chuchuchama": 2382,
+    "chuchuchama": 2383,
     "youtube": 19100
   },
   "liveNow": [],
@@ -683,7 +683,7 @@
       "createdAt": "2026-12-21T20:13:07Z",
       "hours": 2.07,
       "title": "EXTENSIBLE DIA 12!!",
-      "vodViews": 1000,
+      "vodViews": 1001,
       "url": "https://www.twitch.tv/videos/2965203331"
     },
     "2965328998": {
@@ -707,7 +707,7 @@
       "createdAt": "2026-12-22T20:17:30Z",
       "hours": 3.02,
       "title": "EXTENSIBLE DIA 13!!",
-      "vodViews": 1423,
+      "vodViews": 1424,
       "url": "https://www.twitch.tv/videos/2966123150"
     },
     "2966283790": {
@@ -743,7 +743,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 33,
+      "vodViews": 34,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -1807,7 +1807,7 @@
       "hours": 2.07,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1000,
+      "vodViews": 1001,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 12!!",
       "isReal": true
@@ -1845,7 +1845,7 @@
       "hours": 3.02,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1423,
+      "vodViews": 1424,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 13!!",
       "isReal": true
@@ -1902,7 +1902,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 33,
+      "vodViews": 34,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -2021,8 +2021,8 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1006,
-      "likes": 92,
+      "views": 1031,
+      "likes": 96,
       "viewsLabel": "1 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2034,7 +2034,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1759,
+      "views": 1765,
       "likes": 180,
       "viewsLabel": "1,8 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2060,8 +2060,8 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1479,
-      "likes": 167,
+      "views": 1481,
+      "likes": 168,
       "viewsLabel": "1,5 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
@@ -2086,9 +2086,9 @@
       "publishedAt": "2026-12-21T18:00:29Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 307,
+      "views": 311,
       "likes": 72,
-      "viewsLabel": "307 vistas",
+      "viewsLabel": "311 vistas",
       "url": "https://www.youtube.com/shorts/oz5PS2t9zfY",
       "thumb": "https://i.ytimg.com/vi/oz5PS2t9zfY/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/oz5PS2t9zfY/hqdefault.jpg"
@@ -2099,7 +2099,7 @@
       "publishedAt": "2026-12-20T18:00:33Z",
       "seconds": 23,
       "duration": "0:23",
-      "views": 2766,
+      "views": 2768,
       "likes": 194,
       "viewsLabel": "2,8 mil vistas",
       "url": "https://www.youtube.com/shorts/4qVoyAkUrhg",
@@ -2112,9 +2112,9 @@
       "publishedAt": "2026-12-19T18:00:23Z",
       "seconds": 30,
       "duration": "0:30",
-      "views": 852,
+      "views": 857,
       "likes": 91,
-      "viewsLabel": "852 vistas",
+      "viewsLabel": "857 vistas",
       "url": "https://www.youtube.com/shorts/XUMT9MLsMEQ",
       "thumb": "https://i.ytimg.com/vi/XUMT9MLsMEQ/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/XUMT9MLsMEQ/hqdefault.jpg"
