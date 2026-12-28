@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:53:42.751Z",
-  "lastTwitchSync": "2026-12-28T22:53:42.506Z",
-  "lastYouTubeSync": "2026-12-28T22:08:39.643Z",
+  "updatedAt": "2026-12-28T23:35:01.036Z",
+  "lastTwitchSync": "2026-12-28T23:34:56.473Z",
+  "lastYouTubeSync": "2026-12-28T23:35:01.036Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28269,
-    "chuchuchama": 2383,
+    "suzu": 28272,
+    "chuchuchama": 2384,
     "youtube": 19100
   },
   "liveNow": [
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "viewers": 147,
+      "viewers": 151,
       "startedAt": "2026-12-28T20:08:06Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -694,7 +694,7 @@
       "createdAt": "2026-12-21T20:13:07Z",
       "hours": 2.07,
       "title": "EXTENSIBLE DIA 12!!",
-      "vodViews": 1001,
+      "vodViews": 1002,
       "url": "https://www.twitch.tv/videos/2965203331"
     },
     "2965328998": {
@@ -764,9 +764,9 @@
       "date": "2026-12-28",
       "startTime": "21:08",
       "createdAt": "2026-12-28T20:08:11Z",
-      "hours": 2.76,
+      "hours": 3.45,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 9,
+      "vodViews": 13,
       "url": "https://www.twitch.tv/videos/2971476297"
     }
   },
@@ -793,17 +793,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-28T20:08:06Z",
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "sumViewers": 547,
-      "samples": 4,
-      "peak": 147,
+      "sumViewers": 698,
+      "samples": 5,
+      "peak": 151,
       "byGame": {
         "Just Chatting": {
-          "sum": 547,
-          "samples": 4,
-          "peak": 147
+          "sum": 698,
+          "samples": 5,
+          "peak": 151
         }
       },
-      "lastSampleAt": "2026-12-28T22:53:42.506Z"
+      "lastSampleAt": "2026-12-28T23:34:56.473Z"
     }
   },
   "streams": [
@@ -1847,7 +1847,7 @@
       "hours": 2.07,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1001,
+      "vodViews": 1002,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 12!!",
       "isReal": true
@@ -1958,10 +1958,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 2.76,
-      "avgViewers": 137,
-      "peakViewers": 147,
-      "vodViews": 9,
+      "hours": 3.45,
+      "avgViewers": 140,
+      "peakViewers": 151,
+      "vodViews": 13,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2080,9 +2080,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 160,
-      "likes": 39,
-      "viewsLabel": "160 vistas",
+      "views": 187,
+      "likes": 45,
+      "viewsLabel": "187 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2093,8 +2093,8 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1226,
-      "likes": 117,
+      "views": 1249,
+      "likes": 120,
       "viewsLabel": "1,2 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2106,9 +2106,9 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1849,
-      "likes": 189,
-      "viewsLabel": "1,8 mil vistas",
+      "views": 1854,
+      "likes": 188,
+      "viewsLabel": "1,9 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
       "thumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/hqdefault.jpg"
@@ -2119,9 +2119,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 545,
-      "likes": 58,
-      "viewsLabel": "545 vistas",
+      "views": 547,
+      "likes": 57,
+      "viewsLabel": "547 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2132,9 +2132,9 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1547,
+      "views": 1557,
       "likes": 174,
-      "viewsLabel": "1,5 mil vistas",
+      "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/wHY9waYxVSo/hqdefault.jpg"
@@ -2145,9 +2145,9 @@
       "publishedAt": "2026-12-22T18:00:19Z",
       "seconds": 30,
       "duration": "0:30",
-      "views": 311,
+      "views": 313,
       "likes": 66,
-      "viewsLabel": "311 vistas",
+      "viewsLabel": "313 vistas",
       "url": "https://www.youtube.com/shorts/lSzUHiwJGKI",
       "thumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/hqdefault.jpg"
@@ -2186,7 +2186,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:38:02",
-      "views": 165,
+      "views": 164,
       "publishedAt": "2026-12-24",
       "publishedLabel": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=1ROMk2MA8hc",
@@ -2305,7 +2305,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:38:02",
-      "views": 165,
+      "views": 164,
       "publishedAt": "2026-12-24",
       "publishedLabel": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=1ROMk2MA8hc",
@@ -3267,7 +3267,7 @@
       "game": "Mario & Luigi: Superstar Saga",
       "category": "nintendo",
       "duration": "2:42:43",
-      "views": 104,
+      "views": 105,
       "publishedAt": "2026-04-18",
       "publishedLabel": "2026-04-18",
       "url": "https://www.youtube.com/watch?v=EIRhHxI5FEY",
@@ -4255,7 +4255,7 @@
       "game": "Five Hearts Under One Roof season2",
       "category": "action",
       "duration": "36:29",
-      "views": 859,
+      "views": 860,
       "publishedAt": "2025-11-04",
       "publishedLabel": "2025-11-04",
       "url": "https://www.youtube.com/watch?v=Gj_RHHd4A6A",
