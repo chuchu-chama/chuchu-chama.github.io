@@ -1,16 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T19:56:00.620Z",
-  "lastTwitchSync": "2026-12-28T19:56:00.219Z",
-  "lastYouTubeSync": "2026-12-28T19:03:50.854Z",
+  "updatedAt": "2026-12-28T20:36:46.852Z",
+  "lastTwitchSync": "2026-12-28T20:36:42.335Z",
+  "lastYouTubeSync": "2026-12-28T20:36:46.851Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28264,
+    "suzu": 28265,
     "chuchuchama": 2383,
     "youtube": 19100
   },
-  "liveNow": [],
+  "liveNow": [
+    {
+      "streamId": "318790487012",
+      "channel": "suzu",
+      "displayName": "Suzu",
+      "game": "Just Chatting",
+      "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
+      "viewers": 115,
+      "startedAt": "2026-12-28T20:08:06Z",
+      "url": "https://www.twitch.tv/suzu"
+    }
+  ],
   "schedule": [],
   "gameBoxArt": {
     "Phantom Blade Zero": "https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB-188x250.jpg",
@@ -119,7 +130,7 @@
       "createdAt": "2026-11-06T20:09:38Z",
       "hours": 4.34,
       "title": "AO ONI 2",
-      "vodViews": 1492,
+      "vodViews": 1493,
       "url": "https://www.twitch.tv/videos/2921418019"
     },
     "2922442794": {
@@ -551,7 +562,7 @@
       "createdAt": "2026-12-15T20:09:46Z",
       "hours": 5.29,
       "title": "EXTENSIBLE DIA 6!!",
-      "vodViews": 1940,
+      "vodViews": 1941,
       "url": "https://www.twitch.tv/videos/2959721347"
     },
     "2960622300": {
@@ -743,8 +754,20 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2272,
+      "vodViews": 2273,
       "url": "https://www.twitch.tv/videos/2970535880"
+    },
+    "2971476297": {
+      "id": "2971476297",
+      "streamId": "318790487012",
+      "channel": "suzu",
+      "date": "2026-12-28",
+      "startTime": "21:08",
+      "createdAt": "2026-12-28T20:08:11Z",
+      "hours": 0.48,
+      "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
+      "vodViews": 2,
+      "url": "https://www.twitch.tv/videos/2971476297"
     }
   },
   "streamStats": {
@@ -764,6 +787,23 @@
         }
       },
       "lastSampleAt": "2026-12-28T00:19:32.061Z"
+    },
+    "318790487012": {
+      "streamId": "318790487012",
+      "channel": "suzu",
+      "startedAt": "2026-12-28T20:08:06Z",
+      "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
+      "sumViewers": 115,
+      "samples": 1,
+      "peak": 115,
+      "byGame": {
+        "Just Chatting": {
+          "sum": 115,
+          "samples": 1,
+          "peak": 115
+        }
+      },
+      "lastSampleAt": "2026-12-28T20:36:42.335Z"
     }
   },
   "streams": [
@@ -914,7 +954,7 @@
       "hours": 4.34,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1492,
+      "vodViews": 1493,
       "chatPerMin": null,
       "title": "AO ONI 2",
       "isReal": true
@@ -1598,7 +1638,7 @@
       "hours": 5.29,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1940,
+      "vodViews": 1941,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 6!!",
       "isReal": true
@@ -1902,9 +1942,28 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2272,
+      "vodViews": 2273,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
+      "isReal": true
+    },
+    {
+      "id": "tv-2971476297",
+      "videoId": "2971476297",
+      "streamId": "318790487012",
+      "date": "2026-12-28",
+      "startTime": "21:08",
+      "channel": "suzu",
+      "twitchUrl": "https://www.twitch.tv/videos/2971476297",
+      "game": "Just Chatting",
+      "gameSource": "twitch",
+      "category": "chat",
+      "hours": 0.48,
+      "avgViewers": 115,
+      "peakViewers": 115,
+      "vodViews": 2,
+      "chatPerMin": null,
+      "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
     }
   ],
@@ -1968,7 +2027,7 @@
       "seconds": 13,
       "duration": "0:13",
       "views": 4151,
-      "likes": 506,
+      "likes": 507,
       "viewsLabel": "4,2 mil vistas",
       "url": "https://www.youtube.com/shorts/_vHM62NYrbQ",
       "thumb": "https://i.ytimg.com/vi/_vHM62NYrbQ/oar2.jpg",
@@ -2021,9 +2080,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 24,
-      "likes": 9,
-      "viewsLabel": "24 vistas",
+      "views": 80,
+      "likes": 24,
+      "viewsLabel": "80 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2047,8 +2106,8 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1827,
-      "likes": 185,
+      "views": 1844,
+      "likes": 187,
       "viewsLabel": "1,8 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
       "thumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/oar2.jpg",
@@ -2073,8 +2132,8 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1541,
-      "likes": 173,
+      "views": 1547,
+      "likes": 174,
       "viewsLabel": "1,5 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
@@ -2086,9 +2145,9 @@
       "publishedAt": "2026-12-22T18:00:19Z",
       "seconds": 30,
       "duration": "0:30",
-      "views": 309,
-      "likes": 65,
-      "viewsLabel": "309 vistas",
+      "views": 311,
+      "likes": 66,
+      "viewsLabel": "311 vistas",
       "url": "https://www.youtube.com/shorts/lSzUHiwJGKI",
       "thumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/hqdefault.jpg"
@@ -3078,7 +3137,7 @@
       "game": "Super Mario World",
       "category": "nintendo",
       "duration": "3:48:23",
-      "views": 166,
+      "views": 167,
       "publishedAt": "2026-05-10",
       "publishedLabel": "2026-05-10",
       "url": "https://www.youtube.com/watch?v=fZqT1FcNO_0",
@@ -3117,7 +3176,7 @@
       "game": "Super Mario World",
       "category": "nintendo",
       "duration": "2:36:48",
-      "views": 157,
+      "views": 158,
       "publishedAt": "2026-05-07",
       "publishedLabel": "2026-05-07",
       "url": "https://www.youtube.com/watch?v=8GqlGxVUo5k",
@@ -3208,7 +3267,7 @@
       "game": "Mario & Luigi: Superstar Saga",
       "category": "nintendo",
       "duration": "2:42:43",
-      "views": 103,
+      "views": 104,
       "publishedAt": "2026-04-18",
       "publishedLabel": "2026-04-18",
       "url": "https://www.youtube.com/watch?v=EIRhHxI5FEY",
@@ -3221,7 +3280,7 @@
       "game": "Mario & Luigi: Superstar Saga",
       "category": "nintendo",
       "duration": "2:30:36",
-      "views": 99,
+      "views": 100,
       "publishedAt": "2026-04-18",
       "publishedLabel": "2026-04-18",
       "url": "https://www.youtube.com/watch?v=ySXyqPhLKk8",
@@ -3234,7 +3293,7 @@
       "game": "Mario & Luigi: Superstar Saga",
       "category": "nintendo",
       "duration": "2:51:12",
-      "views": 155,
+      "views": 156,
       "publishedAt": "2026-04-17",
       "publishedLabel": "2026-04-17",
       "url": "https://www.youtube.com/watch?v=DMYkumAFe6A",
@@ -3949,7 +4008,7 @@
       "game": "Five Hearts Under One Roof season2",
       "category": "action",
       "duration": "3:03:37",
-      "views": 204,
+      "views": 203,
       "publishedAt": "2025-11-30",
       "publishedLabel": "2025-11-30",
       "url": "https://www.youtube.com/watch?v=jk10S1BsCRA",
@@ -6016,7 +6075,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:38:50",
-      "views": 22927,
+      "views": 22928,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=MrbrLGhuLNs",
