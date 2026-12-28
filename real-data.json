@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T09:42:15.673Z",
-  "lastTwitchSync": "2026-12-28T09:42:11.763Z",
+  "updatedAt": "2026-12-28T10:36:26.532Z",
+  "lastTwitchSync": "2026-12-28T10:36:26.247Z",
   "lastYouTubeSync": "2026-12-28T09:42:15.673Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -743,7 +743,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2253,
+      "vodViews": 2255,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -1902,7 +1902,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2253,
+      "vodViews": 2255,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
