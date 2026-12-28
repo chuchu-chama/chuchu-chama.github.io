@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T19:03:50.854Z",
-  "lastTwitchSync": "2026-12-28T19:03:43.754Z",
+  "updatedAt": "2026-12-28T19:56:00.620Z",
+  "lastTwitchSync": "2026-12-28T19:56:00.219Z",
   "lastYouTubeSync": "2026-12-28T19:03:50.854Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28265,
+    "suzu": 28264,
     "chuchuchama": 2383,
     "youtube": 19100
   },
@@ -743,7 +743,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2266,
+      "vodViews": 2272,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -1902,7 +1902,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2266,
+      "vodViews": 2272,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
