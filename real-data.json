@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:34:33.771Z",
-  "lastTwitchSync": "2026-12-28T14:34:27.932Z",
-  "lastYouTubeSync": "2026-12-28T14:34:33.771Z",
+  "updatedAt": "2026-12-28T15:29:51.044Z",
+  "lastTwitchSync": "2026-12-28T15:29:46.660Z",
+  "lastYouTubeSync": "2026-12-28T15:29:51.044Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -743,7 +743,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2258,
+      "vodViews": 2259,
       "url": "https://www.twitch.tv/videos/2970535880"
     }
   },
@@ -1902,7 +1902,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2258,
+      "vodViews": 2259,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -2021,8 +2021,8 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1168,
-      "likes": 113,
+      "views": 1172,
+      "likes": 114,
       "viewsLabel": "1,2 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2034,7 +2034,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1818,
+      "views": 1816,
       "likes": 184,
       "viewsLabel": "1,8 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2060,7 +2060,7 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1530,
+      "views": 1531,
       "likes": 173,
       "viewsLabel": "1,5 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
