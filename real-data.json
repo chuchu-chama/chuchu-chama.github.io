@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T20:36:46.852Z",
-  "lastTwitchSync": "2026-12-28T20:36:42.335Z",
+  "updatedAt": "2026-12-28T21:20:59.550Z",
+  "lastTwitchSync": "2026-12-28T21:20:59.301Z",
   "lastYouTubeSync": "2026-12-28T20:36:46.851Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28265,
+    "suzu": 28267,
     "chuchuchama": 2383,
     "youtube": 19100
   },
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "viewers": 115,
+      "viewers": 139,
       "startedAt": "2026-12-28T20:08:06Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -418,7 +418,7 @@
       "createdAt": "2026-12-03T20:11:50Z",
       "hours": 5.87,
       "title": "BREATH OF THE WILD!! #5",
-      "vodViews": 1942,
+      "vodViews": 1943,
       "url": "https://www.twitch.tv/videos/2948266635"
     },
     "2950313421": {
@@ -538,7 +538,7 @@
       "createdAt": "2026-12-14T20:10:56Z",
       "hours": 4.2,
       "title": "EXTENSIBLE DIA 5!!",
-      "vodViews": 1932,
+      "vodViews": 1933,
       "url": "https://www.twitch.tv/videos/2958825995"
     },
     "2959043375": {
@@ -562,7 +562,7 @@
       "createdAt": "2026-12-15T20:09:46Z",
       "hours": 5.29,
       "title": "EXTENSIBLE DIA 6!!",
-      "vodViews": 1941,
+      "vodViews": 1942,
       "url": "https://www.twitch.tv/videos/2959721347"
     },
     "2960622300": {
@@ -754,7 +754,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2273,
+      "vodViews": 2274,
       "url": "https://www.twitch.tv/videos/2970535880"
     },
     "2971476297": {
@@ -764,9 +764,9 @@
       "date": "2026-12-28",
       "startTime": "21:08",
       "createdAt": "2026-12-28T20:08:11Z",
-      "hours": 0.48,
+      "hours": 1.21,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 2,
+      "vodViews": 4,
       "url": "https://www.twitch.tv/videos/2971476297"
     }
   },
@@ -793,17 +793,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-28T20:08:06Z",
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "sumViewers": 115,
-      "samples": 1,
-      "peak": 115,
+      "sumViewers": 254,
+      "samples": 2,
+      "peak": 139,
       "byGame": {
         "Just Chatting": {
-          "sum": 115,
-          "samples": 1,
-          "peak": 115
+          "sum": 254,
+          "samples": 2,
+          "peak": 139
         }
       },
-      "lastSampleAt": "2026-12-28T20:36:42.335Z"
+      "lastSampleAt": "2026-12-28T21:20:59.301Z"
     }
   },
   "streams": [
@@ -1410,7 +1410,7 @@
       "hours": 5.87,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1942,
+      "vodViews": 1943,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!! #5",
       "isReal": true
@@ -1600,7 +1600,7 @@
       "hours": 4.2,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1932,
+      "vodViews": 1933,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 5!!",
       "isReal": true
@@ -1638,7 +1638,7 @@
       "hours": 5.29,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1941,
+      "vodViews": 1942,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 6!!",
       "isReal": true
@@ -1942,7 +1942,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2273,
+      "vodViews": 2274,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -1958,10 +1958,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 0.48,
-      "avgViewers": 115,
-      "peakViewers": 115,
-      "vodViews": 2,
+      "hours": 1.21,
+      "avgViewers": 127,
+      "peakViewers": 139,
+      "vodViews": 4,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
