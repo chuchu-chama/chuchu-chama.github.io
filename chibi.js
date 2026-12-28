@@ -159,14 +159,14 @@ function initChibiMascot() {
       } else {
         ctx.save();
         ctx.beginPath();
-        ctx.ellipse(0, 2, 36, 36 * open, 0, 0, Math.PI * 2);
+        ctx.ellipse(0, 2, 36, 34 * open, 0, 0, Math.PI * 2);
         ctx.clip();
 
         ctx.fillStyle = "#ffffff";
         ctx.fillRect(-44, -44, 88, 88);
 
-        const ix = eyeX * 11;
-        const iy = eyeY * 8;
+        const ix = eyeX * 10.5;
+        const iy = Math.max(-5.5, Math.min(7.5, eyeY * 7));
         ctx.save();
         ctx.translate(ix, iy);
 
@@ -209,12 +209,12 @@ function initChibiMascot() {
         ctx.restore();
         ctx.restore();
 
+        // Upper eyelash aligned cleanly along the exact upper rim of the eye aperture
         ctx.strokeStyle = "#452332";
-        ctx.lineWidth = 8.2;
+        ctx.lineWidth = 8.0;
         ctx.lineCap = "round";
         ctx.beginPath();
-        ctx.moveTo(-36, -3 * open);
-        ctx.quadraticCurveTo(0, -40 * open, 36, -3 * open);
+        ctx.ellipse(0, 2, 37, 35 * open, 0, Math.PI * 1.07, Math.PI * 1.93);
         ctx.stroke();
 
         ctx.strokeStyle = "rgba(72, 38, 52, 0.34)";
@@ -227,8 +227,8 @@ function initChibiMascot() {
         ctx.strokeStyle = "#6c5258";
         ctx.lineWidth = 3.2;
         ctx.beginPath();
-        ctx.moveTo(-18, -46);
-        ctx.quadraticCurveTo(0, -53, 18, -46);
+        ctx.moveTo(-18, -48);
+        ctx.quadraticCurveTo(0, -55, 18, -48);
         ctx.stroke();
       }
       ctx.restore();
