@@ -1064,14 +1064,82 @@
       )
     );
 
+    // Build dynamic weekday stats from all recorded Twitch streams (Sunday fixed to "Reacciones")
+    const dayOrder = [1, 2, 3, 4, 5, 6, 0];
+    const dayNames = ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"];
+    const buckets = Array.from({ length: 7 }, (_, idx) => ({
+      dow: idx,
+      day: dayNames[idx],
+      count: 0,
+      hours: 0,
+      mins: [],
+      games: new Map(),
+    }));
+
+    for (const s of data.streams) {
+      if (!s.date) continue;
+      const dow = parseISODate(s.date).getUTCDay();
+      const b = buckets[dow];
+      b.count += 1;
+      b.hours += Number(s.hours) || 0;
+      const [h, m] = (s.startTime || data.profile.baseStartHour).split(":").map(Number);
+      const adj = (h < 6 ? h + 24 : h) * 60 + (m || 0);
+      b.mins.push(adj);
+      if (s.game) {
+        b.games.set(s.game, (b.games.get(s.game) || 0) + 1);
+      }
+    }
+
+    const formatMedianMadrid = (mins) => {
+      if (!mins.length) return data.profile.baseStartHour;
+      const sorted = [...mins].sort((a, b) => a - b);
+      const med = sorted[Math.floor(sorted.length / 2)];
+      const hh = String(Math.floor(med / 60) % 24).padStart(2, "0");
+      const mm = String(med % 60).padStart(2, "0");
+      return `${hh}:${mm}`;
+    };
+
+    const getTopGameLabel = (gamesMap) => {
+      const entries = [...gamesMap.entries()].sort((a, b) => b[1] - a[1]);
+      const real = entries.find(([name]) => name !== "Sin categoría");
+      return (real || entries[0])?.[0] || "";
+    };
+
     $("weekly-slots").replaceChildren(
-      ...data.weeklyTemplate.map((s) =>
-        el("li", { class: `slot-card${s.live ? " is-live-day" : ""}` }, [
-          el("span", { class: "slot-day", text: s.day }),
-          el("span", { class: "slot-hour", text: s.live ? converted : "Libre" }),
-          el("span", { class: "slot-topic", text: s.topic }),
-        ])
-      )
+      ...dayOrder.map((dow) => {
+        const b = buckets[dow];
+        const isSunday = dow === 0;
+        const medMadrid = formatMedianMadrid(b.mins);
+        const hourText = b.count > 0 || isSunday
+          ? convertMadridTime(baseISO, medMadrid, state.timeZone)
+          : "Variable";
+
+        const topicText = isSunday
+          ? "Reacciones"
+          : b.count > 0
+            ? `${b.count} directo${b.count === 1 ? "" : "s"}`
+            : "Variable";
+
+        const metaText = isSunday
+          ? (b.count > 0 ? `${b.count} dir. · ${decFmt.format(b.hours)}h` : "Habitual")
+          : (b.count > 0 ? `${decFmt.format(b.hours)} h totales` : "Sin registros");
+
+        const topGame = getTopGameLabel(b.games);
+        const tooltip = b.count > 0
+          ? `${b.day}: ${b.count} directo${b.count === 1 ? "" : "s"} (${decFmt.format(b.hours)} h totales, media ${decFmt.format(b.hours / b.count)} h) · Inicio habitual: ${hourText}${topGame ? ` · Más frecuente: ${topGame}` : ""}`
+          : `${b.day}: sin directos registrados`;
+
+        const classes = ["slot-card"];
+        if (b.count > 0 || isSunday) classes.push("is-live-day");
+        if (isSunday) classes.push("is-sunday");
+
+        return el("li", { class: classes.join(" "), title: tooltip }, [
+          el("span", { class: "slot-day", text: b.day }),
+          el("span", { class: "slot-hour", text: hourText }),
+          el("span", { class: "slot-topic", text: topicText }),
+          el("span", { class: "slot-meta mono", text: metaText }),
+        ]);
+      })
     );
   }
 
