@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T08:50:46.403Z",
-  "lastTwitchSync": "2026-12-29T08:50:41.737Z",
-  "lastYouTubeSync": "2026-12-29T08:50:46.403Z",
+  "updatedAt": "2026-12-29T09:47:40.373Z",
+  "lastTwitchSync": "2026-12-29T09:47:35.965Z",
+  "lastYouTubeSync": "2026-12-29T09:47:40.373Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -287,7 +287,7 @@
       "createdAt": "2026-11-22T20:07:38Z",
       "hours": 4.09,
       "title": "DOMINGO DE REACCIONES OOO",
-      "vodViews": 1891,
+      "vodViews": 1892,
       "url": "https://www.twitch.tv/videos/2937672345"
     },
     "2938662068": {
@@ -755,7 +755,7 @@
       "createdAt": "2026-12-28T20:08:11Z",
       "hours": 8.33,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 3304,
+      "vodViews": 3306,
       "url": "https://www.twitch.tv/videos/2971476297"
     }
   },
@@ -1209,7 +1209,7 @@
       "hours": 4.09,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1891,
+      "vodViews": 1892,
       "chatPerMin": null,
       "title": "DOMINGO DE REACCIONES OOO",
       "isReal": true
@@ -1950,7 +1950,7 @@
       "hours": 8.33,
       "avgViewers": 141,
       "peakViewers": 151,
-      "vodViews": 3304,
+      "vodViews": 3306,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2082,8 +2082,8 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1305,
-      "likes": 127,
+      "views": 1310,
+      "likes": 128,
       "viewsLabel": "1,3 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2095,7 +2095,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1898,
+      "views": 1899,
       "likes": 197,
       "viewsLabel": "1,9 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2121,7 +2121,7 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1570,
+      "views": 1574,
       "likes": 174,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
