@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:07:36.201Z",
-  "lastTwitchSync": "2026-12-29T19:07:31.411Z",
+  "updatedAt": "2026-12-29T19:59:43.053Z",
+  "lastTwitchSync": "2026-12-29T19:59:42.021Z",
   "lastYouTubeSync": "2026-12-29T19:07:36.201Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -755,7 +755,7 @@
       "createdAt": "2026-12-28T20:08:11Z",
       "hours": 8.33,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 3331,
+      "vodViews": 3334,
       "url": "https://www.twitch.tv/videos/2971476297"
     }
   },
@@ -1950,7 +1950,7 @@
       "hours": 8.33,
       "avgViewers": 141,
       "peakViewers": 151,
-      "vodViews": 3331,
+      "vodViews": 3334,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
