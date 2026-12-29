@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Horario, calendario de Twitch, Suzu Shorts, Suzu Vods y métricas de rendimiento de la VTuber Suzu (chuchuchama).">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="light">
   <title>Suzu - Streams</title>
   <link rel="icon" type="image/png" href="assets/suzu-avatar.png">
   <link rel="apple-touch-icon" href="assets/suzu-avatar.png">
@@ -16,28 +16,187 @@
     (() => {
       try {
         const saved = localStorage.getItem("suzu-theme");
-        if (saved === "light" || saved === "dark") {
-          document.documentElement.dataset.theme = saved;
-        }
-      } catch {}
+        const theme = saved === "dark" ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        const meta = document.querySelector('meta[name="color-scheme"]');
+        if (meta) meta.content = theme;
+      } catch {
+        document.documentElement.dataset.theme = "light";
+      }
     })();
   </script>
 </head>
-<body>
-  <a href="#main-content" class="skip-link visually-hidden">Saltar al contenido principal</a>
+<body data-view="hub">
+  <progress id="page-loader" class="page-loader" max="100" value="18" aria-label="Cargando página"></progress>
+  <a href="#bento-hub" class="skip-link visually-hidden">Saltar al contenido principal</a>
 
-  <!-- Delicate dusty-rose lace hairline inspired by Suzu's cloak lining -->
+  <!-- Delicate Japanese stationery pastel ribbon top band -->
   <div class="lace-border" aria-hidden="true"></div>
 
-  <div class="app-shell">
-    <!-- Mobile compact topbar -->
+  <!-- ======================================================================
+       1-PLANO BENTO HUB
+       ====================================================================== -->
+  <section id="bento-hub" class="bento-hub" aria-label="Menú principal de secciones de Suzu">
+    <div class="bento-grid">
+
+      <!-- 1. CALENDARIO TWITCH (top-left landscape) -->
+      <button type="button" class="bento-tile tile-calendario" data-open-section="calendario" aria-label="Abrir Calendario de directos en Twitch">
+        <div class="tile-head">
+          <span class="tile-kicker">Twitch · Mes actual</span>
+          <span class="tile-pill mono" id="tile-pill-calendario">31 directos</span>
+        </div>
+        <div class="tile-cover">
+          <div class="tile-copy">
+            <h2 class="tile-title">Calendario Twitch</h2>
+            <p class="tile-desc">Directos por día, juegos y enlaces al canal</p>
+          </div>
+          <div class="tile-avatar-wrap tile-tilt-left" aria-hidden="true">
+            <img class="tile-avatar" data-tile-avatar="calendario" src="assets/tile-calendario.gif" alt="" width="160" height="160">
+          </div>
+        </div>
+        <div class="tile-preview" id="mini-calendario" aria-hidden="true"></div>
+        <span class="tile-enter" aria-hidden="true">Abrir ↗</span>
+      </button>
+
+      <!-- 2. HORARIO GLOBAL (top-center) -->
+      <button type="button" class="bento-tile tile-horario" data-open-section="horario" aria-label="Abrir Horario habitual en tu zona">
+        <div class="tile-head">
+          <span class="tile-kicker">Zona horaria</span>
+          <span class="tile-pill mono" id="tile-pill-horario">15:00</span>
+        </div>
+        <div class="tile-cover">
+          <div class="tile-copy">
+            <h2 class="tile-title">Horario global</h2>
+            <p class="tile-desc">Tu hora local y resumen semanal</p>
+          </div>
+          <div class="tile-avatar-wrap tile-tilt-right" aria-hidden="true">
+            <img class="tile-avatar" data-tile-avatar="horario" src="assets/tile-horario.gif" alt="" width="140" height="140">
+          </div>
+        </div>
+        <div class="tile-preview" id="mini-horario" aria-hidden="true"></div>
+        <span class="tile-enter" aria-hidden="true">Abrir ↗</span>
+      </button>
+
+      <!-- 3. SHORTS Y VODS (top-right tall) -->
+      <button type="button" class="bento-tile tile-shorts" data-open-section="shorts-vods" aria-label="Abrir Suzu Shorts y Suzu Vods">
+        <div class="tile-head">
+          <span class="tile-kicker">YouTube</span>
+          <span class="tile-pill mono" id="tile-pill-shorts">Shorts &amp; VODs</span>
+        </div>
+        <div class="tile-cover">
+          <div class="tile-copy">
+            <h2 class="tile-title">Shorts y VODs</h2>
+            <p class="tile-desc">Clips más vistos y repeticiones recientes</p>
+          </div>
+          <div class="tile-avatar-wrap tile-tilt-left" aria-hidden="true">
+            <img class="tile-avatar" data-tile-avatar="shorts-vods" src="assets/tile-shorts.gif" alt="" width="160" height="160">
+          </div>
+        </div>
+        <div class="tile-preview" id="mini-shorts-vods" aria-hidden="true"></div>
+        <span class="tile-enter" aria-hidden="true">Abrir ↗</span>
+      </button>
+
+      <!-- ★ CENTER HUB TILE (Suzu Brand Core) ★ -->
+      <div class="bento-tile tile-center" role="region" aria-label="Centro de Suzu">
+        <div class="center-top">
+          <span class="center-sync" id="hub-sync-tag">
+            <span class="tag-diamond" aria-hidden="true"></span>
+            <span id="hub-sync-text">Datos sincronizados</span>
+          </span>
+          <button type="button" class="center-icon-btn" id="theme-toggle-hub" aria-label="Cambiar entre modo claro y oscuro" title="Cambiar tema">
+            <svg class="icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg class="icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+        <div class="center-identity">
+          <a href="https://www.twitch.tv/suzu" target="_blank" rel="noopener noreferrer" class="center-avatar" aria-label="Ir al canal de Twitch de Suzu" title="Ir a twitch.tv/suzu">
+            <img src="assets/suzu-avatar.png" alt="Suzu" width="68" height="68" fetchpriority="high">
+          </a>
+          <div>
+            <h1 class="center-title" id="hub-title" tabindex="-1">Streamings de Suzu</h1>
+            <p class="center-handle mono">@suzu</p>
+          </div>
+        </div>
+        <div class="center-actions">
+          <button type="button" class="center-search-btn" id="search-open-hub" command="show-modal" commandfor="search-dialog">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span>Buscar juego</span>
+            <kbd class="center-kbd" aria-hidden="true">Ctrl K</kbd>
+          </button>
+        </div>
+      </div>
+
+      <!-- 4. MÉTRICAS Y JUEGOS (bottom-left landscape) -->
+      <button type="button" class="bento-tile tile-metricas" data-open-section="metricas" aria-label="Abrir Métricas y rendimiento por juego">
+        <div class="tile-head">
+          <span class="tile-kicker">Rendimiento</span>
+          <span class="tile-pill mono" id="tile-pill-metricas">141,8 h</span>
+        </div>
+        <div class="tile-cover">
+          <div class="tile-copy">
+            <h2 class="tile-title">Métricas y juegos</h2>
+            <p class="tile-desc">Horas transmitidas, gráficas y ranking</p>
+          </div>
+          <div class="tile-avatar-wrap tile-tilt-right" aria-hidden="true">
+            <img class="tile-avatar" data-tile-avatar="metricas" src="assets/tile-metricas.gif" alt="" width="160" height="160">
+          </div>
+        </div>
+        <div class="tile-preview" id="mini-metricas" aria-hidden="true"></div>
+        <span class="tile-enter" aria-hidden="true">Abrir ↗</span>
+      </button>
+
+      <!-- 5. PERFIL Y CANALES (bottom-center) -->
+      <button type="button" class="bento-tile tile-resumen" data-open-section="resumen" aria-label="Abrir Perfil y canales oficiales de Suzu">
+        <div class="tile-head">
+          <span class="tile-kicker">Canales oficiales</span>
+          <span class="tile-pill mono" id="tile-pill-resumen">28,2k</span>
+        </div>
+        <div class="tile-cover">
+          <div class="tile-copy">
+            <h2 class="tile-title">Perfil y canales</h2>
+            <p class="tile-desc">Enlaces a Twitch, Shorts y VODs</p>
+          </div>
+          <div class="tile-avatar-wrap tile-tilt-left" aria-hidden="true">
+            <img class="tile-avatar" data-tile-avatar="resumen" src="assets/tile-resumen.gif" alt="" width="140" height="140">
+          </div>
+        </div>
+        <div class="tile-preview" id="mini-resumen" aria-hidden="true"></div>
+        <span class="tile-enter" aria-hidden="true">Abrir ↗</span>
+      </button>
+
+      <!-- 6. DESGLOSE POR JUEGO (bottom-right) -->
+      <button type="button" class="bento-tile tile-juegos" data-open-section="metricas-juegos" aria-label="Abrir Desglose por juego">
+        <div class="tile-head">
+          <span class="tile-kicker">Tabla ordenable</span>
+          <span class="tile-pill mono" id="tile-pill-juegos">6 juegos</span>
+        </div>
+        <div class="tile-cover">
+          <div class="tile-copy">
+            <h2 class="tile-title">Desglose por juego</h2>
+            <p class="tile-desc">Compara directos, horas y media</p>
+          </div>
+          <div class="tile-avatar-wrap tile-tilt-right" aria-hidden="true">
+            <img class="tile-avatar" data-tile-avatar="metricas-juegos" src="assets/tile-juegos.gif" alt="" width="150" height="150">
+          </div>
+        </div>
+        <div class="tile-preview" id="mini-metricas-juegos" aria-hidden="true"></div>
+        <span class="tile-enter" aria-hidden="true">Abrir ↗</span>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       FULLSCREEN SECTION WORKSPACE + PERSISTENT LEFT RETURN RAIL
+       ====================================================================== -->
+  <div id="section-workspace" class="section-workspace" hidden>
+    <!-- Mobile compact topbar (when inside a fullscreen section) -->
     <div class="mobile-bar">
-      <a href="#resumen" class="brand-compact">
-        <span class="crest-mini" aria-hidden="true">
-          <img src="assets/suzu-avatar.png" alt="" width="30" height="30">
-        </span>
-        <span class="brand-wordmark">Suzu</span>
-      </a>
+      <button type="button" class="mobile-back-btn" id="mobile-back-to-hub" aria-label="Volver al menú principal">
+        <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Menú</span>
+      </button>
+      <span class="mobile-section-label" id="mobile-section-label">Suzu</span>
       <div class="mobile-actions">
         <button type="button" class="icon-btn" id="search-open-mobile" command="show-modal" commandfor="search-dialog" aria-label="Buscar juego">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -46,211 +205,152 @@
           <svg class="icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
           <svg class="icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <button type="button" class="icon-btn" command="show-modal" commandfor="mobile-nav-dialog" aria-label="Abrir menú de navegación">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        </button>
       </div>
     </div>
 
-    <!-- Desktop Sidebar -->
-    <aside class="sidebar" aria-label="Panel lateral de Suzu">
-      <div class="sidebar-inner">
-        <a href="#resumen" class="brand">
-          <span class="brand-mark" aria-hidden="true">
-            <img src="assets/suzu-avatar.png" alt="" width="40" height="40">
+    <!-- Persistent Left Return Rail -->
+    <aside class="section-rail" aria-label="Navegación de secciones">
+      <div class="section-rail-inner">
+        <button type="button" class="rail-back-btn" id="back-to-hub" aria-label="Volver al menú principal de secciones" title="Volver al menú principal (Esc)">
+          <span class="rail-back-grid" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
           </span>
-          <span class="brand-text">
-            <span class="brand-wordmark">Suzu</span>
-            <span class="brand-handle">@chuchuchama</span>
-          </span>
-        </a>
-
-        <button type="button" class="sidebar-search-btn" id="search-open-sidebar" command="show-modal" commandfor="search-dialog">
-          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <span>Buscar juego</span>
-          <kbd class="kbd-hint" aria-hidden="true">Ctrl K</kbd>
+          <span class="rail-label">Menú</span>
         </button>
 
-        <nav class="side-nav" aria-label="Secciones principales">
-          <p class="nav-label">Cuaderno</p>
-          <ul>
-            <li>
-              <a href="#resumen" class="nav-link" aria-current="location">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-                <span>Resumen</span>
-              </a>
-            </li>
-            <li>
-              <a href="#horario" class="nav-link">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-                <span>Horario global</span>
-              </a>
-            </li>
-            <li>
-              <a href="#calendario" class="nav-link">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-                <span>Calendario Twitch</span>
-              </a>
-            </li>
-            <li>
-              <a href="#shorts-vods" class="nav-link">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="m10 9 5 3-5 3V9z"/></svg>
-                <span>Shorts y VODs</span>
-              </a>
-            </li>
-            <li>
-              <a href="#metricas" class="nav-link">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 4 3 5-6"/></svg>
-                <span>Métricas y juegos</span>
-              </a>
-            </li>
-            <li>
-              <a href="#metricas-juegos" class="nav-link">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h4m-2-2v4m7-1h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
-                <span>Desglose por juego</span>
-              </a>
-            </li>
-          </ul>
-
-          <p class="nav-label">Canales oficiales</p>
-          <ul class="external-links">
-            <li>
-              <a href="https://www.twitch.tv/suzu" target="_blank" rel="noopener noreferrer" class="nav-link nav-ext">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v11l-4 4h-4l-3 3v-3H4V3z"/><path d="M10 8v4m5-4v4"/></svg>
-                <span>Suzu</span>
-                <span class="nav-meta">28,2k</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.twitch.tv/chuchuchama" target="_blank" rel="noopener noreferrer" class="nav-link nav-ext">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"/></svg>
-                <span>Chuchuchama</span>
-                <span class="nav-meta">2,3k</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.youtube.com/@chuchuchama/shorts" target="_blank" rel="noopener noreferrer" class="nav-link nav-ext">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9z"/></svg>
-                <span>Suzu Shorts</span>
-                <span class="nav-meta">19,1k</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.youtube.com/@ChuchuVODS/videos" target="_blank" rel="noopener noreferrer" class="nav-link nav-ext">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M7 2v4m10-4v4m-7 4 5 2-5 2v-4z"/></svg>
-                <span>Suzu Vods</span>
-                <span class="nav-meta">Archivo</span>
-              </a>
-            </li>
-          </ul>
+        <nav class="rail-nav" aria-label="Cambiar sección">
+          <button type="button" class="rail-btn" data-rail-section="calendario" title="Calendario Twitch" aria-label="Calendario Twitch">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            <span class="rail-label">Calendario</span>
+          </button>
+          <button type="button" class="rail-btn" data-rail-section="horario" title="Horario global" aria-label="Horario global">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            <span class="rail-label">Horario</span>
+          </button>
+          <button type="button" class="rail-btn" data-rail-section="shorts-vods" title="Shorts y VODs" aria-label="Shorts y VODs">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="m10 9 5 3-5 3V9z"/></svg>
+            <span class="rail-label">Shorts</span>
+          </button>
+          <button type="button" class="rail-btn" data-rail-section="metricas" title="Métricas y juegos" aria-label="Métricas y juegos">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 4 3 5-6"/></svg>
+            <span class="rail-label">Métricas</span>
+          </button>
+          <button type="button" class="rail-btn" data-rail-section="metricas-juegos" title="Desglose por juego" aria-label="Desglose por juego">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h4m-2-2v4m7-1h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
+            <span class="rail-label">Juegos</span>
+          </button>
+          <button type="button" class="rail-btn" data-rail-section="resumen" title="Perfil y canales" aria-label="Perfil y canales">
+            <img src="assets/suzu-avatar.png" alt="" class="rail-avatar" width="22" height="22">
+            <span class="rail-label">Perfil</span>
+          </button>
         </nav>
 
-        <div class="sidebar-footer">
-          <div class="profile-note">
-            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-            <span>Cumpleaños: 10 de dic</span>
-          </div>
-          <div class="sidebar-tools">
-            <button type="button" class="tool-btn" id="theme-toggle">
-              <svg class="icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-              <svg class="icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-              <span id="theme-label">Noche rosa</span>
-            </button>
-          </div>
+        <div class="rail-footer">
+          <button type="button" class="rail-btn" id="search-open-sidebar" command="show-modal" commandfor="search-dialog" title="Buscar juego (Ctrl K)" aria-label="Buscar juego">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="rail-label">Buscar</span>
+          </button>
+          <button type="button" class="rail-btn" id="theme-toggle" title="Cambiar tema claro/oscuro" aria-label="Cambiar entre modo claro y oscuro">
+            <svg class="icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg class="icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span class="rail-label" id="theme-label">Noche</span>
+          </button>
         </div>
       </div>
     </aside>
 
-    <!-- Main Workspace -->
-    <main id="main-content" class="main">
-      <!-- Top Header -->
-      <header class="page-header" id="resumen">
-        <div class="header-lead">
-          <div class="eyebrow-row">
-            <span class="status-tag" id="data-status-tag">
-              <span class="tag-diamond" aria-hidden="true"></span>
-              <span id="data-status-text">Shorts y VODs reales</span>
-            </span>
-            <span class="header-sep" aria-hidden="true">·</span>
-            <span class="muted-meta" id="data-status-meta">Twitch en modo muestra (sin API conectada)</span>
-          </div>
-          <h1 id="page-title" tabindex="-1">Streamings de Suzu</h1>
-          <p class="subtitle">
-            Kitsune aprendiz de alquimista y aventurera. Horario habitual, calendario de Twitch, Suzu Shorts, Suzu Vods y métricas en un solo lugar.
-          </p>
-        </div>
-
-        <div class="header-controls">
-          <div class="month-switcher" role="group" aria-label="Selector de mes">
-            <button type="button" class="icon-btn-sm" id="prev-month" data-month-action="prev" aria-label="Mes anterior">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-            </button>
-            <label for="month-select" class="visually-hidden">Elegir mes</label>
-            <select id="month-select" class="month-select" data-month-select aria-label="Mes seleccionado"></select>
-            <button type="button" class="icon-btn-sm" id="next-month" data-month-action="next" aria-label="Mes siguiente">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-            </button>
-          </div>
-        </div>
-      </header>
-
-      <!-- Identity Band -->
-      <section class="identity-band" aria-label="Perfil de Suzu">
-        <div class="avatar-frame">
-          <div class="avatar-slot" id="avatar-slot">
-            <img id="avatar-preview" src="assets/suzu-avatar.png" alt="Retrato oficial de Suzu" width="96" height="96" fetchpriority="high">
-          </div>
-        </div>
-
-        <div class="identity-details">
-          <div class="identity-top">
-            <div>
-              <h2>Suzu</h2>
-              <p class="identity-sub">VTuber hispanohablante · <span class="mono">twitch.tv/suzu</span></p>
+    <!-- Fullscreen Active Section Stage -->
+    <main id="main-content" class="main section-stage">
+      <!-- PANEL 0: PERFIL Y CANALES -->
+      <div class="section-panel" data-section-panel="resumen" id="panel-resumen">
+        <header class="page-header" id="resumen">
+          <div class="header-lead">
+            <div class="eyebrow-row">
+              <span class="status-tag" id="data-status-tag">
+                <span class="tag-diamond" aria-hidden="true"></span>
+                <span id="data-status-text">Shorts y VODs reales</span>
+              </span>
+              <span class="header-sep" aria-hidden="true">·</span>
+              <span class="muted-meta" id="data-status-meta">Twitch en modo muestra (sin API conectada)</span>
             </div>
-            <div class="channel-actions">
-              <a href="https://www.twitch.tv/suzu" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-                <span>Suzu</span>
-                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-              <a href="https://www.twitch.tv/chuchuchama" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
-                <span>Chuchuchama</span>
-                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-              <a href="https://www.youtube.com/@chuchuchama/shorts" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
-                <span>Suzu Shorts</span>
-                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-              <a href="https://www.youtube.com/@ChuchuVODS/videos" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
-                <span>Suzu Vods</span>
-                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-            </div>
+            <h1 id="page-title" tabindex="-1">Streamings de Suzu</h1>
+            <p class="subtitle">
+              Kitsune aprendiz de alquimista y aventurera. Horario habitual, calendario de Twitch, Suzu Shorts, Suzu Vods y métricas en un solo lugar.
+            </p>
           </div>
 
-          <dl class="public-stats">
-            <div>
-              <dt>Suzu (Twitch)</dt>
-              <dd class="mono"><span id="stat-suzu">~28,2k</span> <span class="dd-sub">seguidores</span></dd>
+          <div class="header-controls">
+            <div class="month-switcher" role="group" aria-label="Selector de mes">
+              <button type="button" class="icon-btn-sm" id="prev-month" data-month-action="prev" aria-label="Mes anterior">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <label for="month-select" class="visually-hidden">Elegir mes</label>
+              <select id="month-select" class="month-select" data-month-select aria-label="Mes seleccionado"></select>
+              <button type="button" class="icon-btn-sm" id="next-month" data-month-action="next" aria-label="Mes siguiente">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
             </div>
-            <div>
-              <dt>Chuchuchama (Twitch)</dt>
-              <dd class="mono"><span id="stat-chuchu">~2,3k</span> <span class="dd-sub">seguidores</span></dd>
-            </div>
-            <div>
-              <dt>Suzu Shorts (YouTube)</dt>
-              <dd class="mono"><span id="stat-yt">~19,1k</span> <span class="dd-sub">suscriptores</span></dd>
-            </div>
-          </dl>
-          <div id="live-now-banner" class="live-banner" hidden></div>
-        </div>
-      </section>
+          </div>
+        </header>
 
-      <!-- 1. GLOBAL SCHEDULE (MOVED TO TOP) -->
-      <section class="section" id="horario" aria-labelledby="schedule-heading">
+        <!-- Identity Band -->
+        <section class="identity-band" aria-label="Perfil de Suzu">
+          <div class="avatar-frame">
+            <a href="https://www.twitch.tv/suzu" target="_blank" rel="noopener noreferrer" class="avatar-slot" id="avatar-slot" aria-label="Ir al canal de Twitch de Suzu" title="Ir a twitch.tv/suzu">
+              <img id="avatar-preview" src="assets/suzu-avatar.png" alt="Retrato oficial de Suzu" width="96" height="96">
+            </a>
+          </div>
+
+          <div class="identity-details">
+            <div class="identity-top">
+              <div>
+                <h2>Suzu</h2>
+                <p class="identity-sub">VTuber hispanohablante · <span class="mono">twitch.tv/suzu</span></p>
+              </div>
+              <div class="channel-actions">
+                <a href="https://www.twitch.tv/suzu" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Suzu</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </a>
+                <a href="https://www.twitch.tv/chuchuchama" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
+                  <span>Chuchuchama</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </a>
+                <a href="https://www.youtube.com/@chuchuchama/shorts" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
+                  <span>Suzu Shorts</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </a>
+                <a href="https://www.youtube.com/@ChuchuVODS/videos" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
+                  <span>Suzu Vods</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <dl class="public-stats">
+              <div>
+                <dt>Suzu (Twitch)</dt>
+                <dd class="mono"><span id="stat-suzu">~28,2k</span> <span class="dd-sub">seguidores</span></dd>
+              </div>
+              <div>
+                <dt>Chuchuchama (Twitch)</dt>
+                <dd class="mono"><span id="stat-chuchu">~2,3k</span> <span class="dd-sub">seguidores</span></dd>
+              </div>
+              <div>
+                <dt>Suzu Shorts (YouTube)</dt>
+                <dd class="mono"><span id="stat-yt">~19,1k</span> <span class="dd-sub">suscriptores</span></dd>
+              </div>
+            </dl>
+            <div id="live-now-banner" class="live-banner" hidden></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 1. GLOBAL SCHEDULE -->
+      <section class="section section-panel" data-section-panel="horario" id="horario" aria-labelledby="schedule-heading">
         <div class="section-head">
           <div>
-            <h2 id="schedule-heading">Horario habitual en tu zona</h2>
+            <h2 id="schedule-heading" tabindex="-1">Horario habitual en tu zona</h2>
             <p class="section-sub">Hora base de Suzu: 21:00 en España (<span class="mono">Europe/Madrid</span>).</p>
           </div>
           <label class="select-wrap" for="timezone-select">
@@ -281,10 +381,10 @@
       </section>
 
       <!-- 2. TWITCH CALENDAR -->
-      <section class="section" id="calendario" aria-labelledby="calendar-heading">
+      <section class="section section-panel" data-section-panel="calendario" id="calendario" aria-labelledby="calendar-heading">
         <div class="section-head">
           <div>
-            <h2 id="calendar-heading">Calendario de directos en Twitch</h2>
+            <h2 id="calendar-heading" tabindex="-1">Calendario de directos en Twitch</h2>
             <p class="section-sub">Pulsa un día con directo para ver el enlace al canal.</p>
           </div>
           <div class="calendar-controls">
@@ -330,10 +430,10 @@
       </section>
 
       <!-- 3. REAL YOUTUBE SHORTS & VODS -->
-      <section class="section" id="shorts-vods" aria-labelledby="media-heading">
+      <section class="section section-panel" data-section-panel="shorts-vods" id="shorts-vods" aria-labelledby="media-heading">
         <div class="section-head">
           <div>
-            <h2 id="media-heading">Suzu Shorts y Suzu Vods</h2>
+            <h2 id="media-heading" tabindex="-1">Suzu Shorts y Suzu Vods</h2>
             <p class="section-sub">Miniaturas y enlaces a los videos de <span class="mono">@chuchuchama/shorts</span> y <span class="mono">@ChuchuVODS</span>.</p>
           </div>
           <a href="https://www.youtube.com/@chuchuchama/shorts" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">
@@ -376,17 +476,29 @@
         </div>
       </section>
 
-      <!-- 4. METRICS & PERFORMANCE (MOVED BELOW) -->
-      <section class="section" id="metricas" aria-labelledby="metrics-heading">
+      <!-- 4. METRICS & PERFORMANCE -->
+      <section class="section section-panel" data-section-panel="metricas" id="metricas" aria-labelledby="metrics-heading">
         <div class="section-head">
           <div>
-            <h2 id="metrics-heading">Métricas y rendimiento por juego</h2>
+            <h2 id="metrics-heading" tabindex="-1">Métricas y rendimiento por juego</h2>
             <p class="section-sub">Resumen mensual de horas transmitidas, media ponderada por hora y comparativa entre juegos.</p>
           </div>
-          <div class="channel-filter" role="group" aria-label="Filtrar por canal de Twitch">
-            <button type="button" class="pill-btn is-active" data-channel-filter="all" aria-pressed="true">Todos</button>
-            <button type="button" class="pill-btn" data-channel-filter="suzu" aria-pressed="false">Suzu</button>
-            <button type="button" class="pill-btn" data-channel-filter="chuchuchama" aria-pressed="false">Chuchuchama</button>
+          <div class="calendar-controls">
+            <div class="month-switcher" role="group" aria-label="Selector de mes de métricas">
+              <button type="button" class="icon-btn-sm" data-month-action="prev" aria-label="Mes anterior">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <label for="metrics-month-select" class="visually-hidden">Elegir mes</label>
+              <select id="metrics-month-select" class="month-select" data-month-select aria-label="Mes seleccionado en métricas"></select>
+              <button type="button" class="icon-btn-sm" data-month-action="next" aria-label="Mes siguiente">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+            <div class="channel-filter" role="group" aria-label="Filtrar por canal de Twitch">
+              <button type="button" class="pill-btn is-active" data-channel-filter="all" aria-pressed="true">Todos</button>
+              <button type="button" class="pill-btn" data-channel-filter="suzu" aria-pressed="false">Suzu</button>
+              <button type="button" class="pill-btn" data-channel-filter="chuchuchama" aria-pressed="false">Chuchuchama</button>
+            </div>
           </div>
         </div>
 
@@ -443,13 +555,25 @@
       </section>
 
       <!-- 5. SORTABLE GAMES TABLE -->
-      <section class="section" id="metricas-juegos" aria-labelledby="table-heading">
+      <section class="section section-panel" data-section-panel="metricas-juegos" id="metricas-juegos" aria-labelledby="table-heading">
         <div class="section-head">
           <div>
-            <h2 id="table-heading">Desglose por juego</h2>
+            <h2 id="table-heading" tabindex="-1">Desglose por juego</h2>
             <p class="section-sub">Ordena por horas, media por hora, pico o actividad del chat</p>
           </div>
-          <span class="muted-meta mono" id="table-count-label">0 juegos</span>
+          <div class="calendar-controls">
+            <div class="month-switcher" role="group" aria-label="Selector de mes de desglose">
+              <button type="button" class="icon-btn-sm" data-month-action="prev" aria-label="Mes anterior">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <label for="table-month-select" class="visually-hidden">Elegir mes</label>
+              <select id="table-month-select" class="month-select" data-month-select aria-label="Mes seleccionado en desglose"></select>
+              <button type="button" class="icon-btn-sm" data-month-action="next" aria-label="Mes siguiente">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+            <span class="muted-meta mono" id="table-count-label">0 juegos</span>
+          </div>
         </div>
 
         <div class="card table-card">

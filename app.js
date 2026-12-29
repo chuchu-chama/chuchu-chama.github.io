@@ -11,6 +11,34 @@
   const SVG_NS = "http://www.w3.org/2000/svg";
   const TODAY_ISO = new Date().toISOString().slice(0, 10);
 
+  // Per-section VTuber avatar slots
+  const TILE_AVATARS = {
+    calendario: "assets/tile-calendario.gif",
+    horario: "assets/tile-horario.gif",
+    "shorts-vods": "assets/tile-shorts.gif",
+    metricas: "assets/tile-metricas.gif",
+    resumen: "assets/tile-resumen.gif",
+    "metricas-juegos": "assets/tile-juegos.gif",
+  };
+
+  const SECTION_LABELS = {
+    calendario: "Calendario Twitch",
+    horario: "Horario global",
+    "shorts-vods": "Shorts y VODs",
+    metricas: "Métricas y juegos",
+    resumen: "Perfil y canales",
+    "metricas-juegos": "Desglose por juego",
+  };
+
+  const SECTION_HEADINGS = {
+    calendario: "calendar-heading",
+    horario: "schedule-heading",
+    "shorts-vods": "media-heading",
+    metricas: "metrics-heading",
+    resumen: "page-title",
+    "metricas-juegos": "table-heading",
+  };
+
   const numFmt = new Intl.NumberFormat("es-ES", { useGrouping: "always" });
   const compactFmt = new Intl.NumberFormat("es-ES", { notation: "compact", maximumFractionDigits: 1 });
   const decFmt = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 1, useGrouping: "always" });
@@ -290,9 +318,81 @@
     );
   }
 
+  // ----- Pink Top Page Loader -----
+  const pageLoader = (() => {
+    const bar = $("page-loader");
+    let current = 18;
+    let finished = false;
+
+    const set = (val) => {
+      if (!bar || finished) return;
+      if (val > current) {
+        current = Math.min(100, val);
+        bar.value = current;
+      }
+    };
+
+    const done = () => {
+      if (!bar || finished) return;
+      finished = true;
+      bar.value = 100;
+      window.setTimeout(() => {
+        bar.classList.add("is-done");
+        window.setTimeout(() => {
+          bar.hidden = true;
+        }, 300);
+      }, 180);
+    };
+
+    // Track initial hub tile avatars & window load + failsafe
+    const trackAssets = () => {
+      if (!bar) return;
+      const imgs = [...document.querySelectorAll(".tile-avatar, .center-avatar img")];
+      if (imgs.length) {
+        let loaded = 0;
+        const bump = () => {
+          loaded += 1;
+          set(40 + Math.round((loaded / imgs.length) * 32));
+        };
+        for (const img of imgs) {
+          if (img.complete) bump();
+          else {
+            img.addEventListener("load", bump, { once: true });
+            img.addEventListener("error", bump, { once: true });
+          }
+        }
+      }
+      let dataReady = false;
+      let pageReady = document.readyState === "complete";
+      const tryFinish = () => {
+        if (dataReady && pageReady) done();
+      };
+      window.addEventListener("load", () => {
+        pageReady = true;
+        set(90);
+        tryFinish();
+      }, { once: true });
+      window.addEventListener("suzu:chibi-ready", () => {
+        set(95);
+        tryFinish();
+      }, { once: true });
+      window.setTimeout(done, 1900);
+      return () => {
+        dataReady = true;
+        set(86);
+        tryFinish();
+      };
+    };
+
+    return { set, done, trackAssets };
+  })();
+
   // ----- Load real-data.json when available on HTTP/HTTPS (GitHub Pages) -----
-  async function loadRealDataIfAvailable() {
-    if (location.protocol !== "http:" && location.protocol !== "https:") return;
+  async function loadRealDataIfAvailable(onDone) {
+    if (location.protocol !== "http:" && location.protocol !== "https:") {
+      onDone?.();
+      return;
+    }
     try {
       const res = await fetch("./real-data.json", { cache: "no-store" });
       if (!res.ok) return;
@@ -332,6 +432,8 @@
       renderAll();
     } catch {
       // Fallback cleanly to window.SUZU_DATA
+    } finally {
+      onDone?.();
     }
   }
 
@@ -342,6 +444,7 @@
 
     if (data.hasRealTwitch) {
       statusText.textContent = "Datos sincronizados";
+      if ($("hub-sync-text")) $("hub-sync-text").textContent = "Datos sincronizados";
       const when = data.lastTwitchSync || data.updatedAt;
       if (when) {
         const fmt = new Intl.DateTimeFormat("es-ES", {
@@ -454,6 +557,195 @@
     renderShorts();
     renderVODs();
     renderSchedule();
+    renderHubPreviews(currentStreams, gameStats);
+  }
+
+  // ----- Live 1-Plano Bento Hub Miniatures -----
+  function applyTileAvatars() {
+    for (const img of document.querySelectorAll("[data-tile-avatar]")) {
+      const key = img.dataset.tileAvatar;
+      const src = TILE_AVATARS[key] || "assets/suzu-avatar.png";
+      img.src = src;
+      img.addEventListener("error", () => {
+        if (!img.src.endsWith("assets/suzu-avatar.png")) img.src = "assets/suzu-avatar.png";
+      });
+    }
+  }
+
+  function renderHubPreviews(currentStreams, gameStats) {
+    const monthLabel = capitalize(monthFmt.format(new Date(Date.UTC(state.year, state.month, 15))));
+    const totals = computeTotals(currentStreams);
+    const baseISO = `${state.year}-${String(state.month + 1).padStart(2, "0")}-15`;
+    const converted = convertMadridTime(baseISO, data.profile.baseStartHour, state.timeZone);
+
+    // Update top pills on each bento tile
+    if ($("tile-pill-calendario")) $("tile-pill-calendario").textContent = `${currentStreams.length} directos`;
+    if ($("tile-pill-horario")) $("tile-pill-horario").textContent = converted;
+    if ($("tile-pill-shorts")) {
+      const vodTotal = getSearchableVods().length;
+      $("tile-pill-shorts").textContent = `${vodTotal} VODs`;
+    }
+    if ($("tile-pill-metricas")) $("tile-pill-metricas").textContent = `${decFmt.format(totals.totalHours)} h`;
+    if ($("tile-pill-resumen")) {
+      const f = typeof data.followers?.suzu === "number" ? compactFmt.format(data.followers.suzu) : "28,2k";
+      $("tile-pill-resumen").textContent = `${f} seg.`;
+    }
+    if ($("tile-pill-juegos")) $("tile-pill-juegos").textContent = `${gameStats.length} juegos`;
+
+    // 1. Mini Calendario Twitch (real month days + color-coded stream indicators)
+    const miniCal = $("mini-calendario");
+    if (miniCal) {
+      miniCal.replaceChildren();
+      const first = new Date(Date.UTC(state.year, state.month, 1));
+      const startOffset = (first.getUTCDay() + 6) % 7;
+      const daysInMonth = new Date(Date.UTC(state.year, state.month + 1, 0)).getUTCDate();
+      const totalCells = Math.min(35, Math.ceil((startOffset + daysInMonth) / 7) * 7);
+      const byDate = new Map();
+      for (const s of currentStreams) {
+        if (!byDate.has(s.date)) byDate.set(s.date, []);
+        byDate.get(s.date).push(s);
+      }
+
+      const dowRow = el("div", { class: "mini-cal-dow" }, ["L", "M", "X", "J", "V", "S", "D"].map((d) => el("span", { text: d })));
+      const grid = el("div", { class: "mini-cal-grid" });
+      for (let i = 0; i < totalCells; i++) {
+        const dt = new Date(Date.UTC(state.year, state.month, 1 - startOffset + i, 12, 0, 0));
+        const y = dt.getUTCFullYear();
+        const m = dt.getUTCMonth();
+        const d = dt.getUTCDate();
+        const iso = `${y}-${String(m + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+        const list = byDate.get(iso) || [];
+        const mainCat = list[0]?.category;
+        const cls = ["mini-cal-day"];
+        if (m !== state.month) cls.push("is-out");
+        if (list.length) cls.push("is-live", catClass(mainCat));
+        grid.append(
+          el("div", { class: cls.join(" ") }, [
+            el("span", { class: "mini-cal-num", text: String(d) }),
+            list.length ? el("span", { class: "mini-cal-bar" }) : null,
+          ])
+        );
+      }
+      miniCal.append(
+        el("div", { class: "mini-head" }, [
+          el("span", { text: monthLabel }),
+          el("span", { class: "mini-sub", text: `${currentStreams.length} directos` }),
+        ]),
+        dowRow,
+        grid
+      );
+    }
+
+    // 2. Mini Horario Global
+    const miniHor = $("mini-horario");
+    if (miniHor) {
+      miniHor.replaceChildren(
+        el("div", { class: "mini-clock-row" }, [
+          el("span", { class: "mini-clock-big", text: converted }),
+          el("span", { class: "mini-sub", text: "Base 21:00 ES" }),
+        ]),
+        el("div", { class: "mini-tz-pills" }, [
+          el("span", { class: "mini-pill mono", text: `MX ${convertMadridTime(baseISO, data.profile.baseStartHour, "America/Mexico_City")}` }),
+          el("span", { class: "mini-pill mono", text: `PE ${convertMadridTime(baseISO, data.profile.baseStartHour, "America/Lima")}` }),
+          el("span", { class: "mini-pill mono", text: `AR ${convertMadridTime(baseISO, data.profile.baseStartHour, "America/Argentina/Buenos_Aires")}` }),
+        ]),
+        el("div", { class: "mini-tz-pills" }, [
+          el("span", { class: "mini-pill", text: "Lun–Sáb · Dinámico" }),
+          el("span", { class: "mini-pill is-gold", text: "Dom · Reacciones" }),
+        ])
+      );
+    }
+
+    // 3. Mini Shorts & VODs (real YouTube thumbnails!)
+    const miniShorts = $("mini-shorts-vods");
+    if (miniShorts) {
+      miniShorts.replaceChildren();
+      const topShorts = (data.shortsTop || []).slice(0, 4);
+      const grid = el("div", { class: "mini-shorts-grid" });
+      for (const s of topShorts) {
+        grid.append(
+          el("div", { class: "mini-short-card" }, [
+            makeThumbImg(s.thumb, s.fallbackThumb, "", ""),
+            el("span", { class: "mini-short-views", text: s.viewsLabel || "" }),
+          ])
+        );
+      }
+      miniShorts.append(
+        el("div", { class: "mini-head" }, [
+          el("span", { text: "Top Shorts · @chuchuchama" }),
+          el("span", { class: "mini-sub", text: `${(data.vods || []).length}+ VODs` }),
+        ]),
+        grid
+      );
+    }
+
+    // 4. Mini Métricas y juegos
+    const miniMet = $("mini-metricas");
+    if (miniMet) {
+      miniMet.replaceChildren();
+      const topGames = gameStats.slice(0, 4);
+      const maxH = Math.max(...topGames.map((g) => g.hours), 1);
+      const bars = el("div", { class: "mini-bars" });
+      topGames.forEach((g, idx) => {
+        const fill = el("div", { class: "mini-bar-fill" });
+        fill.style.inlineSize = `${Math.max(10, Math.round((g.hours / maxH) * 100))}%`;
+        if (idx > 0) fill.style.background = "var(--bar-neutral)";
+        bars.append(
+          el("div", { class: "mini-bar-row" }, [
+            el("span", { class: "mini-bar-name", text: g.game }),
+            el("div", { class: "mini-bar-track" }, [fill]),
+            el("span", { class: "mini-bar-val", text: `${decFmt.format(g.hours)}h` }),
+          ])
+        );
+      });
+      miniMet.append(
+        el("div", { class: "mini-kpi-row" }, [
+          el("div", { class: "mini-kpi" }, [el("div", { class: "mini-kpi-v", text: `${decFmt.format(totals.totalHours)} h` }), el("div", { class: "mini-kpi-l", text: "Horas mes" })]),
+          el("div", { class: "mini-kpi" }, [el("div", { class: "mini-kpi-v", text: String(totals.sessions) }), el("div", { class: "mini-kpi-l", text: "Directos" })]),
+          el("div", { class: "mini-kpi" }, [el("div", { class: "mini-kpi-v", text: totals.avgViewers !== null ? numFmt.format(totals.avgViewers) : "—" }), el("div", { class: "mini-kpi-l", text: "Media/h" })]),
+        ]),
+        bars
+      );
+    }
+
+    // 5. Mini Perfil y canales
+    const miniRes = $("mini-resumen");
+    if (miniRes) {
+      const suzuCount = typeof data.followers?.suzu === "number" ? numFmt.format(data.followers.suzu) : "28,2k";
+      const chuchuCount = typeof data.followers?.chuchuchama === "number" ? numFmt.format(data.followers.chuchuchama) : "2,3k";
+      const ytCount = typeof data.followers?.youtube === "number" ? compactFmt.format(data.followers.youtube) : "19,1k";
+      miniRes.replaceChildren(
+        el("div", { class: "mini-table" }, [
+          el("div", { class: "mini-table-row" }, [el("span", { class: "mini-table-name", text: "Suzu (Twitch)" }), el("span", { class: "mini-sub", text: suzuCount })]),
+          el("div", { class: "mini-table-row" }, [el("span", { class: "mini-table-name", text: "Chuchuchama" }), el("span", { class: "mini-sub", text: chuchuCount })]),
+          el("div", { class: "mini-table-row" }, [el("span", { class: "mini-table-name", text: "Suzu Shorts" }), el("span", { class: "mini-sub", text: ytCount })]),
+        ])
+      );
+    }
+
+    // 6. Mini Desglose por juego
+    const miniJue = $("mini-metricas-juegos");
+    if (miniJue) {
+      const tbl = el("div", { class: "mini-table" });
+      for (const g of gameStats.slice(0, 4)) {
+        tbl.append(
+          el("div", { class: "mini-table-row" }, [
+            el("span", { class: "mini-table-left" }, [
+              el("span", { class: `cat-dot ${catClass(g.category)}` }),
+              el("span", { class: "mini-table-name", text: g.game }),
+            ]),
+            el("span", { class: "mini-sub", text: `${g.sessions}d · ${decFmt.format(g.hours)}h` }),
+          ])
+        );
+      }
+      miniJue.replaceChildren(
+        el("div", { class: "mini-head" }, [
+          el("span", { text: monthLabel }),
+          el("span", { class: "mini-sub", text: `${gameStats.length} juegos` }),
+        ]),
+        tbl
+      );
+    }
   }
 
   function formatDelta(curr, prev) {
@@ -1292,27 +1584,35 @@
     $("sort-status").textContent = `Ordenado por ${button.textContent.trim()}, ${dir === "ascending" ? "ascendente" : "descendente"}, ${rows.length} filas`;
   }
 
-  // ----- Theme -----
+  // ----- Theme (Light by default; user can opt into Dark via button) -----
   function isDarkActive() {
-    const attr = document.documentElement.dataset.theme;
-    if (attr === "dark") return true;
-    if (attr === "light") return false;
-    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+    return document.documentElement.dataset.theme === "dark";
+  }
+
+  function applyTheme(theme) {
+    const resolved = theme === "dark" ? "dark" : "light";
+    document.documentElement.dataset.theme = resolved;
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    if (meta) meta.content = resolved;
+    syncThemeUI();
   }
 
   function syncThemeUI() {
     const label = $("theme-label");
-    if (label) label.textContent = isDarkActive() ? "Rosa claro" : "Noche rosa";
+    if (label) label.textContent = isDarkActive() ? "Claro" : "Noche";
   }
 
   function toggleTheme() {
     const next = isDarkActive() ? "light" : "dark";
-    document.documentElement.dataset.theme = next;
+    applyTheme(next);
     try {
       localStorage.setItem(THEME_KEY, next);
     } catch {}
-    syncThemeUI();
   }
+
+  window.addEventListener("storage", (e) => {
+    if (e.key === THEME_KEY) applyTheme(e.newValue === "dark" ? "dark" : "light");
+  });
 
   // ----- Tabs -----
   function wireChartTabs() {
@@ -1616,6 +1916,9 @@
       requestAnimationFrame(() => input.focus());
     };
 
+    $("search-open-hub")?.addEventListener("click", () => {
+      renderSearchResults(input.value);
+    });
     $("search-open-sidebar")?.addEventListener("click", () => {
       renderSearchResults(input.value);
     });
@@ -1637,25 +1940,148 @@
     });
   }
 
-  // ----- Scroll Spy -----
-  function initScrollSpy() {
-    const links = [...document.querySelectorAll(".side-nav .nav-link:not(.nav-ext)")];
-    const sections = links.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
-    if (!("IntersectionObserver" in window)) return;
+  // ----- 1-Plano Bento Hub ↔ Fullscreen Section View Transitions -----
+  let activeSection = null;
+  let lastOpenedSection = "calendario";
 
-    const io = new IntersectionObserver(
-      (entries) => {
-        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (!visible) return;
-        const id = `#${visible.target.id}`;
-        for (const a of links) {
-          if (a.getAttribute("href") === id) a.setAttribute("aria-current", "location");
-          else a.removeAttribute("aria-current");
-        }
-      },
-      { rootMargin: "-20% 0px -65% 0px", threshold: [0.05, 0.25] }
-    );
-    sections.forEach((sec) => io.observe(sec));
+  function applySectionDOM(sectionId) {
+    const hub = $("bento-hub");
+    const workspace = $("section-workspace");
+    const panels = document.querySelectorAll("[data-section-panel]");
+    const railBtns = document.querySelectorAll("[data-rail-section]");
+
+    if (!sectionId) {
+      activeSection = null;
+      document.body.dataset.view = "hub";
+      if (hub) hub.hidden = false;
+      if (workspace) workspace.hidden = true;
+      for (const p of panels) p.classList.remove("is-active");
+      for (const b of railBtns) b.removeAttribute("aria-current");
+      return;
+    }
+
+    activeSection = sectionId;
+    lastOpenedSection = sectionId;
+    document.body.dataset.view = "section";
+    if (hub) hub.hidden = true;
+    if (workspace) workspace.hidden = false;
+
+    for (const p of panels) {
+      p.classList.toggle("is-active", p.dataset.sectionPanel === sectionId);
+    }
+    for (const b of railBtns) {
+      if (b.dataset.railSection === sectionId) b.setAttribute("aria-current", "page");
+      else b.removeAttribute("aria-current");
+    }
+    if ($("mobile-section-label")) {
+      $("mobile-section-label").textContent = SECTION_LABELS[sectionId] || "Suzu";
+    }
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function openSection(sectionId, { pushHash = true, animate = true, fromKeyboard = false } = {}) {
+    if (!SECTION_LABELS[sectionId]) return;
+    const fromHub = !activeSection;
+    const tile = document.querySelector(`[data-open-section="${sectionId}"]`);
+    const stage = $("main-content");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const focusHeading = () => {
+      if (!fromKeyboard) return;
+      const h = $(SECTION_HEADINGS[sectionId]);
+      h?.focus({ preventScroll: true });
+    };
+
+    if (pushHash && location.hash !== `#${sectionId}`) {
+      history.pushState({ section: sectionId }, "", `#${sectionId}`);
+    }
+
+    if (!animate || reduceMotion || !document.startViewTransition) {
+      applySectionDOM(sectionId);
+      focusHeading();
+      return;
+    }
+
+    if (fromHub && tile) tile.style.viewTransitionName = "active-tile";
+    const vt = document.startViewTransition(() => {
+      if (tile) tile.style.viewTransitionName = "";
+      applySectionDOM(sectionId);
+      if (fromHub && stage) stage.style.viewTransitionName = "active-tile";
+    });
+    vt.finished.finally(() => {
+      if (stage) stage.style.viewTransitionName = "";
+      if (tile) tile.style.viewTransitionName = "";
+      focusHeading();
+    });
+  }
+
+  function closeToHub({ pushHash = true, animate = true, fromKeyboard = false } = {}) {
+    if (!activeSection) return;
+    const returnKey = activeSection || lastOpenedSection;
+    const tile = document.querySelector(`[data-open-section="${returnKey}"]`);
+    const stage = $("main-content");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const restoreFocus = () => {
+      if (fromKeyboard) (tile || $("hub-title"))?.focus({ preventScroll: true });
+      else document.activeElement?.blur?.();
+    };
+
+    if (pushHash && location.hash) {
+      history.pushState({ section: null }, "", location.pathname + location.search);
+    }
+
+    if (!animate || reduceMotion || !document.startViewTransition) {
+      applySectionDOM(null);
+      restoreFocus();
+      return;
+    }
+
+    if (stage) stage.style.viewTransitionName = "active-tile";
+    const vt = document.startViewTransition(() => {
+      if (stage) stage.style.viewTransitionName = "";
+      applySectionDOM(null);
+      if (tile) tile.style.viewTransitionName = "active-tile";
+    });
+    vt.finished.finally(() => {
+      if (tile) tile.style.viewTransitionName = "";
+      if (stage) stage.style.viewTransitionName = "";
+      restoreFocus();
+    });
+  }
+
+  function initHubNavigation() {
+    applyTileAvatars();
+
+    for (const tile of document.querySelectorAll("[data-open-section]")) {
+      tile.addEventListener("click", (e) => openSection(tile.dataset.openSection, { fromKeyboard: e.detail === 0 }));
+    }
+    for (const btn of document.querySelectorAll("[data-rail-section]")) {
+      btn.addEventListener("click", (e) => openSection(btn.dataset.railSection, { animate: false, fromKeyboard: e.detail === 0 }));
+    }
+    $("back-to-hub")?.addEventListener("click", (e) => closeToHub({ fromKeyboard: e.detail === 0 }));
+    $("mobile-back-to-hub")?.addEventListener("click", (e) => closeToHub({ fromKeyboard: e.detail === 0 }));
+
+    // Escape key returns to 1-plano bento hub when no modal dialog is open
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && activeSection && !document.querySelector("dialog[open]")) {
+        closeToHub({ fromKeyboard: true });
+      }
+    });
+
+    window.addEventListener("popstate", () => {
+      const target = location.hash.replace(/^#/, "");
+      if (SECTION_LABELS[target]) openSection(target, { pushHash: false, animate: true });
+      else closeToHub({ pushHash: false, animate: true });
+    });
+
+    // Respect initial URL hash if user opened a deep link like #calendario
+    const initial = location.hash.replace(/^#/, "");
+    if (SECTION_LABELS[initial]) {
+      applySectionDOM(initial);
+    } else {
+      applySectionDOM(null);
+    }
   }
 
   // ----- Init -----
@@ -1666,10 +2092,11 @@
     wireFallbacks();
     wireChartTabs();
     wireShortsTabs();
-    initScrollSpy();
+    initHubNavigation();
 
-    $("theme-toggle").addEventListener("click", toggleTheme);
-    $("theme-toggle-mobile").addEventListener("click", toggleTheme);
+    $("theme-toggle")?.addEventListener("click", toggleTheme);
+    $("theme-toggle-hub")?.addEventListener("click", toggleTheme);
+    $("theme-toggle-mobile")?.addEventListener("click", toggleTheme);
 
     for (const btn of document.querySelectorAll('[data-month-action="prev"]')) {
       btn.addEventListener("click", () => {
@@ -1719,7 +2146,7 @@
 
     $("timezone-select").addEventListener("change", (e) => {
       state.timeZone = e.target.value;
-      renderSchedule();
+      renderAll();
     });
 
     $("games-table").addEventListener("command", (e) => {
@@ -1730,8 +2157,10 @@
       a.addEventListener("click", () => $("mobile-nav-dialog").close());
     }
 
+    const markDataLoaded = pageLoader.trackAssets();
     renderAll();
-    loadRealDataIfAvailable();
+    pageLoader.set(42);
+    loadRealDataIfAvailable(markDataLoaded);
   }
 
   init();

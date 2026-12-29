@@ -1,8 +1,12 @@
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
 
 const PEEK_MIN_KEY = "suzu-peek-minimized";
-const DESKTOP_MQ = window.matchMedia("(min-width: 721px)");
+const MOBILE_MQ = window.matchMedia("(max-width: 720px)");
 const REDUCE_MOTION_MQ = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function notifyChibiReady() {
+  window.dispatchEvent(new CustomEvent("suzu:chibi-ready"));
+}
 
 function initChibiMascot() {
   const dock = document.getElementById("suzu-peek");
@@ -12,7 +16,10 @@ function initChibiMascot() {
   const restoreBtn = document.getElementById("peek-restore");
   const patHand = document.getElementById("peek-pat-hand");
   const patHearts = [...document.querySelectorAll("#peek-hearts .peek-heart")];
-  if (!dock || !body || !wrap) return;
+  if (!dock || !body || !wrap) {
+    notifyChibiReady();
+    return;
+  }
 
   let minimized = false;
   try {
@@ -31,17 +38,6 @@ function initChibiMascot() {
 
   applyMinimizedUI(minimized);
 
-  if (!DESKTOP_MQ.matches) {
-    const onResize = (e) => {
-      if (e.matches) {
-        DESKTOP_MQ.removeEventListener("change", onResize);
-        initChibiMascot();
-      }
-    };
-    DESKTOP_MQ.addEventListener("change", onResize);
-    return;
-  }
-
   const W = 200;
   const H = 176;
 
@@ -54,10 +50,11 @@ function initChibiMascot() {
     });
   } catch {
     dock.hidden = true;
+    notifyChibiReady();
     return;
   }
 
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, MOBILE_MQ.matches ? 1.75 : 2));
   renderer.setSize(W, H, false);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -771,17 +768,36 @@ function initChibiMascot() {
     }
   });
 
-  const onPointerMove = (e) => {
+  let touchRelaxTimer = 0;
+
+  const updateGazeFromPoint = (clientX, clientY, isTouch = false) => {
     if (disposed || minimized || dock.hidden || REDUCE_MOTION_MQ.matches) return;
-    if (e.pointerType && e.pointerType !== "mouse" && e.pointerType !== "pen") return;
     const rect = wrap.getBoundingClientRect();
     if (!rect.width) return;
     const cx = rect.left + rect.width * 0.5;
     const cy = rect.top + rect.height * 0.46;
-    const nx = Math.max(-1, Math.min(1, (e.clientX - cx) / Math.max(window.innerWidth * 0.52, 260)));
-    const ny = Math.max(-1, Math.min(1, (e.clientY - cy) / Math.max(window.innerHeight * 0.52, 260)));
+    const nx = Math.max(-1, Math.min(1, (clientX - cx) / Math.max(window.innerWidth * 0.52, 220)));
+    const ny = Math.max(-1, Math.min(1, (clientY - cy) / Math.max(window.innerHeight * 0.52, 220)));
     targetYaw = nx * 0.56;
     targetPitch = ny * 0.36;
+    if (isTouch) {
+      window.clearTimeout(touchRelaxTimer);
+      touchRelaxTimer = window.setTimeout(() => {
+        targetYaw = 0;
+        targetPitch = 0;
+      }, 2400);
+    }
+  };
+
+  const onPointerMove = (e) => {
+    const isTouch = e.pointerType === "touch";
+    updateGazeFromPoint(e.clientX, e.clientY, isTouch);
+  };
+
+  const onPointerDown = (e) => {
+    if (e.pointerType === "touch") {
+      updateGazeFromPoint(e.clientX, e.clientY, true);
+    }
   };
 
   const onPointerLeave = () => {
@@ -790,13 +806,14 @@ function initChibiMascot() {
   };
 
   window.addEventListener("pointermove", onPointerMove, { passive: true });
+  window.addEventListener("pointerdown", onPointerDown, { passive: true });
   window.addEventListener("pointerleave", onPointerLeave);
 
   const clock = new THREE.Clock();
   let lastDrawKey = "";
 
   const startLoop = () => {
-    if (disposed || minimized || document.hidden || !DESKTOP_MQ.matches) return;
+    if (disposed || minimized || document.hidden) return;
     if (REDUCE_MOTION_MQ.matches) {
       renderer.render(scene, camera);
       return;
@@ -825,7 +842,7 @@ function initChibiMascot() {
   });
 
   function animate() {
-    if (disposed || minimized || document.hidden || !DESKTOP_MQ.matches) {
+    if (disposed || minimized || document.hidden) {
       rafId = 0;
       return;
     }
@@ -949,10 +966,13 @@ function initChibiMascot() {
   }
 
   document.addEventListener("visibilitychange", onVisibility);
-  DESKTOP_MQ.addEventListener("change", (e) => {
-    if (e.matches) startLoop();
+  MOBILE_MQ.addEventListener("change", () => {
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, MOBILE_MQ.matches ? 1.75 : 2));
+    renderer.setSize(W, H, false);
   });
 
+  renderer.render(scene, camera);
+  notifyChibiReady();
   startLoop();
 }
 
