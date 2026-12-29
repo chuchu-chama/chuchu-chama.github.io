@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:45:04.075Z",
-  "lastTwitchSync": "2026-12-29T20:44:59.743Z",
+  "updatedAt": "2026-12-29T21:26:04.722Z",
+  "lastTwitchSync": "2026-12-29T21:26:04.467Z",
   "lastYouTubeSync": "2026-12-29T20:45:04.075Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28273,
+    "suzu": 28274,
     "chuchuchama": 2386,
     "youtube": 19100
   },
@@ -15,9 +15,9 @@
       "streamId": "318754809186",
       "channel": "suzu",
       "displayName": "Suzu",
-      "game": "Just Chatting",
+      "game": "The Legend of Zelda: Breath of the Wild",
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "viewers": 118,
+      "viewers": 138,
       "startedAt": "2026-12-29T20:10:03Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -754,7 +754,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2279,
+      "vodViews": 2280,
       "url": "https://www.twitch.tv/videos/2970535880"
     },
     "2971476297": {
@@ -766,7 +766,7 @@
       "createdAt": "2026-12-28T20:08:11Z",
       "hours": 8.33,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 3337,
+      "vodViews": 3338,
       "url": "https://www.twitch.tv/videos/2971476297"
     },
     "2972436810": {
@@ -776,9 +776,9 @@
       "date": "2026-12-29",
       "startTime": "21:10",
       "createdAt": "2026-12-29T20:10:08Z",
-      "hours": 0.58,
+      "hours": 1.27,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 0,
+      "vodViews": 1,
       "url": "https://www.twitch.tv/videos/2972436810"
     }
   },
@@ -822,17 +822,22 @@
       "channel": "suzu",
       "startedAt": "2026-12-29T20:10:03Z",
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "sumViewers": 118,
-      "samples": 1,
-      "peak": 118,
+      "sumViewers": 256,
+      "samples": 2,
+      "peak": 138,
       "byGame": {
         "Just Chatting": {
           "sum": 118,
           "samples": 1,
           "peak": 118
+        },
+        "The Legend of Zelda: Breath of the Wild": {
+          "sum": 138,
+          "samples": 1,
+          "peak": 138
         }
       },
-      "lastSampleAt": "2026-12-29T20:44:59.743Z"
+      "lastSampleAt": "2026-12-29T21:26:04.467Z"
     }
   },
   "streams": [
@@ -1971,7 +1976,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2279,
+      "vodViews": 2280,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -1990,7 +1995,7 @@
       "hours": 8.33,
       "avgViewers": 141,
       "peakViewers": 151,
-      "vodViews": 3337,
+      "vodViews": 3338,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2006,10 +2011,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 0.58,
-      "avgViewers": 118,
-      "peakViewers": 118,
-      "vodViews": 0,
+      "hours": 1.27,
+      "avgViewers": 128,
+      "peakViewers": 138,
+      "vodViews": 1,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
