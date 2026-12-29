@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T22:07:37.465Z",
-  "lastTwitchSync": "2026-12-29T22:07:33.305Z",
+  "updatedAt": "2026-12-29T22:48:09.120Z",
+  "lastTwitchSync": "2026-12-29T22:48:08.533Z",
   "lastYouTubeSync": "2026-12-29T22:07:37.465Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28276,
+    "suzu": 28277,
     "chuchuchama": 2386,
     "youtube": 19100
   },
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "The Legend of Zelda: Breath of the Wild",
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "viewers": 135,
+      "viewers": 122,
       "startedAt": "2026-12-29T20:10:03Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -776,7 +776,7 @@
       "date": "2026-12-29",
       "startTime": "21:10",
       "createdAt": "2026-12-29T20:10:08Z",
-      "hours": 1.96,
+      "hours": 2.63,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "vodViews": 1,
       "url": "https://www.twitch.tv/videos/2972436810"
@@ -822,8 +822,8 @@
       "channel": "suzu",
       "startedAt": "2026-12-29T20:10:03Z",
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "sumViewers": 391,
-      "samples": 3,
+      "sumViewers": 513,
+      "samples": 4,
       "peak": 138,
       "byGame": {
         "Just Chatting": {
@@ -832,12 +832,12 @@
           "peak": 118
         },
         "The Legend of Zelda: Breath of the Wild": {
-          "sum": 273,
-          "samples": 2,
+          "sum": 395,
+          "samples": 3,
           "peak": 138
         }
       },
-      "lastSampleAt": "2026-12-29T22:07:33.305Z"
+      "lastSampleAt": "2026-12-29T22:48:08.533Z"
     }
   },
   "streams": [
@@ -2011,8 +2011,8 @@
       "game": "The Legend of Zelda: Breath of the Wild",
       "gameSource": "twitch",
       "category": "nintendo",
-      "hours": 1.96,
-      "avgViewers": 130,
+      "hours": 2.63,
+      "avgViewers": 128,
       "peakViewers": 138,
       "vodViews": 1,
       "chatPerMin": null,
