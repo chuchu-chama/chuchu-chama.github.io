@@ -475,28 +475,53 @@
       $("stat-yt").textContent = compactFmt.format(data.followers.youtube);
     }
 
-    // Live now banner
+    // Live now banner (Perfil + Portada central)
     const banner = $("live-now-banner");
+    const hubBanner = $("hub-live-banner");
     const live = Array.isArray(data.liveNow) ? data.liveNow[0] : null;
     if (live) {
       const chName = live.channel === "chuchuchama" ? "Chuchuchama" : "Suzu";
-      banner.replaceChildren(
-        el("div", { class: "live-banner-info" }, [
-          el("span", { class: "live-dot", "aria-hidden": "true" }),
-          el("strong", { text: `En vivo ahora en ${chName}` }),
-          el("span", { text: `· ${live.game} · ${numFmt.format(live.viewers)} espectadores` }),
-        ]),
-        el("a", {
-          class: "btn btn-primary btn-sm",
-          href: safeUrl(live.url) || data.profile.links.suzu,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          text: "Ver en Twitch ↗",
-        })
-      );
-      banner.hidden = false;
+      const liveUrl = safeUrl(live.url) || data.profile.links.suzu;
+      const metaText = `· ${live.game} · ${numFmt.format(live.viewers)} espectadores`;
+      if (banner) {
+        banner.replaceChildren(
+          el("div", { class: "live-banner-info" }, [
+            el("span", { class: "live-dot", "aria-hidden": "true" }),
+            el("strong", { text: `En vivo ahora en ${chName}` }),
+            el("span", { text: metaText }),
+          ]),
+          el("a", {
+            class: "btn btn-primary btn-sm",
+            href: liveUrl,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            text: "Ver en Twitch ↗",
+          })
+        );
+        banner.hidden = false;
+      }
+      if (hubBanner) {
+        hubBanner.replaceChildren(
+          el("div", { class: "center-live-info" }, [
+            el("span", { class: "center-live-head" }, [
+              el("span", { class: "live-dot", "aria-hidden": "true" }),
+              el("strong", { text: `En vivo ahora en ${chName}` }),
+            ]),
+            el("span", { class: "center-live-meta", text: metaText, title: metaText }),
+          ]),
+          el("a", {
+            class: "center-live-link",
+            href: liveUrl,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            text: "Ver en Twitch ↗",
+          })
+        );
+        hubBanner.hidden = false;
+      }
     } else {
-      banner.hidden = true;
+      if (banner) banner.hidden = true;
+      if (hubBanner) hubBanner.hidden = true;
     }
   }
 
