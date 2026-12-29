@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T17:17:47.194Z",
-  "lastTwitchSync": "2026-12-29T17:17:42.768Z",
+  "updatedAt": "2026-12-29T18:09:19.049Z",
+  "lastTwitchSync": "2026-12-29T18:09:18.678Z",
   "lastYouTubeSync": "2026-12-29T17:17:47.194Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28276,
+    "suzu": 28275,
     "chuchuchama": 2387,
     "youtube": 19100
   },
@@ -755,7 +755,7 @@
       "createdAt": "2026-12-28T20:08:11Z",
       "hours": 8.33,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 3322,
+      "vodViews": 3327,
       "url": "https://www.twitch.tv/videos/2971476297"
     }
   },
@@ -1950,7 +1950,7 @@
       "hours": 8.33,
       "avgViewers": 141,
       "peakViewers": 151,
-      "vodViews": 3322,
+      "vodViews": 3327,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
