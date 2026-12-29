@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T23:35:01.036Z",
-  "lastTwitchSync": "2026-12-28T23:34:56.473Z",
-  "lastYouTubeSync": "2026-12-28T23:35:01.036Z",
+  "updatedAt": "2026-12-29T00:30:58.732Z",
+  "lastTwitchSync": "2026-12-29T00:30:54.854Z",
+  "lastYouTubeSync": "2026-12-29T00:30:58.732Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28272,
-    "chuchuchama": 2384,
+    "suzu": 28271,
+    "chuchuchama": 2386,
     "youtube": 19100
   },
   "liveNow": [
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "viewers": 151,
+      "viewers": 149,
       "startedAt": "2026-12-28T20:08:06Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -718,7 +718,7 @@
       "createdAt": "2026-12-22T20:17:30Z",
       "hours": 3.02,
       "title": "EXTENSIBLE DIA 13!!",
-      "vodViews": 1425,
+      "vodViews": 1426,
       "url": "https://www.twitch.tv/videos/2966123150"
     },
     "2966283790": {
@@ -754,7 +754,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2274,
+      "vodViews": 2275,
       "url": "https://www.twitch.tv/videos/2970535880"
     },
     "2971476297": {
@@ -764,9 +764,9 @@
       "date": "2026-12-28",
       "startTime": "21:08",
       "createdAt": "2026-12-28T20:08:11Z",
-      "hours": 3.45,
+      "hours": 4.38,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 13,
+      "vodViews": 15,
       "url": "https://www.twitch.tv/videos/2971476297"
     }
   },
@@ -793,17 +793,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-28T20:08:06Z",
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "sumViewers": 698,
-      "samples": 5,
+      "sumViewers": 847,
+      "samples": 6,
       "peak": 151,
       "byGame": {
         "Just Chatting": {
-          "sum": 698,
-          "samples": 5,
+          "sum": 847,
+          "samples": 6,
           "peak": 151
         }
       },
-      "lastSampleAt": "2026-12-28T23:34:56.473Z"
+      "lastSampleAt": "2026-12-29T00:30:54.854Z"
     }
   },
   "streams": [
@@ -1885,7 +1885,7 @@
       "hours": 3.02,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1425,
+      "vodViews": 1426,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 13!!",
       "isReal": true
@@ -1942,7 +1942,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2274,
+      "vodViews": 2275,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -1958,10 +1958,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 3.45,
-      "avgViewers": 140,
+      "hours": 4.38,
+      "avgViewers": 141,
       "peakViewers": 151,
-      "vodViews": 13,
+      "vodViews": 15,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2026,7 +2026,7 @@
       "publishedAt": "2026-09-28T18:00:04Z",
       "seconds": 13,
       "duration": "0:13",
-      "views": 4151,
+      "views": 4152,
       "likes": 507,
       "viewsLabel": "4,2 mil vistas",
       "url": "https://www.youtube.com/shorts/_vHM62NYrbQ",
@@ -2080,9 +2080,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 187,
-      "likes": 45,
-      "viewsLabel": "187 vistas",
+      "views": 224,
+      "likes": 49,
+      "viewsLabel": "224 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2093,9 +2093,9 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1249,
+      "views": 1263,
       "likes": 120,
-      "viewsLabel": "1,2 mil vistas",
+      "viewsLabel": "1,3 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/hqdefault.jpg"
@@ -2106,7 +2106,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1854,
+      "views": 1860,
       "likes": 188,
       "viewsLabel": "1,9 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2158,9 +2158,9 @@
       "publishedAt": "2026-12-21T18:00:29Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 321,
+      "views": 323,
       "likes": 75,
-      "viewsLabel": "321 vistas",
+      "viewsLabel": "323 vistas",
       "url": "https://www.youtube.com/shorts/oz5PS2t9zfY",
       "thumb": "https://i.ytimg.com/vi/oz5PS2t9zfY/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/oz5PS2t9zfY/hqdefault.jpg"
@@ -2199,7 +2199,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "4:00:04",
-      "views": 57,
+      "views": 58,
       "publishedAt": "2026-12-07",
       "publishedLabel": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QA5Z5IjGrEY",
@@ -2318,7 +2318,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "4:00:04",
-      "views": 57,
+      "views": 58,
       "publishedAt": "2026-12-07",
       "publishedLabel": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QA5Z5IjGrEY",
