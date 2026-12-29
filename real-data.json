@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T21:26:04.722Z",
-  "lastTwitchSync": "2026-12-29T21:26:04.467Z",
-  "lastYouTubeSync": "2026-12-29T20:45:04.075Z",
+  "updatedAt": "2026-12-29T22:07:37.465Z",
+  "lastTwitchSync": "2026-12-29T22:07:33.305Z",
+  "lastYouTubeSync": "2026-12-29T22:07:37.465Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28274,
+    "suzu": 28276,
     "chuchuchama": 2386,
     "youtube": 19100
   },
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "The Legend of Zelda: Breath of the Wild",
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "viewers": 138,
+      "viewers": 135,
       "startedAt": "2026-12-29T20:10:03Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -776,7 +776,7 @@
       "date": "2026-12-29",
       "startTime": "21:10",
       "createdAt": "2026-12-29T20:10:08Z",
-      "hours": 1.27,
+      "hours": 1.96,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "vodViews": 1,
       "url": "https://www.twitch.tv/videos/2972436810"
@@ -822,8 +822,8 @@
       "channel": "suzu",
       "startedAt": "2026-12-29T20:10:03Z",
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "sumViewers": 256,
-      "samples": 2,
+      "sumViewers": 391,
+      "samples": 3,
       "peak": 138,
       "byGame": {
         "Just Chatting": {
@@ -832,12 +832,12 @@
           "peak": 118
         },
         "The Legend of Zelda: Breath of the Wild": {
-          "sum": 138,
-          "samples": 1,
+          "sum": 273,
+          "samples": 2,
           "peak": 138
         }
       },
-      "lastSampleAt": "2026-12-29T21:26:04.467Z"
+      "lastSampleAt": "2026-12-29T22:07:33.305Z"
     }
   },
   "streams": [
@@ -2008,11 +2008,11 @@
       "startTime": "21:10",
       "channel": "suzu",
       "twitchUrl": "https://www.twitch.tv/videos/2972436810",
-      "game": "Just Chatting",
+      "game": "The Legend of Zelda: Breath of the Wild",
       "gameSource": "twitch",
-      "category": "chat",
-      "hours": 1.27,
-      "avgViewers": 128,
+      "category": "nintendo",
+      "hours": 1.96,
+      "avgViewers": 130,
       "peakViewers": 138,
       "vodViews": 1,
       "chatPerMin": null,
@@ -2133,9 +2133,9 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 593,
-      "likes": 29,
-      "viewsLabel": "593 vistas",
+      "views": 746,
+      "likes": 37,
+      "viewsLabel": "746 vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
       "thumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/hqdefault.jpg"
@@ -2159,8 +2159,8 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1336,
-      "likes": 132,
+      "views": 1339,
+      "likes": 134,
       "viewsLabel": "1,3 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2172,8 +2172,8 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1938,
-      "likes": 200,
+      "views": 1942,
+      "likes": 202,
       "viewsLabel": "1,9 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
       "thumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/oar2.jpg",
@@ -2185,9 +2185,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 551,
+      "views": 553,
       "likes": 57,
-      "viewsLabel": "551 vistas",
+      "viewsLabel": "553 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2198,8 +2198,8 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1581,
-      "likes": 174,
+      "views": 1582,
+      "likes": 175,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
