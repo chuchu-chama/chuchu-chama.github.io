@@ -1,27 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:59:40.163Z",
-  "lastTwitchSync": "2026-12-30T20:59:36.010Z",
+  "updatedAt": "2026-12-30T21:40:50.023Z",
+  "lastTwitchSync": "2026-12-30T21:40:49.679Z",
   "lastYouTubeSync": "2026-12-30T20:59:40.163Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
     "suzu": 28278,
-    "chuchuchama": 2386,
+    "chuchuchama": 2387,
     "youtube": 19200
   },
-  "liveNow": [
-    {
-      "streamId": "318764509026",
-      "channel": "suzu",
-      "displayName": "Suzu",
-      "game": "Just Chatting",
-      "title": "EXTENSIBLE DIA 18!!",
-      "viewers": 136,
-      "startedAt": "2026-12-30T20:12:08Z",
-      "url": "https://www.twitch.tv/suzu"
-    }
-  ],
+  "liveNow": [],
   "schedule": [],
   "gameBoxArt": {
     "Phantom Blade Zero": "https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB-188x250.jpg",
@@ -214,7 +203,7 @@
       "createdAt": "2026-11-14T20:07:23Z",
       "hours": 4.29,
       "title": "POCKET MIRROR!!",
-      "vodViews": 1762,
+      "vodViews": 1763,
       "url": "https://www.twitch.tv/videos/2928913379"
     },
     "2929920557": {
@@ -788,7 +777,7 @@
       "date": "2026-12-30",
       "startTime": "21:12",
       "createdAt": "2026-12-30T20:12:13Z",
-      "hours": 0.79,
+      "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
       "vodViews": 4,
       "url": "https://www.twitch.tv/videos/2973400714"
@@ -1150,7 +1139,7 @@
       "hours": 4.29,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1762,
+      "vodViews": 1763,
       "chatPerMin": null,
       "title": "POCKET MIRROR!!",
       "isReal": true
@@ -2059,7 +2048,7 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 0.79,
+      "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
       "vodViews": 4,
