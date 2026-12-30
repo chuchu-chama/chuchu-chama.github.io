@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T23:05:59.758Z",
-  "lastTwitchSync": "2026-12-30T23:05:59.211Z",
-  "lastYouTubeSync": "2026-12-30T22:24:09.072Z",
+  "updatedAt": "2026-12-30T23:47:26.506Z",
+  "lastTwitchSync": "2026-12-30T23:47:22.380Z",
+  "lastYouTubeSync": "2026-12-30T23:47:26.506Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
     "suzu": 28279,
-    "chuchuchama": 2391,
+    "chuchuchama": 2392,
     "youtube": 19200
   },
   "liveNow": [
@@ -17,7 +17,7 @@
       "displayName": "chuchuchama",
       "game": "Persona 5 Royal",
       "title": "PERSONA 5!!",
-      "viewers": 92,
+      "viewers": 93,
       "startedAt": "2026-12-30T21:58:42Z",
       "url": "https://www.twitch.tv/chuchuchama"
     }
@@ -34,7 +34,8 @@
     "NieR Replicant": "https://static-cdn.jtvnw.net/ttv-boxart/26739_IGDB-188x250.jpg",
     "Persona 5": "https://static-cdn.jtvnw.net/ttv-boxart/27473_IGDB-188x250.jpg",
     "Pocket Mirror": "https://static-cdn.jtvnw.net/ttv-boxart/493499_IGDB-188x250.jpg",
-    "Ao Oni 2": "https://static-cdn.jtvnw.net/ttv-boxart/498250_IGDB-188x250.jpg"
+    "Ao Oni 2": "https://static-cdn.jtvnw.net/ttv-boxart/498250_IGDB-188x250.jpg",
+    "Persona 5 Royal": "https://static-cdn.jtvnw.net/ttv-boxart/511864_IGDB-188x250.jpg"
   },
   "twitchVideos": {
     "2913370759": {
@@ -454,7 +455,7 @@
       "createdAt": "2026-12-10T20:06:21Z",
       "hours": 8.71,
       "title": "EXTENSIBLE DE CUMPLEAÑOS!!",
-      "vodViews": 3748,
+      "vodViews": 3749,
       "url": "https://www.twitch.tv/videos/2954983766"
     },
     "2955916104": {
@@ -790,7 +791,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 24,
+      "vodViews": 26,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -800,7 +801,7 @@
       "date": "2026-12-30",
       "startTime": "22:58",
       "createdAt": "2026-12-30T21:58:48Z",
-      "hours": 1.12,
+      "hours": 1.81,
       "title": "PERSONA 5!!",
       "vodViews": 1,
       "url": "https://www.twitch.tv/videos/2973490920"
@@ -885,8 +886,8 @@
       "channel": "chuchuchama",
       "startedAt": "2026-12-30T21:58:42Z",
       "title": "PERSONA 5!!",
-      "sumViewers": 187,
-      "samples": 2,
+      "sumViewers": 280,
+      "samples": 3,
       "peak": 95,
       "byGame": {
         "Just Chatting": {
@@ -895,12 +896,12 @@
           "peak": 95
         },
         "Persona 5 Royal": {
-          "sum": 92,
-          "samples": 1,
-          "peak": 92
+          "sum": 185,
+          "samples": 2,
+          "peak": 93
         }
       },
-      "lastSampleAt": "2026-12-30T23:05:59.211Z"
+      "lastSampleAt": "2026-12-30T23:47:22.380Z"
     }
   },
   "streams": [
@@ -1564,7 +1565,7 @@
       "hours": 8.71,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 3748,
+      "vodViews": 3749,
       "chatPerMin": null,
       "title": "EXTENSIBLE DE CUMPLEAÑOS!!",
       "isReal": true
@@ -2096,7 +2097,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 24,
+      "vodViews": 26,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2109,11 +2110,11 @@
       "startTime": "22:58",
       "channel": "chuchuchama",
       "twitchUrl": "https://www.twitch.tv/videos/2973490920",
-      "game": "Just Chatting",
+      "game": "Persona 5 Royal",
       "gameSource": "twitch",
-      "category": "chat",
-      "hours": 1.12,
-      "avgViewers": 94,
+      "category": "action",
+      "hours": 1.81,
+      "avgViewers": 93,
       "peakViewers": 95,
       "vodViews": 1,
       "chatPerMin": null,
@@ -2154,7 +2155,7 @@
       "publishedAt": "2026-06-27T18:00:03Z",
       "seconds": 19,
       "duration": "0:19",
-      "views": 4990,
+      "views": 4991,
       "likes": 384,
       "viewsLabel": "5 mil vistas",
       "url": "https://www.youtube.com/shorts/6PAysLf6C7k",
@@ -2167,7 +2168,7 @@
       "publishedAt": "2026-06-23T18:00:22Z",
       "seconds": 31,
       "duration": "0:31",
-      "views": 4791,
+      "views": 4792,
       "likes": 414,
       "viewsLabel": "4,8 mil vistas",
       "url": "https://www.youtube.com/shorts/C40wX6wqOzM",
@@ -2234,9 +2235,9 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 414,
-      "likes": 45,
-      "viewsLabel": "414 vistas",
+      "views": 490,
+      "likes": 53,
+      "viewsLabel": "490 vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/hqdefault.jpg"
@@ -2260,9 +2261,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 427,
+      "views": 425,
       "likes": 75,
-      "viewsLabel": "427 vistas",
+      "viewsLabel": "425 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2273,7 +2274,7 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1411,
+      "views": 1410,
       "likes": 144,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
@@ -2286,7 +2287,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 2018,
+      "views": 2017,
       "likes": 206,
       "viewsLabel": "2 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2299,9 +2300,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 565,
-      "likes": 59,
-      "viewsLabel": "565 vistas",
+      "views": 567,
+      "likes": 60,
+      "viewsLabel": "567 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2313,7 +2314,7 @@
       "seconds": 58,
       "duration": "0:58",
       "views": 1605,
-      "likes": 176,
+      "likes": 177,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
@@ -2353,7 +2354,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:38:02",
-      "views": 169,
+      "views": 170,
       "publishedAt": "2026-12-24",
       "publishedLabel": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=1ROMk2MA8hc",
@@ -2472,7 +2473,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:38:02",
-      "views": 169,
+      "views": 170,
       "publishedAt": "2026-12-24",
       "publishedLabel": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=1ROMk2MA8hc",
@@ -3551,7 +3552,7 @@
       "game": "Resident Evil Requiem",
       "category": "horror",
       "duration": "2:38:26",
-      "views": 322,
+      "views": 321,
       "publishedAt": "2026-04-01",
       "publishedLabel": "2026-04-01",
       "url": "https://www.youtube.com/watch?v=UQSUPwFhk2E",
@@ -3681,7 +3682,7 @@
       "game": "Heroines Through My Lens",
       "category": "action",
       "duration": "2:33:02",
-      "views": 160,
+      "views": 161,
       "publishedAt": "2026-02-19",
       "publishedLabel": "2026-02-19",
       "url": "https://www.youtube.com/watch?v=LQX4bb0S4BM",
@@ -6242,7 +6243,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:38:50",
-      "views": 22955,
+      "views": 22956,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=MrbrLGhuLNs",
