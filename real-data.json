@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:46:29.433Z",
-  "lastTwitchSync": "2026-12-30T16:46:29.243Z",
-  "lastYouTubeSync": "2026-12-30T15:58:49.480Z",
+  "updatedAt": "2026-12-30T17:38:31.343Z",
+  "lastTwitchSync": "2026-12-30T17:38:26.806Z",
+  "lastYouTubeSync": "2026-12-30T17:38:31.342Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -767,7 +767,7 @@
       "createdAt": "2026-12-29T20:10:08Z",
       "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 2845,
+      "vodViews": 2849,
       "url": "https://www.twitch.tv/videos/2972436810"
     }
   },
@@ -2003,7 +2003,7 @@
       "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 2845,
+      "vodViews": 2849,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2122,9 +2122,9 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 921,
-      "likes": 70,
-      "viewsLabel": "921 vistas",
+      "views": 922,
+      "likes": 71,
+      "viewsLabel": "922 vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
       "thumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/hqdefault.jpg"
@@ -2148,7 +2148,7 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1396,
+      "views": 1393,
       "likes": 143,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
@@ -2161,8 +2161,8 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1987,
-      "likes": 204,
+      "views": 1989,
+      "likes": 205,
       "viewsLabel": "2 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
       "thumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/oar2.jpg",
@@ -2222,6 +2222,19 @@
     }
   ],
   "vods": [
+    {
+      "id": "fhYGdV4AD1s",
+      "title": "Suzu juega Kirby's Adventure | Episodio #2 (Final)",
+      "game": "Kirby's Adventure",
+      "category": "nintendo",
+      "duration": "2:08:23",
+      "views": 1,
+      "publishedAt": "2026-12-30",
+      "publishedLabel": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=fhYGdV4AD1s",
+      "thumb": "https://i.ytimg.com/vi/fhYGdV4AD1s/hq720.jpg",
+      "fallbackThumb": "https://i.ytimg.com/vi/fhYGdV4AD1s/hqdefault.jpg"
+    },
     {
       "id": "1ROMk2MA8hc",
       "title": "Suzu juega Kirby's Adventure",
@@ -2325,22 +2338,22 @@
       "url": "https://www.youtube.com/watch?v=BZ0uMV11PWM",
       "thumb": "https://i.ytimg.com/vi/BZ0uMV11PWM/hq720.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/BZ0uMV11PWM/hqdefault.jpg"
-    },
-    {
-      "id": "9V9O_btjWMw",
-      "title": "Suzu juega Onimusha: Way of the Sword | Episodio #5",
-      "game": "Onimusha: Way of the Sword",
-      "category": "action",
-      "duration": "2:49:53",
-      "views": 54,
-      "publishedAt": "2026-11-15",
-      "publishedLabel": "2026-11-15",
-      "url": "https://www.youtube.com/watch?v=9V9O_btjWMw",
-      "thumb": "https://i.ytimg.com/vi/9V9O_btjWMw/hq720.jpg",
-      "fallbackThumb": "https://i.ytimg.com/vi/9V9O_btjWMw/hqdefault.jpg"
     }
   ],
   "vodsArchive": [
+    {
+      "id": "fhYGdV4AD1s",
+      "title": "Suzu juega Kirby's Adventure | Episodio #2 (Final)",
+      "game": "Kirby's Adventure",
+      "category": "nintendo",
+      "duration": "2:08:23",
+      "views": 1,
+      "publishedAt": "2026-12-30",
+      "publishedLabel": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=fhYGdV4AD1s",
+      "thumb": "https://i.ytimg.com/vi/fhYGdV4AD1s/hq720.jpg",
+      "fallbackThumb": "https://i.ytimg.com/vi/fhYGdV4AD1s/hqdefault.jpg"
+    },
     {
       "id": "1ROMk2MA8hc",
       "title": "Suzu juega Kirby's Adventure",
@@ -6104,7 +6117,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "3:13:50",
-      "views": 9335,
+      "views": 9336,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=pybpzHK4QR8",
@@ -6117,7 +6130,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:38:50",
-      "views": 22954,
+      "views": 22955,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=MrbrLGhuLNs",
