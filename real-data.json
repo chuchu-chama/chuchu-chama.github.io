@@ -1,27 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T04:26:36.651Z",
-  "lastTwitchSync": "2026-12-30T04:26:32.992Z",
-  "lastYouTubeSync": "2026-12-30T04:26:36.651Z",
+  "updatedAt": "2026-12-30T05:26:55.973Z",
+  "lastTwitchSync": "2026-12-30T05:26:51.980Z",
+  "lastYouTubeSync": "2026-12-30T05:26:55.973Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28279,
+    "suzu": 28278,
     "chuchuchama": 2386,
     "youtube": 19100
   },
-  "liveNow": [
-    {
-      "streamId": "318754809186",
-      "channel": "suzu",
-      "displayName": "Suzu",
-      "game": "The Legend of Zelda: Breath of the Wild",
-      "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "viewers": 123,
-      "startedAt": "2026-12-29T20:10:03Z",
-      "url": "https://www.twitch.tv/suzu"
-    }
-  ],
+  "liveNow": [],
   "schedule": [],
   "gameBoxArt": {
     "Phantom Blade Zero": "https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB-188x250.jpg",
@@ -776,9 +765,9 @@
       "date": "2026-12-29",
       "startTime": "21:10",
       "createdAt": "2026-12-29T20:10:08Z",
-      "hours": 8.27,
+      "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 11,
+      "vodViews": 16,
       "url": "https://www.twitch.tv/videos/2972436810"
     }
   },
@@ -2011,10 +2000,10 @@
       "game": "The Legend of Zelda: Breath of the Wild",
       "gameSource": "twitch",
       "category": "nintendo",
-      "hours": 8.27,
+      "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 11,
+      "vodViews": 16,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2133,9 +2122,9 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 860,
-      "likes": 57,
-      "viewsLabel": "860 vistas",
+      "views": 869,
+      "likes": 59,
+      "viewsLabel": "869 vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
       "thumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/hqdefault.jpg"
@@ -2159,8 +2148,8 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1360,
-      "likes": 139,
+      "views": 1365,
+      "likes": 141,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2185,9 +2174,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 554,
+      "views": 555,
       "likes": 58,
-      "viewsLabel": "554 vistas",
+      "viewsLabel": "555 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2198,7 +2187,7 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1586,
+      "views": 1592,
       "likes": 175,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
