@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T19:26:05.496Z",
-  "lastTwitchSync": "2026-12-30T19:26:01.407Z",
+  "updatedAt": "2026-12-30T20:14:48.463Z",
+  "lastTwitchSync": "2026-12-30T20:14:48.115Z",
   "lastYouTubeSync": "2026-12-30T19:26:05.496Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -10,7 +10,18 @@
     "chuchuchama": 2386,
     "youtube": 19200
   },
-  "liveNow": [],
+  "liveNow": [
+    {
+      "streamId": "318764509026",
+      "channel": "suzu",
+      "displayName": "Suzu",
+      "game": "Just Chatting",
+      "title": "EXTENSIBLE DIA 18!!",
+      "viewers": 15,
+      "startedAt": "2026-12-30T20:12:08Z",
+      "url": "https://www.twitch.tv/suzu"
+    }
+  ],
   "schedule": [],
   "gameBoxArt": {
     "Phantom Blade Zero": "https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB-188x250.jpg",
@@ -767,8 +778,20 @@
       "createdAt": "2026-12-29T20:10:08Z",
       "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 2855,
+      "vodViews": 2858,
       "url": "https://www.twitch.tv/videos/2972436810"
+    },
+    "2973400714": {
+      "id": "2973400714",
+      "streamId": "318764509026",
+      "channel": "suzu",
+      "date": "2026-12-30",
+      "startTime": "21:12",
+      "createdAt": "2026-12-30T20:12:13Z",
+      "hours": 0.04,
+      "title": "EXTENSIBLE DIA 18!!",
+      "vodViews": 0,
+      "url": "https://www.twitch.tv/videos/2973400714"
     }
   },
   "streamStats": {
@@ -827,6 +850,23 @@
         }
       },
       "lastSampleAt": "2026-12-30T04:26:32.992Z"
+    },
+    "318764509026": {
+      "streamId": "318764509026",
+      "channel": "suzu",
+      "startedAt": "2026-12-30T20:12:08Z",
+      "title": "EXTENSIBLE DIA 18!!",
+      "sumViewers": 15,
+      "samples": 1,
+      "peak": 15,
+      "byGame": {
+        "Just Chatting": {
+          "sum": 15,
+          "samples": 1,
+          "peak": 15
+        }
+      },
+      "lastSampleAt": "2026-12-30T20:14:48.115Z"
     }
   },
   "streams": [
@@ -2003,9 +2043,28 @@
       "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 2855,
+      "vodViews": 2858,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
+      "isReal": true
+    },
+    {
+      "id": "tv-2973400714",
+      "videoId": "2973400714",
+      "streamId": "318764509026",
+      "date": "2026-12-30",
+      "startTime": "21:12",
+      "channel": "suzu",
+      "twitchUrl": "https://www.twitch.tv/videos/2973400714",
+      "game": "Just Chatting",
+      "gameSource": "twitch",
+      "category": "chat",
+      "hours": 0.04,
+      "avgViewers": 15,
+      "peakViewers": 15,
+      "vodViews": 0,
+      "chatPerMin": null,
+      "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
     }
   ],
