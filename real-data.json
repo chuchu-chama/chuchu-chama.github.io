@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T00:07:09.533Z",
-  "lastTwitchSync": "2026-12-30T00:07:08.902Z",
-  "lastYouTubeSync": "2026-12-29T23:29:27.753Z",
+  "updatedAt": "2026-12-30T01:15:39.945Z",
+  "lastTwitchSync": "2026-12-30T01:15:35.790Z",
+  "lastYouTubeSync": "2026-12-30T01:15:39.944Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28275,
+    "suzu": 28276,
     "chuchuchama": 2386,
     "youtube": 19100
   },
@@ -15,9 +15,9 @@
       "streamId": "318754809186",
       "channel": "suzu",
       "displayName": "Suzu",
-      "game": "The Legend of Zelda: Breath of the Wild",
+      "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "viewers": 136,
+      "viewers": 130,
       "startedAt": "2026-12-29T20:10:03Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -310,7 +310,7 @@
       "createdAt": "2026-11-23T20:08:35Z",
       "hours": 3.82,
       "title": "KIRBY ADVENTURE!!",
-      "vodViews": 1643,
+      "vodViews": 1644,
       "url": "https://www.twitch.tv/videos/2938662068"
     },
     "2939648114": {
@@ -766,7 +766,7 @@
       "createdAt": "2026-12-28T20:08:11Z",
       "hours": 8.33,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 3338,
+      "vodViews": 3339,
       "url": "https://www.twitch.tv/videos/2971476297"
     },
     "2972436810": {
@@ -776,9 +776,9 @@
       "date": "2026-12-29",
       "startTime": "21:10",
       "createdAt": "2026-12-29T20:10:08Z",
-      "hours": 3.95,
+      "hours": 5.09,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 1,
+      "vodViews": 6,
       "url": "https://www.twitch.tv/videos/2972436810"
     }
   },
@@ -822,14 +822,14 @@
       "channel": "suzu",
       "startedAt": "2026-12-29T20:10:03Z",
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "sumViewers": 786,
-      "samples": 6,
+      "sumViewers": 916,
+      "samples": 7,
       "peak": 138,
       "byGame": {
         "Just Chatting": {
-          "sum": 118,
-          "samples": 1,
-          "peak": 118
+          "sum": 248,
+          "samples": 2,
+          "peak": 130
         },
         "The Legend of Zelda: Breath of the Wild": {
           "sum": 668,
@@ -837,7 +837,7 @@
           "peak": 138
         }
       },
-      "lastSampleAt": "2026-12-30T00:07:08.902Z"
+      "lastSampleAt": "2026-12-30T01:15:35.790Z"
     }
   },
   "streams": [
@@ -1273,7 +1273,7 @@
       "hours": 3.82,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1643,
+      "vodViews": 1644,
       "chatPerMin": null,
       "title": "KIRBY ADVENTURE!!",
       "isReal": true
@@ -1995,7 +1995,7 @@
       "hours": 8.33,
       "avgViewers": 141,
       "peakViewers": 151,
-      "vodViews": 3338,
+      "vodViews": 3339,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2011,10 +2011,10 @@
       "game": "The Legend of Zelda: Breath of the Wild",
       "gameSource": "twitch",
       "category": "nintendo",
-      "hours": 3.95,
+      "hours": 5.09,
       "avgViewers": 131,
       "peakViewers": 138,
-      "vodViews": 1,
+      "vodViews": 6,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2133,9 +2133,9 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 792,
-      "likes": 43,
-      "viewsLabel": "792 vistas",
+      "views": 831,
+      "likes": 49,
+      "viewsLabel": "831 vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
       "thumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/hqdefault.jpg"
@@ -2146,9 +2146,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 360,
+      "views": 370,
       "likes": 68,
-      "viewsLabel": "360 vistas",
+      "viewsLabel": "370 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2159,8 +2159,8 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1340,
-      "likes": 134,
+      "views": 1348,
+      "likes": 135,
       "viewsLabel": "1,3 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -6089,7 +6089,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:37:06",
-      "views": 4134,
+      "views": 4135,
       "publishedAt": "2025-03-09",
       "publishedLabel": "2025-03-09",
       "url": "https://www.youtube.com/watch?v=fp1mb9AvUUs",
@@ -6102,7 +6102,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "3:11:59",
-      "views": 5755,
+      "views": 5756,
       "publishedAt": "2025-03-09",
       "publishedLabel": "2025-03-09",
       "url": "https://www.youtube.com/watch?v=Ahxqwh8_wfA",
@@ -6128,7 +6128,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:38:50",
-      "views": 22936,
+      "views": 22937,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=MrbrLGhuLNs",
