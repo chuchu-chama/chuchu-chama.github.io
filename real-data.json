@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:14:48.463Z",
-  "lastTwitchSync": "2026-12-30T20:14:48.115Z",
-  "lastYouTubeSync": "2026-12-30T19:26:05.496Z",
+  "updatedAt": "2026-12-30T20:59:40.163Z",
+  "lastTwitchSync": "2026-12-30T20:59:36.010Z",
+  "lastYouTubeSync": "2026-12-30T20:59:40.163Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28279,
+    "suzu": 28278,
     "chuchuchama": 2386,
     "youtube": 19200
   },
@@ -17,7 +17,7 @@
       "displayName": "Suzu",
       "game": "Just Chatting",
       "title": "EXTENSIBLE DIA 18!!",
-      "viewers": 15,
+      "viewers": 136,
       "startedAt": "2026-12-30T20:12:08Z",
       "url": "https://www.twitch.tv/suzu"
     }
@@ -778,7 +778,7 @@
       "createdAt": "2026-12-29T20:10:08Z",
       "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 2858,
+      "vodViews": 2861,
       "url": "https://www.twitch.tv/videos/2972436810"
     },
     "2973400714": {
@@ -788,9 +788,9 @@
       "date": "2026-12-30",
       "startTime": "21:12",
       "createdAt": "2026-12-30T20:12:13Z",
-      "hours": 0.04,
+      "hours": 0.79,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 0,
+      "vodViews": 4,
       "url": "https://www.twitch.tv/videos/2973400714"
     }
   },
@@ -856,17 +856,17 @@
       "channel": "suzu",
       "startedAt": "2026-12-30T20:12:08Z",
       "title": "EXTENSIBLE DIA 18!!",
-      "sumViewers": 15,
-      "samples": 1,
-      "peak": 15,
+      "sumViewers": 151,
+      "samples": 2,
+      "peak": 136,
       "byGame": {
         "Just Chatting": {
-          "sum": 15,
-          "samples": 1,
-          "peak": 15
+          "sum": 151,
+          "samples": 2,
+          "peak": 136
         }
       },
-      "lastSampleAt": "2026-12-30T20:14:48.115Z"
+      "lastSampleAt": "2026-12-30T20:59:36.010Z"
     }
   },
   "streams": [
@@ -2043,7 +2043,7 @@
       "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 2858,
+      "vodViews": 2861,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2059,10 +2059,10 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 0.04,
-      "avgViewers": 15,
-      "peakViewers": 15,
-      "vodViews": 0,
+      "hours": 0.79,
+      "avgViewers": 76,
+      "peakViewers": 136,
+      "vodViews": 4,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2181,9 +2181,9 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 263,
-      "likes": 25,
-      "viewsLabel": "263 vistas",
+      "views": 339,
+      "likes": 36,
+      "viewsLabel": "339 vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/hqdefault.jpg"
@@ -2194,9 +2194,9 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 917,
-      "likes": 72,
-      "viewsLabel": "917 vistas",
+      "views": 932,
+      "likes": 74,
+      "viewsLabel": "932 vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
       "thumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/hqdefault.jpg"
@@ -2207,9 +2207,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 424,
-      "likes": 74,
-      "viewsLabel": "424 vistas",
+      "views": 425,
+      "likes": 75,
+      "viewsLabel": "425 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2220,7 +2220,7 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1401,
+      "views": 1400,
       "likes": 144,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
@@ -2233,7 +2233,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1989,
+      "views": 2004,
       "likes": 205,
       "viewsLabel": "2 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2246,9 +2246,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 566,
+      "views": 565,
       "likes": 59,
-      "viewsLabel": "566 vistas",
+      "viewsLabel": "565 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2259,8 +2259,8 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1598,
-      "likes": 176,
+      "views": 1603,
+      "likes": 177,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
