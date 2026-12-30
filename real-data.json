@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:09:44.281Z",
-  "lastTwitchSync": "2026-12-30T13:09:39.654Z",
-  "lastYouTubeSync": "2026-12-30T13:09:44.281Z",
+  "updatedAt": "2026-12-30T14:10:14.208Z",
+  "lastTwitchSync": "2026-12-30T14:10:08.925Z",
+  "lastYouTubeSync": "2026-12-30T14:10:14.208Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -383,7 +383,7 @@
       "createdAt": "2026-12-01T20:06:58Z",
       "hours": 6.29,
       "title": "BREATH OF THE WILD!! #4",
-      "vodViews": 1912,
+      "vodViews": 1913,
       "url": "https://www.twitch.tv/videos/2946433316"
     },
     "2947371613": {
@@ -767,7 +767,7 @@
       "createdAt": "2026-12-29T20:10:08Z",
       "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 2841,
+      "vodViews": 2842,
       "url": "https://www.twitch.tv/videos/2972436810"
     }
   },
@@ -1395,7 +1395,7 @@
       "hours": 6.29,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1912,
+      "vodViews": 1913,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!! #4",
       "isReal": true
@@ -2003,7 +2003,7 @@
       "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 2841,
+      "vodViews": 2842,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2122,9 +2122,9 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 911,
-      "likes": 68,
-      "viewsLabel": "911 vistas",
+      "views": 912,
+      "likes": 69,
+      "viewsLabel": "912 vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
       "thumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/hqdefault.jpg"
@@ -2135,9 +2135,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 396,
-      "likes": 73,
-      "viewsLabel": "396 vistas",
+      "views": 408,
+      "likes": 74,
+      "viewsLabel": "408 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2148,7 +2148,7 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1387,
+      "views": 1389,
       "likes": 142,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
@@ -2174,9 +2174,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 559,
+      "views": 565,
       "likes": 59,
-      "viewsLabel": "559 vistas",
+      "viewsLabel": "565 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -5896,7 +5896,7 @@
       "game": "The Legend of Zelda: Ocarina of Time",
       "category": "nintendo",
       "duration": "3:06:29",
-      "views": 118,
+      "views": 119,
       "publishedAt": "2025-04-05",
       "publishedLabel": "2025-04-05",
       "url": "https://www.youtube.com/watch?v=Z80HD3yHD1E",
