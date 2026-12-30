@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T12:08:01.272Z",
-  "lastTwitchSync": "2026-12-30T12:07:57.212Z",
-  "lastYouTubeSync": "2026-12-30T12:08:01.272Z",
+  "updatedAt": "2026-12-30T13:09:44.281Z",
+  "lastTwitchSync": "2026-12-30T13:09:39.654Z",
+  "lastYouTubeSync": "2026-12-30T13:09:44.281Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -767,7 +767,7 @@
       "createdAt": "2026-12-29T20:10:08Z",
       "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 2840,
+      "vodViews": 2841,
       "url": "https://www.twitch.tv/videos/2972436810"
     }
   },
@@ -2003,7 +2003,7 @@
       "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 2840,
+      "vodViews": 2841,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2135,9 +2135,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 399,
+      "views": 396,
       "likes": 73,
-      "viewsLabel": "399 vistas",
+      "viewsLabel": "396 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2161,7 +2161,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 1980,
+      "views": 1987,
       "likes": 204,
       "viewsLabel": "2 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2187,7 +2187,7 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1595,
+      "views": 1598,
       "likes": 175,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
@@ -2213,9 +2213,9 @@
       "publishedAt": "2026-12-21T18:00:29Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 325,
+      "views": 328,
       "likes": 74,
-      "viewsLabel": "325 vistas",
+      "viewsLabel": "328 vistas",
       "url": "https://www.youtube.com/shorts/oz5PS2t9zfY",
       "thumb": "https://i.ytimg.com/vi/oz5PS2t9zfY/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/oz5PS2t9zfY/hqdefault.jpg"
