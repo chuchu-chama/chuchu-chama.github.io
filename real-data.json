@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:10:14.208Z",
-  "lastTwitchSync": "2026-12-30T14:10:08.925Z",
+  "updatedAt": "2026-12-30T15:00:38.863Z",
+  "lastTwitchSync": "2026-12-30T15:00:38.405Z",
   "lastYouTubeSync": "2026-12-30T14:10:14.208Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -587,7 +587,7 @@
       "createdAt": "2026-12-17T23:07:14Z",
       "hours": 3.01,
       "title": "PERSONA 5!!",
-      "vodViews": 735,
+      "vodViews": 736,
       "url": "https://www.twitch.tv/videos/2961631995"
     },
     "2961775654": {
@@ -719,7 +719,7 @@
       "createdAt": "2026-12-22T23:39:24Z",
       "hours": 6.65,
       "title": "PERSONA 5!!",
-      "vodViews": 1020,
+      "vodViews": 1021,
       "url": "https://www.twitch.tv/videos/2966283790"
     },
     "2967040301": {
@@ -767,7 +767,7 @@
       "createdAt": "2026-12-29T20:10:08Z",
       "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 2842,
+      "vodViews": 2844,
       "url": "https://www.twitch.tv/videos/2972436810"
     }
   },
@@ -1718,7 +1718,7 @@
       "hours": 3.01,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 735,
+      "vodViews": 736,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -1927,7 +1927,7 @@
       "hours": 6.65,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1020,
+      "vodViews": 1021,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2003,7 +2003,7 @@
       "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 2842,
+      "vodViews": 2844,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
