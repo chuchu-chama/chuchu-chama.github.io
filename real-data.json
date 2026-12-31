@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:51:04.686Z",
-  "lastTwitchSync": "2026-12-31T09:51:01.091Z",
+  "updatedAt": "2026-12-31T10:44:58.215Z",
+  "lastTwitchSync": "2026-12-31T10:44:57.502Z",
   "lastYouTubeSync": "2026-12-31T09:51:04.686Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
     "suzu": 28282,
-    "chuchuchama": 2403,
+    "chuchuchama": 2404,
     "youtube": 19200
   },
   "liveNow": [],
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 885,
+      "vodViews": 886,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -2086,7 +2086,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 885,
+      "vodViews": 886,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
