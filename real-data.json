@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:23:49.463Z",
-  "lastTwitchSync": "2026-12-31T20:23:45.559Z",
+  "updatedAt": "2026-12-31T21:09:26.323Z",
+  "lastTwitchSync": "2026-12-31T21:09:25.450Z",
   "lastYouTubeSync": "2026-12-31T20:23:49.463Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
     "suzu": 28281,
-    "chuchuchama": 2405,
+    "chuchuchama": 2407,
     "youtube": 19200
   },
   "liveNow": [
@@ -15,9 +15,9 @@
       "streamId": "318774067042",
       "channel": "chuchuchama",
       "displayName": "chuchuchama",
-      "game": "Just Chatting",
+      "game": "Persona 5 Royal",
       "title": "PERSONA 5!!",
-      "viewers": 56,
+      "viewers": 70,
       "startedAt": "2026-12-31T20:15:36Z",
       "url": "https://www.twitch.tv/chuchuchama"
     }
@@ -371,7 +371,7 @@
       "createdAt": "2026-11-27T20:10:12Z",
       "hours": 1.52,
       "title": "strim corto",
-      "vodViews": 1011,
+      "vodViews": 1012,
       "url": "https://www.twitch.tv/videos/2942541679"
     },
     "2945523736": {
@@ -791,7 +791,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 917,
+      "vodViews": 919,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -813,7 +813,7 @@
       "date": "2026-12-31",
       "startTime": "21:15",
       "createdAt": "2026-12-31T20:15:42Z",
-      "hours": 0.13,
+      "hours": 0.9,
       "title": "PERSONA 5!!",
       "vodViews": 0,
       "url": "https://www.twitch.tv/videos/2974321426"
@@ -920,17 +920,22 @@
       "channel": "chuchuchama",
       "startedAt": "2026-12-31T20:15:36Z",
       "title": "PERSONA 5!!",
-      "sumViewers": 56,
-      "samples": 1,
-      "peak": 56,
+      "sumViewers": 126,
+      "samples": 2,
+      "peak": 70,
       "byGame": {
         "Just Chatting": {
           "sum": 56,
           "samples": 1,
           "peak": 56
+        },
+        "Persona 5 Royal": {
+          "sum": 70,
+          "samples": 1,
+          "peak": 70
         }
       },
-      "lastSampleAt": "2026-12-31T20:23:45.559Z"
+      "lastSampleAt": "2026-12-31T21:09:25.450Z"
     }
   },
   "streams": [
@@ -1461,7 +1466,7 @@
       "hours": 1.52,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1011,
+      "vodViews": 1012,
       "chatPerMin": null,
       "title": "strim corto",
       "isReal": true
@@ -2126,7 +2131,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 917,
+      "vodViews": 919,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2161,9 +2166,9 @@
       "game": "Just Chatting",
       "gameSource": "twitch",
       "category": "chat",
-      "hours": 0.13,
-      "avgViewers": 56,
-      "peakViewers": 56,
+      "hours": 0.9,
+      "avgViewers": 63,
+      "peakViewers": 70,
       "vodViews": 0,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
