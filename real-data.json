@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T18:58:10.912Z",
-  "lastTwitchSync": "2026-12-31T18:58:06.320Z",
+  "updatedAt": "2026-12-31T19:43:23.609Z",
+  "lastTwitchSync": "2026-12-31T19:43:23.291Z",
   "lastYouTubeSync": "2026-12-31T18:58:10.912Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28282,
+    "suzu": 28281,
     "chuchuchama": 2405,
     "youtube": 19200
   },
@@ -456,7 +456,7 @@
       "createdAt": "2026-12-11T20:10:31Z",
       "hours": 10.75,
       "title": "EXTENSIBLE DE CUMPLEAÑOS!! DIA 2",
-      "vodViews": 3573,
+      "vodViews": 3574,
       "url": "https://www.twitch.tv/videos/2955916104"
     },
     "2956938675": {
@@ -600,7 +600,7 @@
       "createdAt": "2026-12-18T02:10:56Z",
       "hours": 2.95,
       "title": "PERSONA 5!!",
-      "vodViews": 438,
+      "vodViews": 439,
       "url": "https://www.twitch.tv/videos/2961775654"
     },
     "2962387663": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 905,
+      "vodViews": 908,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -792,7 +792,7 @@
       "createdAt": "2026-12-30T21:58:48Z",
       "hours": 6.99,
       "title": "PERSONA 5!!",
-      "vodViews": 1392,
+      "vodViews": 1393,
       "url": "https://www.twitch.tv/videos/2973490920"
     }
   },
@@ -1573,7 +1573,7 @@
       "hours": 10.75,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 3573,
+      "vodViews": 3574,
       "chatPerMin": null,
       "title": "EXTENSIBLE DE CUMPLEAÑOS!! DIA 2",
       "isReal": true
@@ -1801,7 +1801,7 @@
       "hours": 2.95,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 438,
+      "vodViews": 439,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2086,7 +2086,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 905,
+      "vodViews": 908,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2105,7 +2105,7 @@
       "hours": 6.99,
       "avgViewers": 83,
       "peakViewers": 95,
-      "vodViews": 1392,
+      "vodViews": 1393,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
