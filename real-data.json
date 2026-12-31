@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:22:35.615Z",
-  "lastTwitchSync": "2026-12-31T16:22:35.403Z",
-  "lastYouTubeSync": "2026-12-31T15:30:09.950Z",
+  "updatedAt": "2026-12-31T17:16:16.099Z",
+  "lastTwitchSync": "2026-12-31T17:16:11.601Z",
+  "lastYouTubeSync": "2026-12-31T17:16:16.099Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -588,7 +588,7 @@
       "createdAt": "2026-12-17T23:07:14Z",
       "hours": 3.01,
       "title": "PERSONA 5!!",
-      "vodViews": 737,
+      "vodViews": 738,
       "url": "https://www.twitch.tv/videos/2961631995"
     },
     "2961775654": {
@@ -600,7 +600,7 @@
       "createdAt": "2026-12-18T02:10:56Z",
       "hours": 2.95,
       "title": "PERSONA 5!!",
-      "vodViews": 437,
+      "vodViews": 438,
       "url": "https://www.twitch.tv/videos/2961775654"
     },
     "2962387663": {
@@ -612,7 +612,7 @@
       "createdAt": "2026-12-18T20:10:12Z",
       "hours": 3.32,
       "title": "EXTENSIBLE DIA 9!!",
-      "vodViews": 1869,
+      "vodViews": 1870,
       "url": "https://www.twitch.tv/videos/2962387663"
     },
     "2962554828": {
@@ -720,7 +720,7 @@
       "createdAt": "2026-12-22T23:39:24Z",
       "hours": 6.65,
       "title": "PERSONA 5!!",
-      "vodViews": 1021,
+      "vodViews": 1022,
       "url": "https://www.twitch.tv/videos/2966283790"
     },
     "2967040301": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 898,
+      "vodViews": 899,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -1782,7 +1782,7 @@
       "hours": 3.01,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 737,
+      "vodViews": 738,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -1801,7 +1801,7 @@
       "hours": 2.95,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 437,
+      "vodViews": 438,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -1820,7 +1820,7 @@
       "hours": 3.32,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1869,
+      "vodViews": 1870,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 9!!",
       "isReal": true
@@ -1991,7 +1991,7 @@
       "hours": 6.65,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1021,
+      "vodViews": 1022,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2086,7 +2086,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 898,
+      "vodViews": 899,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2171,7 +2171,7 @@
       "seconds": 13,
       "duration": "0:13",
       "views": 4153,
-      "likes": 507,
+      "likes": 508,
       "viewsLabel": "4,2 mil vistas",
       "url": "https://www.youtube.com/shorts/_vHM62NYrbQ",
       "thumb": "https://i.ytimg.com/vi/_vHM62NYrbQ/oar2.jpg",
@@ -2224,9 +2224,9 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 811,
-      "likes": 101,
-      "viewsLabel": "811 vistas",
+      "views": 813,
+      "likes": 105,
+      "viewsLabel": "813 vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/hqdefault.jpg"
@@ -2237,7 +2237,7 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 1050,
+      "views": 1051,
       "likes": 82,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
@@ -2251,7 +2251,7 @@
       "seconds": 40,
       "duration": "0:40",
       "views": 445,
-      "likes": 80,
+      "likes": 81,
       "viewsLabel": "445 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
@@ -2408,7 +2408,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "2:59:09",
-      "views": 32,
+      "views": 33,
       "publishedAt": "2026-11-24",
       "publishedLabel": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=WmVO5zIA7UU",
@@ -2527,7 +2527,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "2:59:09",
-      "views": 32,
+      "views": 33,
       "publishedAt": "2026-11-24",
       "publishedLabel": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=WmVO5zIA7UU",
