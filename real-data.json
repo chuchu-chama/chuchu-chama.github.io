@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:30:09.950Z",
-  "lastTwitchSync": "2026-12-31T15:30:05.630Z",
+  "updatedAt": "2026-12-31T16:22:35.615Z",
+  "lastTwitchSync": "2026-12-31T16:22:35.403Z",
   "lastYouTubeSync": "2026-12-31T15:30:09.950Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -588,7 +588,7 @@
       "createdAt": "2026-12-17T23:07:14Z",
       "hours": 3.01,
       "title": "PERSONA 5!!",
-      "vodViews": 736,
+      "vodViews": 737,
       "url": "https://www.twitch.tv/videos/2961631995"
     },
     "2961775654": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 896,
+      "vodViews": 898,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -1782,7 +1782,7 @@
       "hours": 3.01,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 736,
+      "vodViews": 737,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2086,7 +2086,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 896,
+      "vodViews": 898,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
