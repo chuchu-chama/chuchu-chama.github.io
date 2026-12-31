@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:34:02.448Z",
-  "lastTwitchSync": "2026-12-31T14:33:58.163Z",
-  "lastYouTubeSync": "2026-12-31T14:34:02.448Z",
+  "updatedAt": "2026-12-31T15:30:09.950Z",
+  "lastTwitchSync": "2026-12-31T15:30:05.630Z",
+  "lastYouTubeSync": "2026-12-31T15:30:09.950Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 895,
+      "vodViews": 896,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -2086,7 +2086,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 895,
+      "vodViews": 896,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2224,9 +2224,9 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 808,
-      "likes": 99,
-      "viewsLabel": "808 vistas",
+      "views": 811,
+      "likes": 101,
+      "viewsLabel": "811 vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/hqdefault.jpg"
@@ -2264,7 +2264,7 @@
       "seconds": 27,
       "duration": "0:27",
       "views": 1438,
-      "likes": 149,
+      "likes": 150,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2289,9 +2289,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 577,
+      "views": 576,
       "likes": 61,
-      "viewsLabel": "577 vistas",
+      "viewsLabel": "576 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2302,7 +2302,7 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1624,
+      "views": 1625,
       "likes": 179,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
