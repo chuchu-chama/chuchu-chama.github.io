@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:43:23.609Z",
-  "lastTwitchSync": "2026-12-31T19:43:23.291Z",
-  "lastYouTubeSync": "2026-12-31T18:58:10.912Z",
+  "updatedAt": "2026-12-31T20:23:49.463Z",
+  "lastTwitchSync": "2026-12-31T20:23:45.559Z",
+  "lastYouTubeSync": "2026-12-31T20:23:49.463Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -10,7 +10,18 @@
     "chuchuchama": 2405,
     "youtube": 19200
   },
-  "liveNow": [],
+  "liveNow": [
+    {
+      "streamId": "318774067042",
+      "channel": "chuchuchama",
+      "displayName": "chuchuchama",
+      "game": "Just Chatting",
+      "title": "PERSONA 5!!",
+      "viewers": 56,
+      "startedAt": "2026-12-31T20:15:36Z",
+      "url": "https://www.twitch.tv/chuchuchama"
+    }
+  ],
   "schedule": [],
   "gameBoxArt": {
     "Phantom Blade Zero": "https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB-188x250.jpg",
@@ -780,7 +791,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 908,
+      "vodViews": 917,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -792,8 +803,20 @@
       "createdAt": "2026-12-30T21:58:48Z",
       "hours": 6.99,
       "title": "PERSONA 5!!",
-      "vodViews": 1393,
+      "vodViews": 1396,
       "url": "https://www.twitch.tv/videos/2973490920"
+    },
+    "2974321426": {
+      "id": "2974321426",
+      "streamId": "318774067042",
+      "channel": "chuchuchama",
+      "date": "2026-12-31",
+      "startTime": "21:15",
+      "createdAt": "2026-12-31T20:15:42Z",
+      "hours": 0.13,
+      "title": "PERSONA 5!!",
+      "vodViews": 0,
+      "url": "https://www.twitch.tv/videos/2974321426"
     }
   },
   "streamStats": {
@@ -891,6 +914,23 @@
         }
       },
       "lastSampleAt": "2026-12-31T04:50:44.970Z"
+    },
+    "318774067042": {
+      "streamId": "318774067042",
+      "channel": "chuchuchama",
+      "startedAt": "2026-12-31T20:15:36Z",
+      "title": "PERSONA 5!!",
+      "sumViewers": 56,
+      "samples": 1,
+      "peak": 56,
+      "byGame": {
+        "Just Chatting": {
+          "sum": 56,
+          "samples": 1,
+          "peak": 56
+        }
+      },
+      "lastSampleAt": "2026-12-31T20:23:45.559Z"
     }
   },
   "streams": [
@@ -2086,7 +2126,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 908,
+      "vodViews": 917,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2105,7 +2145,26 @@
       "hours": 6.99,
       "avgViewers": 83,
       "peakViewers": 95,
-      "vodViews": 1393,
+      "vodViews": 1396,
+      "chatPerMin": null,
+      "title": "PERSONA 5!!",
+      "isReal": true
+    },
+    {
+      "id": "tv-2974321426",
+      "videoId": "2974321426",
+      "streamId": "318774067042",
+      "date": "2026-12-31",
+      "startTime": "21:15",
+      "channel": "chuchuchama",
+      "twitchUrl": "https://www.twitch.tv/videos/2974321426",
+      "game": "Just Chatting",
+      "gameSource": "twitch",
+      "category": "chat",
+      "hours": 0.13,
+      "avgViewers": 56,
+      "peakViewers": 56,
+      "vodViews": 0,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2118,7 +2177,7 @@
       "publishedAt": "2026-11-08T20:28:57Z",
       "seconds": 24,
       "duration": "0:24",
-      "views": 10635,
+      "views": 10637,
       "likes": 966,
       "viewsLabel": "10,6 mil vistas",
       "url": "https://www.youtube.com/shorts/8jDdKbv0wpU",
@@ -2224,9 +2283,9 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 871,
-      "likes": 106,
-      "viewsLabel": "871 vistas",
+      "views": 919,
+      "likes": 109,
+      "viewsLabel": "919 vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/hqdefault.jpg"
@@ -2237,7 +2296,7 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 1051,
+      "views": 1058,
       "likes": 82,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
@@ -2251,7 +2310,7 @@
       "seconds": 40,
       "duration": "0:40",
       "views": 446,
-      "likes": 83,
+      "likes": 82,
       "viewsLabel": "446 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
@@ -2263,7 +2322,7 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1438,
+      "views": 1439,
       "likes": 150,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
@@ -2276,8 +2335,8 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 2059,
-      "likes": 214,
+      "views": 2061,
+      "likes": 215,
       "viewsLabel": "2,1 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
       "thumb": "https://i.ytimg.com/vi/PbXAWzNxdvg/oar2.jpg",
@@ -2289,9 +2348,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 576,
+      "views": 578,
       "likes": 61,
-      "viewsLabel": "576 vistas",
+      "viewsLabel": "578 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2315,9 +2374,9 @@
       "publishedAt": "2026-12-22T18:00:19Z",
       "seconds": 30,
       "duration": "0:30",
-      "views": 325,
+      "views": 327,
       "likes": 67,
-      "viewsLabel": "325 vistas",
+      "viewsLabel": "327 vistas",
       "url": "https://www.youtube.com/shorts/lSzUHiwJGKI",
       "thumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/hqdefault.jpg"
@@ -2330,7 +2389,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:08:23",
-      "views": 22,
+      "views": 24,
       "publishedAt": "2026-12-30",
       "publishedLabel": "2026-12-30",
       "url": "https://www.youtube.com/watch?v=fhYGdV4AD1s",
@@ -2356,7 +2415,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "4:00:04",
-      "views": 61,
+      "views": 62,
       "publishedAt": "2026-12-07",
       "publishedLabel": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QA5Z5IjGrEY",
@@ -2449,7 +2508,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:08:23",
-      "views": 22,
+      "views": 24,
       "publishedAt": "2026-12-30",
       "publishedLabel": "2026-12-30",
       "url": "https://www.youtube.com/watch?v=fhYGdV4AD1s",
@@ -2475,7 +2534,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "4:00:04",
-      "views": 61,
+      "views": 62,
       "publishedAt": "2026-12-07",
       "publishedLabel": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QA5Z5IjGrEY",
@@ -6232,7 +6291,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:38:50",
-      "views": 22965,
+      "views": 22966,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=MrbrLGhuLNs",
