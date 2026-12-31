@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T10:44:58.215Z",
-  "lastTwitchSync": "2026-12-31T10:44:57.502Z",
-  "lastYouTubeSync": "2026-12-31T09:51:04.686Z",
+  "updatedAt": "2026-12-31T11:30:31.720Z",
+  "lastTwitchSync": "2026-12-31T11:30:28.097Z",
+  "lastYouTubeSync": "2026-12-31T11:30:31.720Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28282,
+    "suzu": 28281,
     "chuchuchama": 2404,
     "youtube": 19200
   },
@@ -336,7 +336,7 @@
       "createdAt": "2026-11-25T20:06:12Z",
       "hours": 7.41,
       "title": "BREATH OF THE WILD!! #2",
-      "vodViews": 2288,
+      "vodViews": 2289,
       "url": "https://www.twitch.tv/videos/2940641357"
     },
     "2941621158": {
@@ -612,7 +612,7 @@
       "createdAt": "2026-12-18T20:10:12Z",
       "hours": 3.32,
       "title": "EXTENSIBLE DIA 9!!",
-      "vodViews": 1867,
+      "vodViews": 1868,
       "url": "https://www.twitch.tv/videos/2962387663"
     },
     "2962554828": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 886,
+      "vodViews": 889,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -1383,7 +1383,7 @@
       "hours": 7.41,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 2288,
+      "vodViews": 2289,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!! #2",
       "isReal": true
@@ -1820,7 +1820,7 @@
       "hours": 3.32,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1867,
+      "vodViews": 1868,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 9!!",
       "isReal": true
@@ -2086,7 +2086,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 886,
+      "vodViews": 889,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2224,9 +2224,9 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 735,
-      "likes": 91,
-      "viewsLabel": "735 vistas",
+      "views": 760,
+      "likes": 92,
+      "viewsLabel": "760 vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/hqdefault.jpg"
@@ -2237,9 +2237,9 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 978,
-      "likes": 81,
-      "viewsLabel": "978 vistas",
+      "views": 1031,
+      "likes": 82,
+      "viewsLabel": "1 mil vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
       "thumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/hqdefault.jpg"
@@ -2276,7 +2276,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 2056,
+      "views": 2055,
       "likes": 213,
       "viewsLabel": "2,1 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2303,7 +2303,7 @@
       "seconds": 58,
       "duration": "0:58",
       "views": 1624,
-      "likes": 178,
+      "likes": 179,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
@@ -2315,9 +2315,9 @@
       "publishedAt": "2026-12-22T18:00:19Z",
       "seconds": 30,
       "duration": "0:30",
-      "views": 325,
+      "views": 323,
       "likes": 67,
-      "viewsLabel": "325 vistas",
+      "viewsLabel": "323 vistas",
       "url": "https://www.youtube.com/shorts/lSzUHiwJGKI",
       "thumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/hqdefault.jpg"
@@ -6232,7 +6232,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:38:50",
-      "views": 22962,
+      "views": 22965,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=MrbrLGhuLNs",
