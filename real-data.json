@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T22:32:11.999Z",
-  "lastTwitchSync": "2026-12-31T22:32:11.340Z",
-  "lastYouTubeSync": "2026-12-31T21:49:37.380Z",
+  "updatedAt": "2026-12-31T23:16:48.842Z",
+  "lastTwitchSync": "2026-12-31T23:16:44.723Z",
+  "lastYouTubeSync": "2026-12-31T23:16:48.842Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -17,7 +17,7 @@
       "displayName": "chuchuchama",
       "game": "Persona 5 Royal",
       "title": "PERSONA 5!!",
-      "viewers": 81,
+      "viewers": 84,
       "startedAt": "2026-12-31T20:15:36Z",
       "url": "https://www.twitch.tv/chuchuchama"
     }
@@ -813,7 +813,7 @@
       "date": "2026-12-31",
       "startTime": "21:15",
       "createdAt": "2026-12-31T20:15:42Z",
-      "hours": 2.27,
+      "hours": 3.02,
       "title": "PERSONA 5!!",
       "vodViews": 2,
       "url": "https://www.twitch.tv/videos/2974321426"
@@ -920,9 +920,9 @@
       "channel": "chuchuchama",
       "startedAt": "2026-12-31T20:15:36Z",
       "title": "PERSONA 5!!",
-      "sumViewers": 283,
-      "samples": 4,
-      "peak": 81,
+      "sumViewers": 367,
+      "samples": 5,
+      "peak": 84,
       "byGame": {
         "Just Chatting": {
           "sum": 56,
@@ -930,12 +930,12 @@
           "peak": 56
         },
         "Persona 5 Royal": {
-          "sum": 227,
-          "samples": 3,
-          "peak": 81
+          "sum": 311,
+          "samples": 4,
+          "peak": 84
         }
       },
-      "lastSampleAt": "2026-12-31T22:32:11.340Z"
+      "lastSampleAt": "2026-12-31T23:16:44.723Z"
     }
   },
   "streams": [
@@ -2166,9 +2166,9 @@
       "game": "Persona 5 Royal",
       "gameSource": "twitch",
       "category": "action",
-      "hours": 2.27,
-      "avgViewers": 71,
-      "peakViewers": 81,
+      "hours": 3.02,
+      "avgViewers": 73,
+      "peakViewers": 84,
       "vodViews": 2,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
@@ -2327,7 +2327,7 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1439,
+      "views": 1444,
       "likes": 150,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
@@ -2366,8 +2366,8 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1631,
-      "likes": 179,
+      "views": 1633,
+      "likes": 180,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
