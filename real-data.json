@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T17:12:12.013Z",
-  "lastTwitchSync": "2027-01-01T17:12:08.190Z",
+  "updatedAt": "2027-01-01T17:47:53.845Z",
+  "lastTwitchSync": "2027-01-01T17:47:53.648Z",
   "lastYouTubeSync": "2027-01-01T17:12:12.013Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 947,
+      "vodViews": 948,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -2120,7 +2120,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 947,
+      "vodViews": 948,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
