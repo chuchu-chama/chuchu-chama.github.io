@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:29:44.394Z",
-  "lastTwitchSync": "2027-01-01T21:29:41.004Z",
+  "updatedAt": "2027-01-01T22:09:12.197Z",
+  "lastTwitchSync": "2027-01-01T22:09:11.676Z",
   "lastYouTubeSync": "2027-01-01T21:29:44.394Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -504,7 +504,7 @@
       "createdAt": "2026-12-13T20:09:25Z",
       "hours": 4.12,
       "title": "EXTENSIBLE DIA 4!! DOMINGO DE REACCIONES OOO",
-      "vodViews": 2084,
+      "vodViews": 2085,
       "url": "https://www.twitch.tv/videos/2957948412"
     },
     "2958152051": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 961,
+      "vodViews": 963,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -1683,7 +1683,7 @@
       "hours": 4.12,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 2084,
+      "vodViews": 2085,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 4!! DOMINGO DE REACCIONES OOO",
       "isReal": true
@@ -2120,7 +2120,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 961,
+      "vodViews": 963,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
