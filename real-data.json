@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T13:20:11.239Z",
-  "lastTwitchSync": "2027-01-01T13:20:07.287Z",
-  "lastYouTubeSync": "2027-01-01T13:20:11.239Z",
+  "updatedAt": "2027-01-01T14:20:21.759Z",
+  "lastTwitchSync": "2027-01-01T14:20:17.534Z",
+  "lastYouTubeSync": "2027-01-01T14:20:21.759Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 941,
+      "vodViews": 942,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -804,7 +804,7 @@
       "createdAt": "2026-12-31T20:15:42Z",
       "hours": 6.5,
       "title": "PERSONA 5!!",
-      "vodViews": 1933,
+      "vodViews": 1934,
       "url": "https://www.twitch.tv/videos/2974321426"
     }
   },
@@ -2120,7 +2120,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 941,
+      "vodViews": 942,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2158,7 +2158,7 @@
       "hours": 6.5,
       "avgViewers": 73,
       "peakViewers": 85,
-      "vodViews": 1933,
+      "vodViews": 1934,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2277,8 +2277,8 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 1100,
-      "likes": 119,
+      "views": 1102,
+      "likes": 120,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
@@ -2290,7 +2290,7 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 1083,
+      "views": 1084,
       "likes": 86,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
@@ -2303,9 +2303,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 471,
+      "views": 473,
       "likes": 83,
-      "viewsLabel": "471 vistas",
+      "viewsLabel": "473 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2355,7 +2355,7 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1645,
+      "views": 1649,
       "likes": 184,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
@@ -6285,7 +6285,7 @@
       "game": "UnMetal",
       "category": "action",
       "duration": "2:38:50",
-      "views": 22977,
+      "views": 22979,
       "publishedAt": "2025-03-08",
       "publishedLabel": "2025-03-08",
       "url": "https://www.youtube.com/watch?v=MrbrLGhuLNs",
