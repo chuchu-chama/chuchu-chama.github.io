@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T00:00:08.725Z",
-  "lastTwitchSync": "2027-01-01T00:00:08.545Z",
-  "lastYouTubeSync": "2026-12-31T23:16:48.842Z",
+  "updatedAt": "2027-01-01T01:01:58.393Z",
+  "lastTwitchSync": "2027-01-01T01:01:54.103Z",
+  "lastYouTubeSync": "2027-01-01T01:01:58.392Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28281,
-    "chuchuchama": 2411,
+    "suzu": 28280,
+    "chuchuchama": 2413,
     "youtube": 19200
   },
   "liveNow": [
@@ -17,7 +17,7 @@
       "displayName": "chuchuchama",
       "game": "Persona 5 Royal",
       "title": "PERSONA 5!!",
-      "viewers": 85,
+      "viewers": 72,
       "startedAt": "2026-12-31T20:15:36Z",
       "url": "https://www.twitch.tv/chuchuchama"
     }
@@ -779,7 +779,7 @@
       "createdAt": "2026-12-29T20:10:08Z",
       "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 2865,
+      "vodViews": 2866,
       "url": "https://www.twitch.tv/videos/2972436810"
     },
     "2973400714": {
@@ -791,7 +791,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 923,
+      "vodViews": 927,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -803,7 +803,7 @@
       "createdAt": "2026-12-30T21:58:48Z",
       "hours": 6.99,
       "title": "PERSONA 5!!",
-      "vodViews": 1396,
+      "vodViews": 1397,
       "url": "https://www.twitch.tv/videos/2973490920"
     },
     "2974321426": {
@@ -813,7 +813,7 @@
       "date": "2026-12-31",
       "startTime": "21:15",
       "createdAt": "2026-12-31T20:15:42Z",
-      "hours": 3.74,
+      "hours": 4.77,
       "title": "PERSONA 5!!",
       "vodViews": 3,
       "url": "https://www.twitch.tv/videos/2974321426"
@@ -920,8 +920,8 @@
       "channel": "chuchuchama",
       "startedAt": "2026-12-31T20:15:36Z",
       "title": "PERSONA 5!!",
-      "sumViewers": 452,
-      "samples": 6,
+      "sumViewers": 524,
+      "samples": 7,
       "peak": 85,
       "byGame": {
         "Just Chatting": {
@@ -930,12 +930,12 @@
           "peak": 56
         },
         "Persona 5 Royal": {
-          "sum": 396,
-          "samples": 5,
+          "sum": 468,
+          "samples": 6,
           "peak": 85
         }
       },
-      "lastSampleAt": "2027-01-01T00:00:08.545Z"
+      "lastSampleAt": "2027-01-01T01:01:54.103Z"
     }
   },
   "streams": [
@@ -2112,7 +2112,7 @@
       "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 2865,
+      "vodViews": 2866,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2131,7 +2131,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 923,
+      "vodViews": 927,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2150,7 +2150,7 @@
       "hours": 6.99,
       "avgViewers": 83,
       "peakViewers": 95,
-      "vodViews": 1396,
+      "vodViews": 1397,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2166,7 +2166,7 @@
       "game": "Persona 5 Royal",
       "gameSource": "twitch",
       "category": "action",
-      "hours": 3.74,
+      "hours": 4.77,
       "avgViewers": 75,
       "peakViewers": 85,
       "vodViews": 3,
@@ -2195,7 +2195,7 @@
       "publishedAt": "2026-11-16T18:00:07Z",
       "seconds": 59,
       "duration": "0:59",
-      "views": 5224,
+      "views": 5225,
       "likes": 676,
       "viewsLabel": "5,2 mil vistas",
       "url": "https://www.youtube.com/shorts/uT06noxr1-o",
@@ -2288,9 +2288,9 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 971,
+      "views": 1005,
       "likes": 111,
-      "viewsLabel": "971 vistas",
+      "viewsLabel": "1 mil vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/hqdefault.jpg"
@@ -2301,7 +2301,7 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 1058,
+      "views": 1063,
       "likes": 82,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
@@ -2328,7 +2328,7 @@
       "seconds": 27,
       "duration": "0:27",
       "views": 1444,
-      "likes": 150,
+      "likes": 151,
       "viewsLabel": "1,4 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2340,7 +2340,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 2061,
+      "views": 2066,
       "likes": 215,
       "viewsLabel": "2,1 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2367,7 +2367,7 @@
       "seconds": 58,
       "duration": "0:58",
       "views": 1633,
-      "likes": 180,
+      "likes": 181,
       "viewsLabel": "1,6 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
@@ -2407,7 +2407,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:38:02",
-      "views": 171,
+      "views": 172,
       "publishedAt": "2026-12-24",
       "publishedLabel": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=1ROMk2MA8hc",
@@ -2526,7 +2526,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:38:02",
-      "views": 171,
+      "views": 172,
       "publishedAt": "2026-12-24",
       "publishedLabel": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=1ROMk2MA8hc",
