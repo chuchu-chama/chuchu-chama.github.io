@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T16:15:58.199Z",
-  "lastTwitchSync": "2027-01-01T16:15:45.065Z",
-  "lastYouTubeSync": "2027-01-01T16:15:58.199Z",
+  "updatedAt": "2027-01-01T17:12:12.013Z",
+  "lastTwitchSync": "2027-01-01T17:12:08.190Z",
+  "lastYouTubeSync": "2027-01-01T17:12:12.013Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
@@ -624,7 +624,7 @@
       "createdAt": "2026-12-18T23:40:10Z",
       "hours": 6.85,
       "title": "PERSONA 5!!",
-      "vodViews": 991,
+      "vodViews": 992,
       "url": "https://www.twitch.tv/videos/2962554828"
     },
     "2963356928": {
@@ -648,7 +648,7 @@
       "createdAt": "2026-12-19T22:03:48Z",
       "hours": 6.97,
       "title": "PERSONA 5!!",
-      "vodViews": 1203,
+      "vodViews": 1204,
       "url": "https://www.twitch.tv/videos/2963450931"
     },
     "2964315574": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 946,
+      "vodViews": 947,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -1873,7 +1873,7 @@
       "hours": 6.85,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 991,
+      "vodViews": 992,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -1911,7 +1911,7 @@
       "hours": 6.97,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1203,
+      "vodViews": 1204,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2120,7 +2120,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 946,
+      "vodViews": 947,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2277,7 +2277,7 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 1105,
+      "views": 1104,
       "likes": 120,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
@@ -2290,7 +2290,7 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 1086,
+      "views": 1085,
       "likes": 87,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
@@ -2329,7 +2329,7 @@
       "publishedAt": "2026-12-26T18:00:04Z",
       "seconds": 22,
       "duration": "0:22",
-      "views": 2093,
+      "views": 2091,
       "likes": 218,
       "viewsLabel": "2,1 mil vistas",
       "url": "https://www.youtube.com/shorts/PbXAWzNxdvg",
@@ -2355,9 +2355,9 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1649,
+      "views": 1651,
       "likes": 185,
-      "viewsLabel": "1,6 mil vistas",
+      "viewsLabel": "1,7 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/wHY9waYxVSo/hqdefault.jpg"
@@ -2448,7 +2448,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "2:55:10",
-      "views": 27,
+      "views": 26,
       "publishedAt": "2026-11-25",
       "publishedLabel": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=yzkiYD7ky_E",
@@ -2567,7 +2567,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "2:55:10",
-      "views": 27,
+      "views": 26,
       "publishedAt": "2026-11-25",
       "publishedLabel": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=yzkiYD7ky_E",
