@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T23:16:48.842Z",
-  "lastTwitchSync": "2026-12-31T23:16:44.723Z",
+  "updatedAt": "2027-01-01T00:00:08.725Z",
+  "lastTwitchSync": "2027-01-01T00:00:08.545Z",
   "lastYouTubeSync": "2026-12-31T23:16:48.842Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -17,7 +17,7 @@
       "displayName": "chuchuchama",
       "game": "Persona 5 Royal",
       "title": "PERSONA 5!!",
-      "viewers": 84,
+      "viewers": 85,
       "startedAt": "2026-12-31T20:15:36Z",
       "url": "https://www.twitch.tv/chuchuchama"
     }
@@ -791,7 +791,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 922,
+      "vodViews": 923,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -813,9 +813,9 @@
       "date": "2026-12-31",
       "startTime": "21:15",
       "createdAt": "2026-12-31T20:15:42Z",
-      "hours": 3.02,
+      "hours": 3.74,
       "title": "PERSONA 5!!",
-      "vodViews": 2,
+      "vodViews": 3,
       "url": "https://www.twitch.tv/videos/2974321426"
     }
   },
@@ -920,9 +920,9 @@
       "channel": "chuchuchama",
       "startedAt": "2026-12-31T20:15:36Z",
       "title": "PERSONA 5!!",
-      "sumViewers": 367,
-      "samples": 5,
-      "peak": 84,
+      "sumViewers": 452,
+      "samples": 6,
+      "peak": 85,
       "byGame": {
         "Just Chatting": {
           "sum": 56,
@@ -930,12 +930,12 @@
           "peak": 56
         },
         "Persona 5 Royal": {
-          "sum": 311,
-          "samples": 4,
-          "peak": 84
+          "sum": 396,
+          "samples": 5,
+          "peak": 85
         }
       },
-      "lastSampleAt": "2026-12-31T23:16:44.723Z"
+      "lastSampleAt": "2027-01-01T00:00:08.545Z"
     }
   },
   "streams": [
@@ -2131,7 +2131,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 922,
+      "vodViews": 923,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2166,10 +2166,10 @@
       "game": "Persona 5 Royal",
       "gameSource": "twitch",
       "category": "action",
-      "hours": 3.02,
-      "avgViewers": 73,
-      "peakViewers": 84,
-      "vodViews": 2,
+      "hours": 3.74,
+      "avgViewers": 75,
+      "peakViewers": 85,
+      "vodViews": 3,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
