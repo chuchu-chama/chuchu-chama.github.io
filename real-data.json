@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T22:47:23.834Z",
-  "lastTwitchSync": "2027-01-01T22:47:20.380Z",
+  "updatedAt": "2027-01-01T23:28:25.809Z",
+  "lastTwitchSync": "2027-01-01T23:28:25.610Z",
   "lastYouTubeSync": "2027-01-01T22:47:23.834Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28280,
-    "chuchuchama": 2413,
+    "suzu": 28279,
+    "chuchuchama": 2412,
     "youtube": 19200
   },
   "liveNow": [],
@@ -744,7 +744,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2282,
+      "vodViews": 2283,
       "url": "https://www.twitch.tv/videos/2970535880"
     },
     "2971476297": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 965,
+      "vodViews": 966,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -804,7 +804,7 @@
       "createdAt": "2026-12-31T20:15:42Z",
       "hours": 6.5,
       "title": "PERSONA 5!!",
-      "vodViews": 1940,
+      "vodViews": 1942,
       "url": "https://www.twitch.tv/videos/2974321426"
     }
   },
@@ -2063,7 +2063,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2282,
+      "vodViews": 2283,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -2120,7 +2120,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 965,
+      "vodViews": 966,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2158,7 +2158,7 @@
       "hours": 6.5,
       "avgViewers": 73,
       "peakViewers": 85,
-      "vodViews": 1940,
+      "vodViews": 1942,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
