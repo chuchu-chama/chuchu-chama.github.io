@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T01:01:58.393Z",
-  "lastTwitchSync": "2027-01-01T01:01:54.103Z",
-  "lastYouTubeSync": "2027-01-01T01:01:58.392Z",
+  "updatedAt": "2027-01-01T02:16:27.689Z",
+  "lastTwitchSync": "2027-01-01T02:16:24.445Z",
+  "lastYouTubeSync": "2027-01-01T02:16:27.688Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28280,
+    "suzu": 28281,
     "chuchuchama": 2413,
     "youtube": 19200
   },
@@ -17,7 +17,7 @@
       "displayName": "chuchuchama",
       "game": "Persona 5 Royal",
       "title": "PERSONA 5!!",
-      "viewers": 72,
+      "viewers": 61,
       "startedAt": "2026-12-31T20:15:36Z",
       "url": "https://www.twitch.tv/chuchuchama"
     }
@@ -383,7 +383,7 @@
       "createdAt": "2026-11-30T20:08:04Z",
       "hours": 4.44,
       "title": "LUNES DE REACCIONES OOO",
-      "vodViews": 1929,
+      "vodViews": 1930,
       "url": "https://www.twitch.tv/videos/2945523736"
     },
     "2946433316": {
@@ -419,7 +419,7 @@
       "createdAt": "2026-12-03T20:11:50Z",
       "hours": 5.87,
       "title": "BREATH OF THE WILD!! #5",
-      "vodViews": 1943,
+      "vodViews": 1944,
       "url": "https://www.twitch.tv/videos/2948266635"
     },
     "2950313421": {
@@ -813,7 +813,7 @@
       "date": "2026-12-31",
       "startTime": "21:15",
       "createdAt": "2026-12-31T20:15:42Z",
-      "hours": 4.77,
+      "hours": 6.01,
       "title": "PERSONA 5!!",
       "vodViews": 3,
       "url": "https://www.twitch.tv/videos/2974321426"
@@ -920,8 +920,8 @@
       "channel": "chuchuchama",
       "startedAt": "2026-12-31T20:15:36Z",
       "title": "PERSONA 5!!",
-      "sumViewers": 524,
-      "samples": 7,
+      "sumViewers": 585,
+      "samples": 8,
       "peak": 85,
       "byGame": {
         "Just Chatting": {
@@ -930,12 +930,12 @@
           "peak": 56
         },
         "Persona 5 Royal": {
-          "sum": 468,
-          "samples": 6,
+          "sum": 529,
+          "samples": 7,
           "peak": 85
         }
       },
-      "lastSampleAt": "2027-01-01T01:01:54.103Z"
+      "lastSampleAt": "2027-01-01T02:16:24.445Z"
     }
   },
   "streams": [
@@ -1485,7 +1485,7 @@
       "hours": 4.44,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1929,
+      "vodViews": 1930,
       "chatPerMin": null,
       "title": "LUNES DE REACCIONES OOO",
       "isReal": true
@@ -1542,7 +1542,7 @@
       "hours": 5.87,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1943,
+      "vodViews": 1944,
       "chatPerMin": null,
       "title": "BREATH OF THE WILD!! #5",
       "isReal": true
@@ -2166,8 +2166,8 @@
       "game": "Persona 5 Royal",
       "gameSource": "twitch",
       "category": "action",
-      "hours": 4.77,
-      "avgViewers": 75,
+      "hours": 6.01,
+      "avgViewers": 73,
       "peakViewers": 85,
       "vodViews": 3,
       "chatPerMin": null,
@@ -2288,8 +2288,8 @@
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
-      "views": 1005,
-      "likes": 111,
+      "views": 1017,
+      "likes": 115,
       "viewsLabel": "1 mil vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
@@ -2301,8 +2301,8 @@
       "publishedAt": "2026-12-29T17:58:09Z",
       "seconds": 28,
       "duration": "0:28",
-      "views": 1063,
-      "likes": 82,
+      "views": 1067,
+      "likes": 83,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/aYwtfPK9Kgc",
       "thumb": "https://i.ytimg.com/vi/aYwtfPK9Kgc/oar2.jpg",
@@ -2314,9 +2314,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 454,
+      "views": 458,
       "likes": 83,
-      "viewsLabel": "454 vistas",
+      "viewsLabel": "458 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2327,9 +2327,9 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1444,
-      "likes": 151,
-      "viewsLabel": "1,4 mil vistas",
+      "views": 1451,
+      "likes": 153,
+      "viewsLabel": "1,5 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/hqdefault.jpg"
@@ -2394,7 +2394,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:08:23",
-      "views": 24,
+      "views": 25,
       "publishedAt": "2026-12-30",
       "publishedLabel": "2026-12-30",
       "url": "https://www.youtube.com/watch?v=fhYGdV4AD1s",
@@ -2407,7 +2407,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:38:02",
-      "views": 172,
+      "views": 171,
       "publishedAt": "2026-12-24",
       "publishedLabel": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=1ROMk2MA8hc",
@@ -2513,7 +2513,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:08:23",
-      "views": 24,
+      "views": 25,
       "publishedAt": "2026-12-30",
       "publishedLabel": "2026-12-30",
       "url": "https://www.youtube.com/watch?v=fhYGdV4AD1s",
@@ -2526,7 +2526,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:38:02",
-      "views": 172,
+      "views": 171,
       "publishedAt": "2026-12-24",
       "publishedLabel": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=1ROMk2MA8hc",
@@ -2682,7 +2682,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "3:11:11",
-      "views": 106,
+      "views": 107,
       "publishedAt": "2026-11-12",
       "publishedLabel": "2026-11-12",
       "url": "https://www.youtube.com/watch?v=o_V3N8pZ2Mc",
@@ -3215,7 +3215,7 @@
       "game": "The Legend of Zelda: Skyward Sword",
       "category": "nintendo",
       "duration": "2:45:24",
-      "views": 180,
+      "views": 181,
       "publishedAt": "2026-08-03",
       "publishedLabel": "2026-08-03",
       "url": "https://www.youtube.com/watch?v=q1WrgmnXY3E",
