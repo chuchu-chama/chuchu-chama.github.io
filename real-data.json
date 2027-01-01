@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:12:07.382Z",
-  "lastTwitchSync": "2027-01-01T20:12:03.141Z",
+  "updatedAt": "2027-01-01T20:53:45.071Z",
+  "lastTwitchSync": "2027-01-01T20:53:44.491Z",
   "lastYouTubeSync": "2027-01-01T20:12:07.382Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -300,7 +300,7 @@
       "createdAt": "2026-11-23T20:08:35Z",
       "hours": 3.82,
       "title": "KIRBY ADVENTURE!!",
-      "vodViews": 1644,
+      "vodViews": 1645,
       "url": "https://www.twitch.tv/videos/2938662068"
     },
     "2939648114": {
@@ -504,7 +504,7 @@
       "createdAt": "2026-12-13T20:09:25Z",
       "hours": 4.12,
       "title": "EXTENSIBLE DIA 4!! DOMINGO DE REACCIONES OOO",
-      "vodViews": 2083,
+      "vodViews": 2084,
       "url": "https://www.twitch.tv/videos/2957948412"
     },
     "2958152051": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 952,
+      "vodViews": 960,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -804,7 +804,7 @@
       "createdAt": "2026-12-31T20:15:42Z",
       "hours": 6.5,
       "title": "PERSONA 5!!",
-      "vodViews": 1939,
+      "vodViews": 1940,
       "url": "https://www.twitch.tv/videos/2974321426"
     }
   },
@@ -1360,7 +1360,7 @@
       "hours": 3.82,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 1644,
+      "vodViews": 1645,
       "chatPerMin": null,
       "title": "KIRBY ADVENTURE!!",
       "isReal": true
@@ -1683,7 +1683,7 @@
       "hours": 4.12,
       "avgViewers": null,
       "peakViewers": null,
-      "vodViews": 2083,
+      "vodViews": 2084,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 4!! DOMINGO DE REACCIONES OOO",
       "isReal": true
@@ -2120,7 +2120,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 952,
+      "vodViews": 960,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2158,7 +2158,7 @@
       "hours": 6.5,
       "avgViewers": 73,
       "peakViewers": 85,
-      "vodViews": 1939,
+      "vodViews": 1940,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
