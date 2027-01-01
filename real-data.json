@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T19:28:45.792Z",
-  "lastTwitchSync": "2027-01-01T19:28:45.601Z",
-  "lastYouTubeSync": "2027-01-01T18:38:31.809Z",
+  "updatedAt": "2027-01-01T20:12:07.382Z",
+  "lastTwitchSync": "2027-01-01T20:12:03.141Z",
+  "lastYouTubeSync": "2027-01-01T20:12:07.382Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28280,
+    "suzu": 28281,
     "chuchuchama": 2414,
     "youtube": 19200
   },
@@ -756,7 +756,7 @@
       "createdAt": "2026-12-28T20:08:11Z",
       "hours": 8.33,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
-      "vodViews": 3345,
+      "vodViews": 3346,
       "url": "https://www.twitch.tv/videos/2971476297"
     },
     "2972436810": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 950,
+      "vodViews": 952,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -804,7 +804,7 @@
       "createdAt": "2026-12-31T20:15:42Z",
       "hours": 6.5,
       "title": "PERSONA 5!!",
-      "vodViews": 1938,
+      "vodViews": 1939,
       "url": "https://www.twitch.tv/videos/2974321426"
     }
   },
@@ -2082,7 +2082,7 @@
       "hours": 8.33,
       "avgViewers": 141,
       "peakViewers": 151,
-      "vodViews": 3345,
+      "vodViews": 3346,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 16!! el fin se acerca de nuevo ono",
       "isReal": true
@@ -2120,7 +2120,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 950,
+      "vodViews": 952,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
@@ -2158,7 +2158,7 @@
       "hours": 6.5,
       "avgViewers": 73,
       "peakViewers": 85,
-      "vodViews": 1938,
+      "vodViews": 1939,
       "chatPerMin": null,
       "title": "PERSONA 5!!",
       "isReal": true
@@ -2272,13 +2272,26 @@
   ],
   "shortsRecent": [
     {
+      "id": "4uyBMe-a6Oc",
+      "title": "son enormes 👀",
+      "publishedAt": "2027-01-01T18:50:09Z",
+      "seconds": 15,
+      "duration": "0:15",
+      "views": 875,
+      "likes": 34,
+      "viewsLabel": "875 vistas",
+      "url": "https://www.youtube.com/shorts/4uyBMe-a6Oc",
+      "thumb": "https://i.ytimg.com/vi/4uyBMe-a6Oc/oar2.jpg",
+      "fallbackThumb": "https://i.ytimg.com/vi/4uyBMe-a6Oc/hqdefault.jpg"
+    },
+    {
       "id": "SQrkXmJZ-Jw",
       "title": "mira mi espada 🫪",
       "publishedAt": "2026-12-30T18:00:12Z",
       "seconds": 32,
       "duration": "0:32",
       "views": 1105,
-      "likes": 120,
+      "likes": 121,
       "viewsLabel": "1,1 mil vistas",
       "url": "https://www.youtube.com/shorts/SQrkXmJZ-Jw",
       "thumb": "https://i.ytimg.com/vi/SQrkXmJZ-Jw/oar2.jpg",
@@ -2303,9 +2316,9 @@
       "publishedAt": "2026-12-28T18:00:21Z",
       "seconds": 40,
       "duration": "0:40",
-      "views": 474,
+      "views": 475,
       "likes": 84,
-      "viewsLabel": "474 vistas",
+      "viewsLabel": "475 vistas",
       "url": "https://www.youtube.com/shorts/xc1aXNMH_3s",
       "thumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/xc1aXNMH_3s/hqdefault.jpg"
@@ -2316,8 +2329,8 @@
       "publishedAt": "2026-12-27T18:00:11Z",
       "seconds": 27,
       "duration": "0:27",
-      "views": 1469,
-      "likes": 155,
+      "views": 1475,
+      "likes": 156,
       "viewsLabel": "1,5 mil vistas",
       "url": "https://www.youtube.com/shorts/TvCT7ugKWb4",
       "thumb": "https://i.ytimg.com/vi/TvCT7ugKWb4/oar2.jpg",
@@ -2342,9 +2355,9 @@
       "publishedAt": "2026-12-25T18:00:25Z",
       "seconds": 20,
       "duration": "0:20",
-      "views": 579,
-      "likes": 61,
-      "viewsLabel": "579 vistas",
+      "views": 580,
+      "likes": 62,
+      "viewsLabel": "580 vistas",
       "url": "https://www.youtube.com/shorts/IwAW0R6YvyE",
       "thumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/IwAW0R6YvyE/hqdefault.jpg"
@@ -2355,25 +2368,12 @@
       "publishedAt": "2026-12-24T18:00:33Z",
       "seconds": 58,
       "duration": "0:58",
-      "views": 1650,
+      "views": 1652,
       "likes": 185,
-      "viewsLabel": "1,6 mil vistas",
+      "viewsLabel": "1,7 mil vistas",
       "url": "https://www.youtube.com/shorts/wHY9waYxVSo",
       "thumb": "https://i.ytimg.com/vi/wHY9waYxVSo/oar2.jpg",
       "fallbackThumb": "https://i.ytimg.com/vi/wHY9waYxVSo/hqdefault.jpg"
-    },
-    {
-      "id": "lSzUHiwJGKI",
-      "title": "bad ending",
-      "publishedAt": "2026-12-22T18:00:19Z",
-      "seconds": 30,
-      "duration": "0:30",
-      "views": 327,
-      "likes": 67,
-      "viewsLabel": "327 vistas",
-      "url": "https://www.youtube.com/shorts/lSzUHiwJGKI",
-      "thumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/oar2.jpg",
-      "fallbackThumb": "https://i.ytimg.com/vi/lSzUHiwJGKI/hqdefault.jpg"
     }
   ],
   "vods": [
@@ -2383,7 +2383,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:08:23",
-      "views": 30,
+      "views": 32,
       "publishedAt": "2026-12-30",
       "publishedLabel": "2026-12-30",
       "url": "https://www.youtube.com/watch?v=fhYGdV4AD1s",
@@ -2409,7 +2409,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "4:00:04",
-      "views": 63,
+      "views": 64,
       "publishedAt": "2026-12-07",
       "publishedLabel": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QA5Z5IjGrEY",
@@ -2502,7 +2502,7 @@
       "game": "Kirby's Adventure",
       "category": "nintendo",
       "duration": "2:08:23",
-      "views": 30,
+      "views": 32,
       "publishedAt": "2026-12-30",
       "publishedLabel": "2026-12-30",
       "url": "https://www.youtube.com/watch?v=fhYGdV4AD1s",
@@ -2528,7 +2528,7 @@
       "game": "Onimusha: Way of the Sword",
       "category": "action",
       "duration": "4:00:04",
-      "views": 63,
+      "views": 64,
       "publishedAt": "2026-12-07",
       "publishedLabel": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QA5Z5IjGrEY",
