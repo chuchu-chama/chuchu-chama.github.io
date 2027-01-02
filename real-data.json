@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T02:57:06.836Z",
-  "lastTwitchSync": "2027-01-02T02:57:02.354Z",
+  "updatedAt": "2027-01-02T03:44:47.984Z",
+  "lastTwitchSync": "2027-01-02T03:44:47.386Z",
   "lastYouTubeSync": "2027-01-02T02:57:06.836Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
@@ -744,7 +744,7 @@
       "createdAt": "2026-12-27T20:06:07Z",
       "hours": 5.25,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
-      "vodViews": 2284,
+      "vodViews": 2285,
       "url": "https://www.twitch.tv/videos/2970535880"
     },
     "2971476297": {
@@ -780,7 +780,7 @@
       "createdAt": "2026-12-30T20:12:13Z",
       "hours": 1.44,
       "title": "EXTENSIBLE DIA 18!!",
-      "vodViews": 976,
+      "vodViews": 979,
       "url": "https://www.twitch.tv/videos/2973400714"
     },
     "2973490920": {
@@ -2063,7 +2063,7 @@
       "hours": 5.25,
       "avgViewers": 142,
       "peakViewers": 171,
-      "vodViews": 2284,
+      "vodViews": 2285,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 15!! HE VOLVIDO el fin se acerca ono",
       "isReal": true
@@ -2120,7 +2120,7 @@
       "hours": 1.44,
       "avgViewers": 76,
       "peakViewers": 136,
-      "vodViews": 976,
+      "vodViews": 979,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 18!!",
       "isReal": true
