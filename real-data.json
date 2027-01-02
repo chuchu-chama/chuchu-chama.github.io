@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T07:10:38.824Z",
-  "lastTwitchSync": "2027-01-02T07:10:35.353Z",
+  "updatedAt": "2027-01-02T08:02:01.378Z",
+  "lastTwitchSync": "2027-01-02T08:02:00.968Z",
   "lastYouTubeSync": "2027-01-02T07:10:38.824Z",
   "hasRealTwitch": true,
   "hasRealYouTube": true,
   "followers": {
-    "suzu": 28279,
-    "chuchuchama": 2413,
+    "suzu": 28278,
+    "chuchuchama": 2412,
     "youtube": 19200
   },
   "liveNow": [],
@@ -768,7 +768,7 @@
       "createdAt": "2026-12-29T20:10:08Z",
       "hours": 8.62,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
-      "vodViews": 2868,
+      "vodViews": 2869,
       "url": "https://www.twitch.tv/videos/2972436810"
     },
     "2973400714": {
@@ -2101,7 +2101,7 @@
       "hours": 8.62,
       "avgViewers": 128,
       "peakViewers": 138,
-      "vodViews": 2868,
+      "vodViews": 2869,
       "chatPerMin": null,
       "title": "EXTENSIBLE DIA 17!! el fin se acerca de nuevo ono",
       "isReal": true
